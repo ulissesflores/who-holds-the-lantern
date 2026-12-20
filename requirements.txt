@@ -1,11 +1,11 @@
 # Runtime minimum for `python run_all.py` (Track 1 in REPRODUCIBILITY.md) and for the tests.
 # The exact environment of the frozen runs is pinned in requirements.lock (exported from uv.lock).
-numpy>=2.0
-scipy>=1.13
-torch>=2.6
-pandas>=2.2
-pytest>=8
+numpy>=2.4.6
+scipy>=1.17.1
+torch>=2.15.0
+pandas>=3.1.2
+pytest>=9.2.0
 # Study 7 caption vocabulary (code/lantern/study7.py), exercised by the tests:
-scikit-learn>=1.4
+scikit-learn>=1.9.1
 # Only needed to re-embed captions (Study 3 and Study 7 runs; Track 2):
-# sentence-transformers>=3.0
+# sentence-transformers>=6.3.0
