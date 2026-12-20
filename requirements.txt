@@ -6,6 +6,6 @@ torch>=2.6
 pandas>=2.2
 pytest>=8
 # Study 7 caption vocabulary (code/lantern/study7.py), exercised by the tests:
-scikit-learn>=1.4
+scikit-learn>=1.9.1
 # Only needed to re-embed captions (Study 3 and Study 7 runs; Track 2):
 # sentence-transformers>=3.0
