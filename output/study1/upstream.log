@@ -1,0 +1,46 @@
+============================= test session starts ==============================
+platform darwin -- Python 3.12.12, pytest-9.2.0, pluggy-1.7.0 -- <python>
+rootdir: <tmp>/prh-proof
+configfile: pyproject.toml
+plugins: anyio-4.16.0
+collecting ... collected 37 items
+
+tests/test_theory.py::test_with_marginal_gives_a_symmetric_positive_pair_distribution PASSED [  2%]
+tests/test_theory.py::test_spectrum_is_that_of_the_markov_operator_on_l2p PASSED [  5%]
+tests/test_theory.py::test_change_of_variables_lemma PASSED              [  8%]
+tests/test_theory.py::test_prop1_spectral_solution_is_the_minimum_and_its_rotations_too[0] PASSED [ 10%]
+tests/test_theory.py::test_prop1_spectral_solution_is_the_minimum_and_its_rotations_too[1] PASSED [ 13%]
+tests/test_theory.py::test_prop1_spectral_solution_is_the_minimum_and_its_rotations_too[2] PASSED [ 16%]
+tests/test_theory.py::test_prop1_spectral_solution_is_the_minimum_and_its_rotations_too[3] PASSED [ 18%]
+tests/test_theory.py::test_prop1_spectral_solution_is_the_minimum_and_its_rotations_too[4] PASSED [ 21%]
+tests/test_theory.py::test_thm1_two_modalities_with_the_same_positives_agree_up_to_rotation[0] PASSED [ 24%]
+tests/test_theory.py::test_thm1_two_modalities_with_the_same_positives_agree_up_to_rotation[1] PASSED [ 27%]
+tests/test_theory.py::test_thm1_two_modalities_with_the_same_positives_agree_up_to_rotation[2] PASSED [ 29%]
+tests/test_theory.py::test_thm1_two_modalities_with_the_same_positives_agree_up_to_rotation[3] PASSED [ 32%]
+tests/test_theory.py::test_thm1_two_modalities_with_the_same_positives_agree_up_to_rotation[4] PASSED [ 35%]
+tests/test_theory.py::test_thm1_needs_shared_positives PASSED            [ 37%]
+tests/test_theory.py::test_thm2_davis_kahan_bound_holds PASSED           [ 40%]
+tests/test_theory.py::test_thm2_kernel_mismatch_norms PASSED             [ 43%]
+tests/test_theory.py::test_prop2_second_moments_do_not_identify_the_rotation PASSED [ 45%]
+tests/test_theory.py::test_prop2_k_pairs_identify_the_rotation_and_fewer_do_not[2] PASSED [ 48%]
+tests/test_theory.py::test_prop2_k_pairs_identify_the_rotation_and_fewer_do_not[5] PASSED [ 51%]
+tests/test_theory.py::test_prop2_k_pairs_identify_the_rotation_and_fewer_do_not[16] PASSED [ 54%]
+tests/test_theory.py::test_prop3_next_token_loss_is_prediction_plus_log_partition PASSED [ 56%]
+tests/test_theory.py::test_thm3_nuisance_bound_holds_for_any_two_encoders[0] PASSED [ 59%]
+tests/test_theory.py::test_thm3_nuisance_bound_holds_for_any_two_encoders[1] PASSED [ 62%]
+tests/test_theory.py::test_thm3_nuisance_bound_holds_for_any_two_encoders[2] PASSED [ 64%]
+tests/test_theory.py::test_thm3_good_views_ignore_nuisance_and_align_exactly[0] PASSED [ 67%]
+tests/test_theory.py::test_thm3_good_views_ignore_nuisance_and_align_exactly[1] PASSED [ 70%]
+tests/test_theory.py::test_thm3_good_views_ignore_nuisance_and_align_exactly[2] PASSED [ 72%]
+tests/test_theory.py::test_thm3_bad_views_spend_dimensions_on_nuisance[0] PASSED [ 75%]
+tests/test_theory.py::test_thm3_bad_views_spend_dimensions_on_nuisance[1] PASSED [ 78%]
+tests/test_theory.py::test_thm3_bad_views_spend_dimensions_on_nuisance[2] PASSED [ 81%]
+tests/test_theory.py::test_thm4_recovers_prop3_for_product_corruptions PASSED [ 83%]
+tests/test_theory.py::test_thm4_bounds_hold_and_are_informative[0] PASSED [ 86%]
+tests/test_theory.py::test_thm4_bounds_hold_and_are_informative[1] PASSED [ 89%]
+tests/test_theory.py::test_thm4_bounds_hold_and_are_informative[2] PASSED [ 91%]
+tests/test_theory.py::test_thm4_gap_condition_is_prop3s_condition_for_no_nuisance_direction PASSED [ 94%]
+tests/test_theory.py::test_thm4_perfect_coverage_gives_good_views PASSED [ 97%]
+tests/test_theory.py::test_thm4_illustration_good_views_align_and_weak_views_need_samples PASSED [100%]
+
+============================== 37 passed in 1.21s ==============================

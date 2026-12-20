@@ -1,0 +1,5590 @@
+{
+ "paper": {
+  "title": "Proving and Improving the Platonic Representation Hypothesis with JEPAs",
+  "authors": "Randall Balestriero, Yann LeCun",
+  "identifier": "arXiv:2610.39302v1 [cs.AI], 29 Oct 2026",
+  "pages": "Page numbers are the printed page numbers of the arXiv PDF (appendix starts on page 20)."
+ },
+ "rule": "Pre-registered Study 5: every number quoted from the paper is recomputed from primary quantities in its tables and parameters; tolerance is half a unit of the last reported digit (inclusive). Inputs are entered exactly as printed; an input marked exact is a count or a defined constant.",
+ "inputs": {
+  "nt_samples": {
+   "printed": "900M",
+   "location": "Sec. 4.2 p.11 (next-token run reads 900M samples); Fig. 1 axis p.1"
+  },
+  "gv_samples": {
+   "printed": "21.6M",
+   "location": "Sec. 4.2 p.11 ('21.6M training samples (the texts of 2.16M images)')"
+  },
+  "texts_per_gv_sample": {
+   "printed": "3",
+   "location": "Sec. 4.2 p.11 ('a good-view sample reads three texts')",
+   "exact": true
+  },
+  "corpus_images": {
+   "printed": "940M",
+   "location": "Abstract p.1; Sec. 4.2 p.11 ('texts of 940M images')"
+  },
+  "gv_images": {
+   "printed": "2.16M",
+   "location": "Sec. 4.2 p.11 ('the texts of 2.16M images')"
+  },
+  "images_50M": {
+   "printed": "50M",
+   "location": "Sec. 4.1 p.10 ('texts of 2.16M, 10M and 50M images')"
+  },
+  "params_qwen72": {
+   "printed": "72B",
+   "location": "Model name Qwen2.5-72B; Abstract p.1 ('up to 72B parameters')"
+  },
+  "params_jepa": {
+   "printed": "109M",
+   "location": "Abstract p.1 ('a 109M-parameter text JEPA')"
+  },
+  "params_qwen3_8b": {
+   "printed": "8B",
+   "location": "Model name Qwen3-8B; Sec. 5.2 p.14 ('up to 8B parameters')"
+  },
+  "tokens_jepa": {
+   "printed": "116B",
+   "location": "Sec. 1 Contribution 4 p.2 ('read 116B text tokens')"
+  },
+  "tokens_llama70": {
+   "printed": "15T",
+   "location": "Fig. 1 caption p.1 ('trained on 15-18T tokens'); lower end"
+  },
+  "steps_50M_samples": {
+   "printed": "40M",
+   "location": "App. C 'Which texts give the gain' p.24 ('40M [samples] on 50M [images]')"
+  },
+  "vision_dim_b": {
+   "printed": "768",
+   "location": "Sec. 2.2 p.4 ('768 for DINOv2')",
+   "exact": true
+  },
+  "text_dim": {
+   "printed": "384",
+   "location": "Sec. 2.2 p.4 ('384 for our text JEPA')",
+   "exact": true
+  },
+  "captioner_dim": {
+   "printed": "5,120",
+   "location": "Sec. 2.2 p.4 ('the 5,120-dimensional features of our best captioner')",
+   "exact": true
+  },
+  "bert_vocab": {
+   "printed": "30,522",
+   "location": "NOT PRINTED: vocabulary of the bert-base-uncased tokenizer named in App. B p.23",
+   "exact": true,
+   "unprinted": true
+  },
+  "bert_T_hidden": {
+   "printed": "192",
+   "location": "Sec. 3 Setup p.7; Table 8 p.27 (192 wide)",
+   "exact": true
+  },
+  "bert_T_layers": {
+   "printed": "12",
+   "location": "NOT PRINTED: depth assumed as the standard BERT value",
+   "exact": true,
+   "unprinted": true
+  },
+  "bert_T_ffn": {
+   "printed": "768",
+   "location": "NOT PRINTED: feed-forward width assumed 4 x hidden",
+   "exact": true,
+   "unprinted": true
+  },
+  "bert_S_hidden": {
+   "printed": "384",
+   "location": "App. B p.23 (hidden 384, 12 layers, MLP 1536)",
+   "exact": true
+  },
+  "bert_S_layers": {
+   "printed": "12",
+   "location": "App. B p.23 ('12 layers')",
+   "exact": true
+  },
+  "bert_S_ffn": {
+   "printed": "1,536",
+   "location": "App. B p.23 ('MLP 1536')",
+   "exact": true
+  },
+  "bert_B_hidden": {
+   "printed": "768",
+   "location": "Sec. 3 Setup p.7; Table 8 p.27 (768 wide)",
+   "exact": true
+  },
+  "bert_B_layers": {
+   "printed": "12",
+   "location": "NOT PRINTED: depth assumed as the standard BERT value",
+   "exact": true,
+   "unprinted": true
+  },
+  "bert_B_ffn": {
+   "printed": "3,072",
+   "location": "NOT PRINTED: feed-forward width assumed 4 x hidden",
+   "exact": true,
+   "unprinted": true
+  },
+  "bert_L_hidden": {
+   "printed": "1,024",
+   "location": "NOT PRINTED: width of BERT-L",
+   "exact": true,
+   "unprinted": true
+  },
+  "bert_L_layers": {
+   "printed": "24",
+   "location": "NOT PRINTED: depth assumed as the standard BERT value",
+   "exact": true,
+   "unprinted": true
+  },
+  "bert_L_ffn": {
+   "printed": "4,096",
+   "location": "NOT PRINTED: feed-forward width assumed 4 x hidden",
+   "exact": true,
+   "unprinted": true
+  },
+  "flickr_total": {
+   "printed": "31,014",
+   "location": "App. C 'WIT captions in the training texts' p.32 ('the 31,014 Flickr30k photos')",
+   "exact": true
+  },
+  "flickr_val": {
+   "printed": "1,014",
+   "location": "Sec. 3 Metrics p.7 ('1,014 validation')",
+   "exact": true
+  },
+  "flickr_test": {
+   "printed": "1,000",
+   "location": "Sec. 3 Metrics p.7 ('1,000 test')",
+   "exact": true
+  },
+  "flickr_train": {
+   "printed": "29k",
+   "location": "Sec. 3 Setup p.7 ('29k training images')"
+  },
+  "captions_per_image": {
+   "printed": "5",
+   "location": "Sec. 3 Setup p.7 ('five captions each')",
+   "exact": true
+  },
+  "flickr_nontest": {
+   "printed": "30,014",
+   "location": "App. C 'Alignment without any pair, in detail' p.30 ('disjoint halves of the 30,014 non-test pairs')",
+   "exact": true
+  },
+  "two": {
+   "printed": "2",
+   "location": "Halving (two disjoint halves)",
+   "exact": true
+  },
+  "val_half_total": {
+   "printed": "1,014",
+   "location": "App. C 'Robustness' p.26 ('507 of the 1,014 validation pairs')",
+   "exact": true
+  },
+  "coco_test": {
+   "printed": "5,000",
+   "location": "Sec. 4.3 p.11; Table 17 caption p.35 ('5,000 COCO test pairs')",
+   "exact": true
+  },
+  "n_chance_num": {
+   "printed": "10",
+   "location": "Sec. 3 Metrics p.7 (mutual 10-NN uses 10 neighbours)",
+   "exact": true
+  },
+  "one": {
+   "printed": "1",
+   "location": "Chance of retrieving the one true match",
+   "exact": true
+  },
+  "five": {
+   "printed": "5",
+   "location": "R@5: five retrievals allowed",
+   "exact": true
+  },
+  "coco_half": {
+   "printed": "2,500",
+   "location": "App. C 'Transfer to COCO' p.30",
+   "exact": true
+  },
+  "msrvtt_7k": {
+   "printed": "7,010",
+   "location": "App. B 'MSR-VTT' p.24 ('The 7,010 clips of the 7k split train')",
+   "exact": true
+  },
+  "msrvtt_other": {
+   "printed": "1,990",
+   "location": "App. B 'MSR-VTT' p.24 ('the other 1,990 clips of the 9k split')",
+   "exact": true
+  },
+  "msrvtt_jsf": {
+   "printed": "1,000",
+   "location": "App. B 'MSR-VTT' p.24 ('the 1,000 clips of the JSFUSION split test')",
+   "exact": true
+  },
+  "batch256": {
+   "printed": "256",
+   "location": "App. B 'Optimization' p.23 (batch 256)",
+   "exact": true
+  },
+  "msrvtt_epochs": {
+   "printed": "800",
+   "location": "App. B 'MSR-VTT' p.24 (800 epochs)",
+   "exact": true
+  },
+  "wit_exact": {
+   "printed": "26",
+   "location": "App. C 'WIT captions in the training texts' p.32",
+   "exact": true
+  },
+  "wit_prefix": {
+   "printed": "17",
+   "location": "App. C 'WIT captions in the training texts' p.32",
+   "exact": true
+  },
+  "wit_total": {
+   "printed": "1,024",
+   "location": "Sec. 4.3 p.11 ('1,024 WIT captions')",
+   "exact": true
+  },
+  "wit_43": {
+   "printed": "43",
+   "location": "App. C p.32 ('at least 43 of 1,024')",
+   "exact": true
+  },
+  "wit_sub": {
+   "printed": "800",
+   "location": "App. C 'Uncertainty on WIT' p.31 ('200 random 800-pair subsets')",
+   "exact": true
+  },
+  "fl_train_ov": {
+   "printed": "166",
+   "location": "App. C p.32 ('166 train')",
+   "exact": true
+  },
+  "fl_val_ov": {
+   "printed": "6",
+   "location": "App. C p.32 ('6 validation')",
+   "exact": true
+  },
+  "fl_test_ov": {
+   "printed": "6",
+   "location": "App. C p.32 ('6 of the 1,000 test photos')",
+   "exact": true
+  },
+  "n_vision": {
+   "printed": "7",
+   "location": "Sec. 5.2 p.14 ('seven vision and three language models')",
+   "exact": true
+  },
+  "n_language": {
+   "printed": "3",
+   "location": "Sec. 5.2 p.14",
+   "exact": true
+  },
+  "train_seeds": {
+   "printed": "3",
+   "location": "Sec. 5.2 p.14 ('three training seeds')",
+   "exact": true
+  },
+  "method_seeds": {
+   "printed": "5",
+   "location": "Sec. 5.2 p.14 ('five method seeds each')",
+   "exact": true
+  },
+  "t1_r1": {
+   "printed": ".044",
+   "location": "Table 1, good-view JEPA R@1 p.7"
+  },
+  "t1_chance_r1": {
+   "printed": ".001",
+   "location": "Table 1, Chance R@1 p.7"
+  },
+  "k32": {
+   "printed": "32",
+   "location": "Table 6 header p.25 (k = 32)",
+   "exact": true
+  },
+  "k128": {
+   "printed": "128",
+   "location": "Table 6 header p.25 (k = 128)",
+   "exact": true
+  },
+  "t6_32_good_flickr_rho": {
+   "printed": ".804",
+   "location": "Table 6 p.25, scene-explained, k = 32, row 'Good-view JEPA'"
+  },
+  "t6_32_good_flickr_err": {
+   "printed": "33.5",
+   "location": "Table 6 p.25, error, k = 32, row 'Good-view JEPA'"
+  },
+  "t6_32_good_flickr_bound": {
+   "printed": "12.6",
+   "location": "Table 6 p.25, bound, k = 32, row 'Good-view JEPA'"
+  },
+  "t6_32_good_flickr_hr": {
+   "printed": ".003",
+   "location": "Table 6 p.25, half-range of scene-explained, k = 32, row 'Good-view JEPA'"
+  },
+  "t6_32_bad_flickr_rho": {
+   "printed": ".655",
+   "location": "Table 6 p.25, scene-explained, k = 32, row 'Bad-view JEPA'"
+  },
+  "t6_32_bad_flickr_err": {
+   "printed": "39.4",
+   "location": "Table 6 p.25, error, k = 32, row 'Bad-view JEPA'"
+  },
+  "t6_32_bad_flickr_bound": {
+   "printed": "22.1",
+   "location": "Table 6 p.25, bound, k = 32, row 'Bad-view JEPA'"
+  },
+  "t6_32_bad_flickr_hr": {
+   "printed": ".005",
+   "location": "Table 6 p.25, half-range of scene-explained, k = 32, row 'Bad-view JEPA'"
+  },
+  "t6_32_nt_flickr_rho": {
+   "printed": ".608",
+   "location": "Table 6 p.25, scene-explained, k = 32, row 'Next-token'"
+  },
+  "t6_32_nt_flickr_err": {
+   "printed": "40.3",
+   "location": "Table 6 p.25, error, k = 32, row 'Next-token'"
+  },
+  "t6_32_nt_flickr_bound": {
+   "printed": "25.1",
+   "location": "Table 6 p.25, bound, k = 32, row 'Next-token'"
+  },
+  "t6_32_nt_flickr_hr": {
+   "printed": ".001",
+   "location": "Table 6 p.25, half-range of scene-explained, k = 32, row 'Next-token'"
+  },
+  "t6_32_good_50M_rho": {
+   "printed": ".802",
+   "location": "Table 6 p.25, scene-explained, k = 32, row 'Good-view JEPA, 50M images'"
+  },
+  "t6_32_good_50M_err": {
+   "printed": "32.4",
+   "location": "Table 6 p.25, error, k = 32, row 'Good-view JEPA, 50M images'"
+  },
+  "t6_32_good_50M_bound": {
+   "printed": "12.7",
+   "location": "Table 6 p.25, bound, k = 32, row 'Good-view JEPA, 50M images'"
+  },
+  "t6_32_bad_50M_rho": {
+   "printed": ".673",
+   "location": "Table 6 p.25, scene-explained, k = 32, row 'Bad-view JEPA, 50M images'"
+  },
+  "t6_32_bad_50M_err": {
+   "printed": "37.6",
+   "location": "Table 6 p.25, error, k = 32, row 'Bad-view JEPA, 50M images'"
+  },
+  "t6_32_bad_50M_bound": {
+   "printed": "20.9",
+   "location": "Table 6 p.25, bound, k = 32, row 'Bad-view JEPA, 50M images'"
+  },
+  "t6_32_nt_50M_rho": {
+   "printed": ".618",
+   "location": "Table 6 p.25, scene-explained, k = 32, row 'Next-token, 50M images'"
+  },
+  "t6_32_nt_50M_err": {
+   "printed": "40.1",
+   "location": "Table 6 p.25, error, k = 32, row 'Next-token, 50M images'"
+  },
+  "t6_32_nt_50M_bound": {
+   "printed": "24.4",
+   "location": "Table 6 p.25, bound, k = 32, row 'Next-token, 50M images'"
+  },
+  "t6_32_good_100M_rho": {
+   "printed": ".806",
+   "location": "Table 6 p.25, scene-explained, k = 32, row 'Good-view JEPA, 100M images'"
+  },
+  "t6_32_good_100M_err": {
+   "printed": "32.0",
+   "location": "Table 6 p.25, error, k = 32, row 'Good-view JEPA, 100M images'"
+  },
+  "t6_32_good_100M_bound": {
+   "printed": "12.4",
+   "location": "Table 6 p.25, bound, k = 32, row 'Good-view JEPA, 100M images'"
+  },
+  "t6_32_good_940M_rho": {
+   "printed": ".830",
+   "location": "Table 6 p.25, scene-explained, k = 32, row 'Good-view JEPA, BERT-B, 940M images'"
+  },
+  "t6_32_good_940M_err": {
+   "printed": "30.0",
+   "location": "Table 6 p.25, error, k = 32, row 'Good-view JEPA, BERT-B, 940M images'"
+  },
+  "t6_32_good_940M_bound": {
+   "printed": "10.9",
+   "location": "Table 6 p.25, bound, k = 32, row 'Good-view JEPA, BERT-B, 940M images'"
+  },
+  "t6_128_good_flickr_rho": {
+   "printed": ".654",
+   "location": "Table 6 p.25, scene-explained, k = 128, row 'Good-view JEPA'"
+  },
+  "t6_128_good_flickr_err": {
+   "printed": "157.0",
+   "location": "Table 6 p.25, error, k = 128, row 'Good-view JEPA'"
+  },
+  "t6_128_good_flickr_bound": {
+   "printed": "88.6",
+   "location": "Table 6 p.25, bound, k = 128, row 'Good-view JEPA'"
+  },
+  "t6_128_good_flickr_hr": {
+   "printed": ".005",
+   "location": "Table 6 p.25, half-range of scene-explained, k = 128, row 'Good-view JEPA'"
+  },
+  "t6_128_bad_flickr_rho": {
+   "printed": ".507",
+   "location": "Table 6 p.25, scene-explained, k = 128, row 'Bad-view JEPA'"
+  },
+  "t6_128_bad_flickr_err": {
+   "printed": "171.5",
+   "location": "Table 6 p.25, error, k = 128, row 'Bad-view JEPA'"
+  },
+  "t6_128_bad_flickr_bound": {
+   "printed": "126.1",
+   "location": "Table 6 p.25, bound, k = 128, row 'Bad-view JEPA'"
+  },
+  "t6_128_bad_flickr_hr": {
+   "printed": ".003",
+   "location": "Table 6 p.25, half-range of scene-explained, k = 128, row 'Bad-view JEPA'"
+  },
+  "t6_128_nt_flickr_rho": {
+   "printed": ".440",
+   "location": "Table 6 p.25, scene-explained, k = 128, row 'Next-token'"
+  },
+  "t6_128_nt_flickr_err": {
+   "printed": "176.6",
+   "location": "Table 6 p.25, error, k = 128, row 'Next-token'"
+  },
+  "t6_128_nt_flickr_bound": {
+   "printed": "143.4",
+   "location": "Table 6 p.25, bound, k = 128, row 'Next-token'"
+  },
+  "t6_128_nt_flickr_hr": {
+   "printed": ".002",
+   "location": "Table 6 p.25, half-range of scene-explained, k = 128, row 'Next-token'"
+  },
+  "t6_128_good_50M_rho": {
+   "printed": ".642",
+   "location": "Table 6 p.25, scene-explained, k = 128, row 'Good-view JEPA, 50M images'"
+  },
+  "t6_128_good_50M_err": {
+   "printed": "156.8",
+   "location": "Table 6 p.25, error, k = 128, row 'Good-view JEPA, 50M images'"
+  },
+  "t6_128_good_50M_bound": {
+   "printed": "91.7",
+   "location": "Table 6 p.25, bound, k = 128, row 'Good-view JEPA, 50M images'"
+  },
+  "t6_128_bad_50M_rho": {
+   "printed": ".506",
+   "location": "Table 6 p.25, scene-explained, k = 128, row 'Bad-view JEPA, 50M images'"
+  },
+  "t6_128_bad_50M_err": {
+   "printed": "168.7",
+   "location": "Table 6 p.25, error, k = 128, row 'Bad-view JEPA, 50M images'"
+  },
+  "t6_128_bad_50M_bound": {
+   "printed": "126.4",
+   "location": "Table 6 p.25, bound, k = 128, row 'Bad-view JEPA, 50M images'"
+  },
+  "t6_128_nt_50M_rho": {
+   "printed": ".483",
+   "location": "Table 6 p.25, scene-explained, k = 128, row 'Next-token, 50M images'"
+  },
+  "t6_128_nt_50M_err": {
+   "printed": "171.0",
+   "location": "Table 6 p.25, error, k = 128, row 'Next-token, 50M images'"
+  },
+  "t6_128_nt_50M_bound": {
+   "printed": "132.3",
+   "location": "Table 6 p.25, bound, k = 128, row 'Next-token, 50M images'"
+  },
+  "t6_128_good_100M_rho": {
+   "printed": ".661",
+   "location": "Table 6 p.25, scene-explained, k = 128, row 'Good-view JEPA, 100M images'"
+  },
+  "t6_128_good_100M_err": {
+   "printed": "153.7",
+   "location": "Table 6 p.25, error, k = 128, row 'Good-view JEPA, 100M images'"
+  },
+  "t6_128_good_100M_bound": {
+   "printed": "86.9",
+   "location": "Table 6 p.25, bound, k = 128, row 'Good-view JEPA, 100M images'"
+  },
+  "t6_128_good_940M_rho": {
+   "printed": ".722",
+   "location": "Table 6 p.25, scene-explained, k = 128, row 'Good-view JEPA, BERT-B, 940M images'"
+  },
+  "t6_128_good_940M_err": {
+   "printed": "145.3",
+   "location": "Table 6 p.25, error, k = 128, row 'Good-view JEPA, BERT-B, 940M images'"
+  },
+  "t6_128_good_940M_bound": {
+   "printed": "71.1",
+   "location": "Table 6 p.25, bound, k = 128, row 'Good-view JEPA, BERT-B, 940M images'"
+  },
+  "two_const": {
+   "printed": "2",
+   "location": "Theorem 3 (bound 2k(1 - rho); uncorrelated embeddings give 2k)",
+   "exact": true
+  },
+  "t7_a2_alt_llava_g_wit": {
+   "printed": ".107",
+   "location": "Table 7 p.25, WIT (DINOv2-B), row '2.24M images, alt-text + two LLaVA recaptions, good'"
+  },
+  "t7_a2_alt_llava_g_sc": {
+   "printed": ".793",
+   "location": "Table 7 p.25, scene-explained, row '2.24M images, alt-text + two LLaVA recaptions, good'"
+  },
+  "t7_a2_alt_para_g_wit": {
+   "printed": ".060",
+   "location": "Table 7 p.25, WIT (DINOv2-B), row '2.24M images, alt-text + text-only paraphrase, good'"
+  },
+  "t7_a2_alt_para_g_sc": {
+   "printed": ".654",
+   "location": "Table 7 p.25, scene-explained, row '2.24M images, alt-text + text-only paraphrase, good'"
+  },
+  "t7_a2_llava_g_wit": {
+   "printed": ".080",
+   "location": "Table 7 p.25, WIT (DINOv2-B), row '2.24M images, two LLaVA recaptions, good'"
+  },
+  "t7_a2_llava_g_sc": {
+   "printed": ".778",
+   "location": "Table 7 p.25, scene-explained, row '2.24M images, two LLaVA recaptions, good'"
+  },
+  "t7_a2_alt_b_wit": {
+   "printed": ".055",
+   "location": "Table 7 p.25, WIT (DINOv2-B), row '2.24M images, alt-text, bad'"
+  },
+  "t7_a2_alt_b_sc": {
+   "printed": ".606",
+   "location": "Table 7 p.25, scene-explained, row '2.24M images, alt-text, bad'"
+  },
+  "t7_a50_alt_llava_g_wit": {
+   "printed": ".125",
+   "location": "Table 7 p.25, WIT (DINOv2-B), row '50M images, alt-text + two LLaVA recaptions, good'"
+  },
+  "t7_a50_alt_llava_g_sc": {
+   "printed": ".802",
+   "location": "Table 7 p.25, scene-explained, row '50M images, alt-text + two LLaVA recaptions, good'"
+  },
+  "t7_a50_llava_g_wit": {
+   "printed": ".096",
+   "location": "Table 7 p.25, WIT (DINOv2-B), row '50M images, two LLaVA recaptions, good'"
+  },
+  "t7_a50_llava_g_sc": {
+   "printed": ".789",
+   "location": "Table 7 p.25, scene-explained, row '50M images, two LLaVA recaptions, good'"
+  },
+  "t7_a50_alt_llava_b_wit": {
+   "printed": ".063",
+   "location": "Table 7 p.25, WIT (DINOv2-B), row '50M images, alt-text + two LLaVA recaptions, bad'"
+  },
+  "t7_a50_alt_llava_b_sc": {
+   "printed": ".673",
+   "location": "Table 7 p.25, scene-explained, row '50M images, alt-text + two LLaVA recaptions, bad'"
+  },
+  "t7_a50_llava_b_wit": {
+   "printed": ".092",
+   "location": "Table 7 p.25, WIT (DINOv2-B), row '50M images, two LLaVA recaptions, bad'"
+  },
+  "t7_a50_llava_b_sc": {
+   "printed": ".734",
+   "location": "Table 7 p.25, scene-explained, row '50M images, two LLaVA recaptions, bad'"
+  },
+  "t7_a50_alt_b_wit": {
+   "printed": ".056",
+   "location": "Table 7 p.25, WIT (DINOv2-B), row '50M images, alt-text, bad'"
+  },
+  "t7_a50_alt_b_sc": {
+   "printed": ".618",
+   "location": "Table 7 p.25, scene-explained, row '50M images, alt-text, bad'"
+  },
+  "t8_default_s0": {
+   "printed": ".248",
+   "location": "Table 8 p.27, last-epoch R@1 seed 0, row 'Default: 2 + 6 views, mask 15%, lr 5e-4, lambda 0.02'"
+  },
+  "t8_default_s1": {
+   "printed": ".260",
+   "location": "Table 8 p.27, last-epoch R@1 seed 1, row 'Default: 2 + 6 views, mask 15%, lr 5e-4, lambda 0.02'"
+  },
+  "t8_default_s2": {
+   "printed": ".230",
+   "location": "Table 8 p.27, last-epoch R@1 seed 2, row 'Default: 2 + 6 views, mask 15%, lr 5e-4, lambda 0.02'"
+  },
+  "t8_default_mean": {
+   "printed": ".246",
+   "location": "Table 8 p.27, mean column, row 'Default: 2 + 6 views, mask 15%, lr 5e-4, lambda 0.02'"
+  },
+  "t8_bert_b_s0": {
+   "printed": ".273",
+   "location": "Table 8 p.27, last-epoch R@1 seed 0, row 'BERT-B (768 wide; lr 1e-4, clipping 1)'"
+  },
+  "t8_bert_b_s1": {
+   "printed": ".252",
+   "location": "Table 8 p.27, last-epoch R@1 seed 1, row 'BERT-B (768 wide; lr 1e-4, clipping 1)'"
+  },
+  "t8_bert_b_s2": {
+   "printed": ".255",
+   "location": "Table 8 p.27, last-epoch R@1 seed 2, row 'BERT-B (768 wide; lr 1e-4, clipping 1)'"
+  },
+  "t8_bert_b_mean": {
+   "printed": ".260",
+   "location": "Table 8 p.27, mean column, row 'BERT-B (768 wide; lr 1e-4, clipping 1)'"
+  },
+  "t8_bert_t_s0": {
+   "printed": ".244",
+   "location": "Table 8 p.27, last-epoch R@1 seed 0, row 'BERT-T (192 wide)'"
+  },
+  "t8_bert_t_s1": {
+   "printed": ".229",
+   "location": "Table 8 p.27, last-epoch R@1 seed 1, row 'BERT-T (192 wide)'"
+  },
+  "t8_bert_t_s2": {
+   "printed": ".228",
+   "location": "Table 8 p.27, last-epoch R@1 seed 2, row 'BERT-T (192 wide)'"
+  },
+  "t8_bert_t_mean": {
+   "printed": ".234",
+   "location": "Table 8 p.27, mean column, row 'BERT-T (192 wide)'"
+  },
+  "t8_no_mask_s0": {
+   "printed": ".236",
+   "location": "Table 8 p.27, last-epoch R@1 seed 0, row 'no masking'"
+  },
+  "t8_no_mask_s1": {
+   "printed": ".246",
+   "location": "Table 8 p.27, last-epoch R@1 seed 1, row 'no masking'"
+  },
+  "t8_no_mask_s2": {
+   "printed": ".244",
+   "location": "Table 8 p.27, last-epoch R@1 seed 2, row 'no masking'"
+  },
+  "t8_no_mask_mean": {
+   "printed": ".242",
+   "location": "Table 8 p.27, mean column, row 'no masking'"
+  },
+  "t8_mask30_s0": {
+   "printed": ".243",
+   "location": "Table 8 p.27, last-epoch R@1 seed 0, row 'mask 30%'"
+  },
+  "t8_mask30_s1": {
+   "printed": "×",
+   "location": "Table 8 p.27, last-epoch R@1 seed 1, row 'mask 30%'"
+  },
+  "t8_mask30_s2": {
+   "printed": ".264",
+   "location": "Table 8 p.27, last-epoch R@1 seed 2, row 'mask 30%'"
+  },
+  "t8_mask30_mean": {
+   "printed": ".254",
+   "location": "Table 8 p.27, mean column, row 'mask 30%'"
+  },
+  "t8_no_trim_s0": {
+   "printed": ".193",
+   "location": "Table 8 p.27, last-epoch R@1 seed 0, row 'no trimming (whole captions)'"
+  },
+  "t8_no_trim_s1": {
+   "printed": ".182",
+   "location": "Table 8 p.27, last-epoch R@1 seed 1, row 'no trimming (whole captions)'"
+  },
+  "t8_no_trim_s2": {
+   "printed": ".180",
+   "location": "Table 8 p.27, last-epoch R@1 seed 2, row 'no trimming (whole captions)'"
+  },
+  "t8_no_trim_mean": {
+   "printed": ".185",
+   "location": "Table 8 p.27, mean column, row 'no trimming (whole captions)'"
+  },
+  "t8_mild_trim_s0": {
+   "printed": ".211",
+   "location": "Table 8 p.27, last-epoch R@1 seed 0, row 'milder trimming'"
+  },
+  "t8_mild_trim_s1": {
+   "printed": ".204",
+   "location": "Table 8 p.27, last-epoch R@1 seed 1, row 'milder trimming'"
+  },
+  "t8_mild_trim_s2": {
+   "printed": ".191",
+   "location": "Table 8 p.27, last-epoch R@1 seed 2, row 'milder trimming'"
+  },
+  "t8_mild_trim_mean": {
+   "printed": ".202",
+   "location": "Table 8 p.27, mean column, row 'milder trimming'"
+  },
+  "t8_v22_s0": {
+   "printed": ".247",
+   "location": "Table 8 p.27, last-epoch R@1 seed 0, row '2 + 2 views'"
+  },
+  "t8_v22_s1": {
+   "printed": "×",
+   "location": "Table 8 p.27, last-epoch R@1 seed 1, row '2 + 2 views'"
+  },
+  "t8_v22_s2": {
+   "printed": "×",
+   "location": "Table 8 p.27, last-epoch R@1 seed 2, row '2 + 2 views'"
+  },
+  "t8_v22_clip_s0": {
+   "printed": ".260",
+   "location": "Table 8 p.27, last-epoch R@1 seed 0, row '2 + 2 views, clipping 1'"
+  },
+  "t8_v22_clip_s1": {
+   "printed": ".258",
+   "location": "Table 8 p.27, last-epoch R@1 seed 1, row '2 + 2 views, clipping 1'"
+  },
+  "t8_v22_clip_s2": {
+   "printed": ".267",
+   "location": "Table 8 p.27, last-epoch R@1 seed 2, row '2 + 2 views, clipping 1'"
+  },
+  "t8_v22_clip_mean": {
+   "printed": ".262",
+   "location": "Table 8 p.27, mean column, row '2 + 2 views, clipping 1'"
+  },
+  "t8_v210_s0": {
+   "printed": ".254",
+   "location": "Table 8 p.27, last-epoch R@1 seed 0, row '2 + 10 views'"
+  },
+  "t8_v210_s1": {
+   "printed": ".247",
+   "location": "Table 8 p.27, last-epoch R@1 seed 1, row '2 + 10 views'"
+  },
+  "t8_v210_s2": {
+   "printed": ".243",
+   "location": "Table 8 p.27, last-epoch R@1 seed 2, row '2 + 10 views'"
+  },
+  "t8_v210_mean": {
+   "printed": ".248",
+   "location": "Table 8 p.27, mean column, row '2 + 10 views'"
+  },
+  "t8_v44_s0": {
+   "printed": ".242",
+   "location": "Table 8 p.27, last-epoch R@1 seed 0, row '4 + 4 views'"
+  },
+  "t8_v44_s1": {
+   "printed": ".249",
+   "location": "Table 8 p.27, last-epoch R@1 seed 1, row '4 + 4 views'"
+  },
+  "t8_v44_s2": {
+   "printed": ".248",
+   "location": "Table 8 p.27, last-epoch R@1 seed 2, row '4 + 4 views'"
+  },
+  "t8_v44_mean": {
+   "printed": ".246",
+   "location": "Table 8 p.27, mean column, row '4 + 4 views'"
+  },
+  "t8_lr2e4_s0": {
+   "printed": ".265",
+   "location": "Table 8 p.27, last-epoch R@1 seed 0, row 'lr 2e-4'"
+  },
+  "t8_lr2e4_s1": {
+   "printed": ".246",
+   "location": "Table 8 p.27, last-epoch R@1 seed 1, row 'lr 2e-4'"
+  },
+  "t8_lr2e4_s2": {
+   "printed": ".253",
+   "location": "Table 8 p.27, last-epoch R@1 seed 2, row 'lr 2e-4'"
+  },
+  "t8_lr2e4_mean": {
+   "printed": ".255",
+   "location": "Table 8 p.27, mean column, row 'lr 2e-4'"
+  },
+  "t8_batch512_s0": {
+   "printed": ".239",
+   "location": "Table 8 p.27, last-epoch R@1 seed 0, row 'batch 512'"
+  },
+  "t8_batch512_s1": {
+   "printed": ".243",
+   "location": "Table 8 p.27, last-epoch R@1 seed 1, row 'batch 512'"
+  },
+  "t8_batch512_s2": {
+   "printed": ".240",
+   "location": "Table 8 p.27, last-epoch R@1 seed 2, row 'batch 512'"
+  },
+  "t8_batch512_mean": {
+   "printed": ".241",
+   "location": "Table 8 p.27, mean column, row 'batch 512'"
+  },
+  "t8_ep100_s0": {
+   "printed": ".233",
+   "location": "Table 8 p.27, last-epoch R@1 seed 0, row '100 epochs'"
+  },
+  "t8_ep100_s1": {
+   "printed": ".261",
+   "location": "Table 8 p.27, last-epoch R@1 seed 1, row '100 epochs'"
+  },
+  "t8_ep100_s2": {
+   "printed": ".248",
+   "location": "Table 8 p.27, last-epoch R@1 seed 2, row '100 epochs'"
+  },
+  "t8_ep100_mean": {
+   "printed": ".247",
+   "location": "Table 8 p.27, mean column, row '100 epochs'"
+  },
+  "t8_lam005c_s0": {
+   "printed": ".238",
+   "location": "Table 8 p.27, 'lambda = 0.005, clipping 1' (one run)"
+  },
+  "t8_lam01c_s0": {
+   "printed": ".202",
+   "location": "Table 8 p.27, 'lambda = 0.1, clipping 1' (one run)"
+  },
+  "t8_ep1000_s0": {
+   "printed": ".242",
+   "location": "Table 8 p.27, '1,000 epochs, stopped at 359' (one run)"
+  },
+  "t2_flickr_nn": {
+   "printed": ".232",
+   "location": "Table 2 p.12, mutual 10-NN, row 'Good-view JEPA (Flickr)'"
+  },
+  "t2_flickr_r1_30k": {
+   "printed": ".346",
+   "location": "Table 2 p.12, R@1 with 30k-pair rotation, row 'Good-view JEPA (Flickr)'"
+  },
+  "t2_flickr_b_nn": {
+   "printed": ".245",
+   "location": "Table 2 p.12, mutual 10-NN, row 'good-view JEPA, BERT-B'"
+  },
+  "t2_flickr_b_r1_30k": {
+   "printed": ".363",
+   "location": "Table 2 p.12, R@1 with 30k-pair rotation, row 'good-view JEPA, BERT-B'"
+  },
+  "t2_coco_t_nn": {
+   "printed": ".228",
+   "location": "Table 2 p.12, mutual 10-NN, row 'good, BERT-T, +COCO'"
+  },
+  "t2_coco_t_r1_30k": {
+   "printed": ".335",
+   "location": "Table 2 p.12, R@1 with 30k-pair rotation, row 'good, BERT-T, +COCO'"
+  },
+  "t2_coco_s_nn": {
+   "printed": ".228",
+   "location": "Table 2 p.12, mutual 10-NN, row 'good, +COCO'"
+  },
+  "t2_coco_s_r1_30k": {
+   "printed": ".367",
+   "location": "Table 2 p.12, R@1 with 30k-pair rotation, row 'good, +COCO'"
+  },
+  "t2_coco_b_nn": {
+   "printed": ".233",
+   "location": "Table 2 p.12, mutual 10-NN, row 'good, BERT-B, +COCO'"
+  },
+  "t2_coco_b_r1_30k": {
+   "printed": ".400",
+   "location": "Table 2 p.12, R@1 with 30k-pair rotation, row 'good, BERT-B, +COCO'"
+  },
+  "t2_coco_l_nn": {
+   "printed": ".227",
+   "location": "Table 2 p.12, mutual 10-NN, row 'good, BERT-L, +COCO'"
+  },
+  "t2_coco_l_r1_30k": {
+   "printed": ".376",
+   "location": "Table 2 p.12, R@1 with 30k-pair rotation, row 'good, BERT-L, +COCO'"
+  },
+  "t2_r2_nn": {
+   "printed": ".204",
+   "location": "Table 2 p.12, mutual 10-NN, row 'texts of 2.16M images'"
+  },
+  "t2_r2_b_nn": {
+   "printed": ".214",
+   "location": "Table 2 p.12, mutual 10-NN, row 'texts of 2.16M images, BERT-B'"
+  },
+  "t2_r10_nn": {
+   "printed": ".205",
+   "location": "Table 2 p.12, mutual 10-NN, row 'texts of 10M images'"
+  },
+  "t2_r10_r1_30k": {
+   "printed": ".348",
+   "location": "Table 2 p.12, R@1 with 30k-pair rotation, row 'texts of 10M images'"
+  },
+  "t2_r10_b_nn": {
+   "printed": ".219",
+   "location": "Table 2 p.12, mutual 10-NN, row 'texts of 10M images, BERT-B'"
+  },
+  "t2_r50_nn": {
+   "printed": ".219",
+   "location": "Table 2 p.12, mutual 10-NN, row 'texts of 50M images'"
+  },
+  "t2_r50_r1_30k": {
+   "printed": ".376",
+   "location": "Table 2 p.12, R@1 with 30k-pair rotation, row 'texts of 50M images'"
+  },
+  "t2_r50_b_nn": {
+   "printed": ".236",
+   "location": "Table 2 p.12, mutual 10-NN, row 'texts of 50M images, BERT-B'"
+  },
+  "t2_r50_b_r1_30k": {
+   "printed": ".408",
+   "location": "Table 2 p.12, R@1 with 30k-pair rotation, row 'texts of 50M images, BERT-B'"
+  },
+  "t2_r100_nn": {
+   "printed": ".229",
+   "location": "Table 2 p.12, mutual 10-NN, row 'texts of 100M images'"
+  },
+  "t2_r100_r1_30k": {
+   "printed": ".402",
+   "location": "Table 2 p.12, R@1 with 30k-pair rotation, row 'texts of 100M images'"
+  },
+  "t2_r940_nn": {
+   "printed": ".257",
+   "location": "Table 2 p.12, mutual 10-NN, row 'texts of 940M, BERT-B'"
+  },
+  "t2_mpnet_r1_30k": {
+   "printed": ".481",
+   "location": "Table 2 p.12, all-mpnet-base-v2 R@1 30k"
+  },
+  "t2_clip_r1_30k": {
+   "printed": ".489",
+   "location": "Table 2 p.12, CLIP B/32 text R@1 30k"
+  },
+  "t2_bad_r1_30k": {
+   "printed": ".207",
+   "location": "Table 2 p.12, bad-view JEPA R@1 30k"
+  },
+  "t2_nt_r1_30k": {
+   "printed": ".213",
+   "location": "Table 2 p.12, next-token R@1 30k"
+  },
+  "t2_ntp_r1_30k": {
+   "printed": ".247",
+   "location": "Table 2 p.12, next-token, pairs R@1 30k"
+  },
+  "t2_good_r1_1k": {
+   "printed": ".246",
+   "location": "Table 2 p.12, good-view JEPA R@1 1k pairs"
+  },
+  "t2_bad_r1_1k": {
+   "printed": ".133",
+   "location": "Table 2 p.12, bad-view JEPA R@1 1k pairs"
+  },
+  "t2_nt_r1_1k": {
+   "printed": ".118",
+   "location": "Table 2 p.12, next-token R@1 1k pairs"
+  },
+  "t4_bertb_wit_2m": {
+   "printed": ".109",
+   "location": "Sec. 4.1 p.11, BERT-B WIT with the texts of 2.16M images"
+  },
+  "t4_bertb_wit_50m": {
+   "printed": ".116",
+   "location": "Sec. 4.1 p.11, BERT-B WIT with the texts of 50M images"
+  },
+  "t4_berts_wit_2m": {
+   "printed": ".108",
+   "location": "Sec. 4.1 p.10 and Table 15 p.33, BERT-S WIT at 2.16M images"
+  },
+  "t4_berts_wit_50m": {
+   "printed": ".125",
+   "location": "Sec. 4.1 p.10 and Table 15 p.33, BERT-S WIT at 50M images"
+  },
+  "t9_cider_1014": {
+   "printed": ".396",
+   "location": "Table 9 p.27, Image -> rotation (1,014 pairs) -> decode, CIDEr"
+  },
+  "t9_cider_random": {
+   "printed": ".043",
+   "location": "Table 9 p.27, Random rotation, CIDEr"
+  },
+  "t9_cider_ret1014": {
+   "printed": ".158",
+   "location": "Table 9 p.27, Retrieve nearest caption (1,014 pairs), CIDEr"
+  },
+  "t9_bleu_random": {
+   "printed": ".059",
+   "location": "Table 9 p.27, Random rotation, BLEU-4"
+  },
+  "t9_bleu_ret1014": {
+   "printed": ".054",
+   "location": "Table 9 p.27, Retrieve nearest caption (1,014 pairs), BLEU-4"
+  },
+  "t9_cider_30pairs": {
+   "printed": ".169",
+   "location": "Table 9 p.27, + unpaired refinement (30 pairs), CIDEr"
+  },
+  "t10_flickr_lin": {
+   "printed": ".531",
+   "location": "Table 10 p.29, 'any linear map' row (no consensus), Flickr"
+  },
+  "t10_flickr_rot": {
+   "printed": ".504",
+   "location": "Table 10 p.29, decoder first trained on 4M web sentences, Flickr"
+  },
+  "t10_coco_lin": {
+   "printed": ".635",
+   "location": "Table 10 p.29, 'any linear map' row, COCO"
+  },
+  "t10_coco_rot": {
+   "printed": ".802",
+   "location": "Table 10 p.29, decoder first trained on 4M web sentences, COCO"
+  },
+  "t10_flickr_mlp": {
+   "printed": ".498",
+   "location": "Table 10 p.29, two-layer MLP row, Flickr"
+  },
+  "t10_coco_mlp": {
+   "printed": ".585",
+   "location": "Table 10 p.29, two-layer MLP row, COCO"
+  },
+  "c_cos": {
+   "printed": ".3",
+   "location": "Sec. 5.1 p.13 ('mean cosine c ~ .3')"
+  },
+  "c_val": {
+   "printed": ".29",
+   "location": "Sec. 5.1 p.13; App. C 'Decoder noise' p.30 ('.29 on held-out validation pairs')"
+  },
+  "c_test": {
+   "printed": ".33",
+   "location": "Sec. 5.1 p.13; App. C p.30 ('.33 on test pairs')"
+  },
+  "c_web": {
+   "printed": ".47",
+   "location": "App. C 'Scaling the captioner' p.30 ('cosine c = .47')"
+  },
+  "sigma_3": {
+   "printed": "3",
+   "location": "Sec. 5.1 p.13 ('we use sigma = 3')",
+   "exact": true
+  },
+  "t4_in100_ours": {
+   "printed": "64.4",
+   "location": "Table 4 p.14, good-view JEPA 109M, IN-100"
+  },
+  "t4_in100_qwen": {
+   "printed": "47.6",
+   "location": "Table 4 p.14, Qwen3-8B rerun, IN-100"
+  },
+  "t4_c100_ours": {
+   "printed": "67.2",
+   "location": "Table 4 p.14, good-view JEPA 109M, C-100"
+  },
+  "t4_c100_qwen": {
+   "printed": "61.7",
+   "location": "Table 4 p.14, Qwen3-8B rerun, C-100"
+  },
+  "t4_c10_ours": {
+   "printed": "86.0",
+   "location": "Table 4 p.14, good-view JEPA 109M, C-10"
+  },
+  "t4_best_c10": {
+   "printed": "82",
+   "location": "Table 4 p.14, their best, any setting, C-10"
+  },
+  "t4_best_c100": {
+   "printed": "62",
+   "location": "Table 4 p.14, their best, any setting, C-100"
+  },
+  "t4_best_in100": {
+   "printed": "56",
+   "location": "Table 4 p.14, their best, any setting, IN-100"
+  },
+  "t4_mpnet": {
+   "printed": ".043",
+   "location": "Table 4 p.14, MPNet rerun FOSCTTM"
+  },
+  "t4_mpnet_c10": {
+   "printed": "70.2",
+   "location": "Table 4 p.14, MPNet rerun C-10"
+  },
+  "t4_mpnet_c100": {
+   "printed": "45.6",
+   "location": "Table 4 p.14, MPNet rerun C-100"
+  },
+  "t4_mpnet_in100": {
+   "printed": "45.4",
+   "location": "Table 4 p.14, MPNet rerun IN-100"
+  },
+  "flk_zero_pair": {
+   "printed": ".164",
+   "location": "App. C 'Alignment without any pair, in detail' p.30 (R@1 .164)"
+  },
+  "t14_s0_wit": {
+   "printed": ".191",
+   "location": "Table 14 p.33, BERT-B 940M images 900M samples (seed 0), WIT"
+  },
+  "t14_s1_wit": {
+   "printed": ".181",
+   "location": "Table 14 p.33, BERT-B seed 1, WIT"
+  },
+  "t14_s2_wit": {
+   "printed": ".179",
+   "location": "Table 14 p.33, BERT-B seed 2, WIT"
+  },
+  "t14_s3_wit": {
+   "printed": ".121",
+   "location": "Table 14 p.33, BERT-B (twice effective SIGReg weight), WIT"
+  },
+  "t14_s0_r1": {
+   "printed": ".464",
+   "location": "Table 14 p.33, BERT-B seed 0, Flickr R@1"
+  },
+  "t14_s1_r1": {
+   "printed": ".484",
+   "location": "Table 14 p.33, BERT-B seed 1, Flickr R@1"
+  },
+  "t14_s2_r1": {
+   "printed": ".485",
+   "location": "Table 14 p.33, BERT-B seed 2, Flickr R@1"
+  },
+  "t14_nt0_wit": {
+   "printed": ".109",
+   "location": "Table 14 p.33, next-token seed 0, WIT"
+  },
+  "t14_nt1_wit": {
+   "printed": ".111",
+   "location": "Table 14 p.33, next-token seed 1, WIT"
+  },
+  "t14_nt2_wit": {
+   "printed": ".112",
+   "location": "Table 14 p.33, next-token seed 2, WIT"
+  },
+  "t14_nt0_r1": {
+   "printed": ".346",
+   "location": "Table 14 p.33, next-token seed 0, Flickr R@1"
+  },
+  "t14_nt1_r1": {
+   "printed": ".332",
+   "location": "Table 14 p.33, next-token seed 1, Flickr R@1"
+  },
+  "t14_nt2_r1": {
+   "printed": ".328",
+   "location": "Table 14 p.33, next-token seed 2, Flickr R@1"
+  },
+  "s50_0": {
+   "printed": ".129",
+   "location": "App. C 'Uncertainty on WIT' p.31-32 ('.129, .118 and .127'; seed 0 first)"
+  },
+  "s50_1": {
+   "printed": ".118",
+   "location": "App. C 'Uncertainty on WIT' p.32"
+  },
+  "s50_2": {
+   "printed": ".127",
+   "location": "App. C 'Uncertainty on WIT' p.32"
+  },
+  "t15_109_s": {
+   "printed": ".166",
+   "location": "Table 15 p.33, 109M column, DINOv2 ViT-S/14"
+  },
+  "t15_109_b": {
+   "printed": ".184",
+   "location": "Table 15 p.33, 109M column, DINOv2 ViT-B/14"
+  },
+  "t15_109_l": {
+   "printed": ".196",
+   "location": "Table 15 p.33, 109M column, DINOv2 ViT-L/14"
+  },
+  "t15_109_g": {
+   "printed": ".197",
+   "location": "Table 15 p.33, 109M column, DINOv2 ViT-g/14"
+  },
+  "g16": {
+   "printed": "16",
+   "location": "App. C p.32 ('16 GPUs of 128')",
+   "exact": true
+  },
+  "g8": {
+   "printed": "8",
+   "location": "App. C p.32 ('8 GPUs of 256')",
+   "exact": true
+  },
+  "g2": {
+   "printed": "2",
+   "location": "App. C p.32 ('2 GPUs of 128')",
+   "exact": true
+  },
+  "pb128": {
+   "printed": "128",
+   "location": "App. C p.32 (per-GPU batch 128)",
+   "exact": true
+  },
+  "pb256": {
+   "printed": "256",
+   "location": "App. C p.32 (per-GPU batch 256); single-GPU reference, Sec. 3 Setup p.7",
+   "exact": true
+  },
+  "lam_ref": {
+   "printed": ".02",
+   "location": "Sec. 3 Setup p.7 (SIGReg lambda = 0.02, single GPU)",
+   "exact": true
+  },
+  "b512": {
+   "printed": "512",
+   "location": "Table 8 'batch 512' p.27",
+   "exact": true
+  },
+  "v_g": {
+   "printed": "2",
+   "location": "Table 8 caption p.27 ('2 global'); App. B p.23",
+   "exact": true
+  },
+  "v_l6": {
+   "printed": "6",
+   "location": "Table 8 caption p.27 ('6 local')",
+   "exact": true
+  },
+  "v_l2": {
+   "printed": "2",
+   "location": "Table 8 row '2 + 2 views' p.27",
+   "exact": true
+  },
+  "v_l10": {
+   "printed": "10",
+   "location": "Table 8 row '2 + 10 views' p.27",
+   "exact": true
+  },
+  "t16_q05_0": {
+   "printed": ".092",
+   "location": "Table 16 p.34, WIT DINOv2-S, row 'Qwen2.5-0.5B'"
+  },
+  "t16_q05_1": {
+   "printed": ".102",
+   "location": "Table 16 p.34, WIT DINOv2-B, row 'Qwen2.5-0.5B'"
+  },
+  "t16_q05_2": {
+   "printed": ".114",
+   "location": "Table 16 p.34, WIT DINOv2-L, row 'Qwen2.5-0.5B'"
+  },
+  "t16_q05_3": {
+   "printed": ".115",
+   "location": "Table 16 p.34, WIT DINOv2-g, row 'Qwen2.5-0.5B'"
+  },
+  "t16_q05_4": {
+   "printed": ".318",
+   "location": "Table 16 p.34, WIT CKA B, row 'Qwen2.5-0.5B'"
+  },
+  "t16_q05_5": {
+   "printed": ".100",
+   "location": "Table 16 p.34, COCO 10-NN B, row 'Qwen2.5-0.5B'"
+  },
+  "t16_q05_6": {
+   "printed": ".571",
+   "location": "Table 16 p.34, COCO CKA B, row 'Qwen2.5-0.5B'"
+  },
+  "t16_q15_0": {
+   "printed": ".101",
+   "location": "Table 16 p.34, WIT DINOv2-S, row 'Qwen2.5-1.5B'"
+  },
+  "t16_q15_1": {
+   "printed": ".108",
+   "location": "Table 16 p.34, WIT DINOv2-B, row 'Qwen2.5-1.5B'"
+  },
+  "t16_q15_2": {
+   "printed": ".123",
+   "location": "Table 16 p.34, WIT DINOv2-L, row 'Qwen2.5-1.5B'"
+  },
+  "t16_q15_3": {
+   "printed": ".124",
+   "location": "Table 16 p.34, WIT DINOv2-g, row 'Qwen2.5-1.5B'"
+  },
+  "t16_q15_4": {
+   "printed": ".324",
+   "location": "Table 16 p.34, WIT CKA B, row 'Qwen2.5-1.5B'"
+  },
+  "t16_q15_5": {
+   "printed": ".089",
+   "location": "Table 16 p.34, COCO 10-NN B, row 'Qwen2.5-1.5B'"
+  },
+  "t16_q15_6": {
+   "printed": ".538",
+   "location": "Table 16 p.34, COCO CKA B, row 'Qwen2.5-1.5B'"
+  },
+  "t16_q3_0": {
+   "printed": ".110",
+   "location": "Table 16 p.34, WIT DINOv2-S, row 'Qwen2.5-3B'"
+  },
+  "t16_q3_1": {
+   "printed": ".125",
+   "location": "Table 16 p.34, WIT DINOv2-B, row 'Qwen2.5-3B'"
+  },
+  "t16_q3_2": {
+   "printed": ".139",
+   "location": "Table 16 p.34, WIT DINOv2-L, row 'Qwen2.5-3B'"
+  },
+  "t16_q3_3": {
+   "printed": ".141",
+   "location": "Table 16 p.34, WIT DINOv2-g, row 'Qwen2.5-3B'"
+  },
+  "t16_q3_4": {
+   "printed": ".363",
+   "location": "Table 16 p.34, WIT CKA B, row 'Qwen2.5-3B'"
+  },
+  "t16_q3_5": {
+   "printed": ".099",
+   "location": "Table 16 p.34, COCO 10-NN B, row 'Qwen2.5-3B'"
+  },
+  "t16_q3_6": {
+   "printed": ".550",
+   "location": "Table 16 p.34, COCO CKA B, row 'Qwen2.5-3B'"
+  },
+  "t16_q7_0": {
+   "printed": ".110",
+   "location": "Table 16 p.34, WIT DINOv2-S, row 'Qwen2.5-7B'"
+  },
+  "t16_q7_1": {
+   "printed": ".118",
+   "location": "Table 16 p.34, WIT DINOv2-B, row 'Qwen2.5-7B'"
+  },
+  "t16_q7_2": {
+   "printed": ".137",
+   "location": "Table 16 p.34, WIT DINOv2-L, row 'Qwen2.5-7B'"
+  },
+  "t16_q7_3": {
+   "printed": ".133",
+   "location": "Table 16 p.34, WIT DINOv2-g, row 'Qwen2.5-7B'"
+  },
+  "t16_q7_4": {
+   "printed": ".353",
+   "location": "Table 16 p.34, WIT CKA B, row 'Qwen2.5-7B'"
+  },
+  "t16_q7_5": {
+   "printed": ".101",
+   "location": "Table 16 p.34, COCO 10-NN B, row 'Qwen2.5-7B'"
+  },
+  "t16_q7_6": {
+   "printed": ".535",
+   "location": "Table 16 p.34, COCO CKA B, row 'Qwen2.5-7B'"
+  },
+  "t16_q14_0": {
+   "printed": ".119",
+   "location": "Table 16 p.34, WIT DINOv2-S, row 'Qwen2.5-14B'"
+  },
+  "t16_q14_1": {
+   "printed": ".130",
+   "location": "Table 16 p.34, WIT DINOv2-B, row 'Qwen2.5-14B'"
+  },
+  "t16_q14_2": {
+   "printed": ".147",
+   "location": "Table 16 p.34, WIT DINOv2-L, row 'Qwen2.5-14B'"
+  },
+  "t16_q14_3": {
+   "printed": ".148",
+   "location": "Table 16 p.34, WIT DINOv2-g, row 'Qwen2.5-14B'"
+  },
+  "t16_q14_4": {
+   "printed": ".333",
+   "location": "Table 16 p.34, WIT CKA B, row 'Qwen2.5-14B'"
+  },
+  "t16_q14_5": {
+   "printed": ".106",
+   "location": "Table 16 p.34, COCO 10-NN B, row 'Qwen2.5-14B'"
+  },
+  "t16_q14_6": {
+   "printed": ".539",
+   "location": "Table 16 p.34, COCO CKA B, row 'Qwen2.5-14B'"
+  },
+  "t16_q32_0": {
+   "printed": ".116",
+   "location": "Table 16 p.34, WIT DINOv2-S, row 'Qwen2.5-32B'"
+  },
+  "t16_q32_1": {
+   "printed": ".128",
+   "location": "Table 16 p.34, WIT DINOv2-B, row 'Qwen2.5-32B'"
+  },
+  "t16_q32_2": {
+   "printed": ".145",
+   "location": "Table 16 p.34, WIT DINOv2-L, row 'Qwen2.5-32B'"
+  },
+  "t16_q32_3": {
+   "printed": ".144",
+   "location": "Table 16 p.34, WIT DINOv2-g, row 'Qwen2.5-32B'"
+  },
+  "t16_q32_4": {
+   "printed": ".336",
+   "location": "Table 16 p.34, WIT CKA B, row 'Qwen2.5-32B'"
+  },
+  "t16_q32_5": {
+   "printed": ".104",
+   "location": "Table 16 p.34, COCO 10-NN B, row 'Qwen2.5-32B'"
+  },
+  "t16_q32_6": {
+   "printed": ".533",
+   "location": "Table 16 p.34, COCO CKA B, row 'Qwen2.5-32B'"
+  },
+  "t16_q72_0": {
+   "printed": ".138",
+   "location": "Table 16 p.34, WIT DINOv2-S, row 'Qwen2.5-72B'"
+  },
+  "t16_q72_1": {
+   "printed": ".154",
+   "location": "Table 16 p.34, WIT DINOv2-B, row 'Qwen2.5-72B'"
+  },
+  "t16_q72_2": {
+   "printed": ".166",
+   "location": "Table 16 p.34, WIT DINOv2-L, row 'Qwen2.5-72B'"
+  },
+  "t16_q72_3": {
+   "printed": ".169",
+   "location": "Table 16 p.34, WIT DINOv2-g, row 'Qwen2.5-72B'"
+  },
+  "t16_q72_4": {
+   "printed": ".418",
+   "location": "Table 16 p.34, WIT CKA B, row 'Qwen2.5-72B'"
+  },
+  "t16_q72_5": {
+   "printed": ".108",
+   "location": "Table 16 p.34, COCO 10-NN B, row 'Qwen2.5-72B'"
+  },
+  "t16_q72_6": {
+   "printed": ".534",
+   "location": "Table 16 p.34, COCO CKA B, row 'Qwen2.5-72B'"
+  },
+  "t16_mis_0": {
+   "printed": ".126",
+   "location": "Table 16 p.34, WIT DINOv2-S, row 'Mistral-7B'"
+  },
+  "t16_mis_1": {
+   "printed": ".140",
+   "location": "Table 16 p.34, WIT DINOv2-B, row 'Mistral-7B'"
+  },
+  "t16_mis_2": {
+   "printed": ".157",
+   "location": "Table 16 p.34, WIT DINOv2-L, row 'Mistral-7B'"
+  },
+  "t16_mis_3": {
+   "printed": ".157",
+   "location": "Table 16 p.34, WIT DINOv2-g, row 'Mistral-7B'"
+  },
+  "t16_mis_4": {
+   "printed": ".349",
+   "location": "Table 16 p.34, WIT CKA B, row 'Mistral-7B'"
+  },
+  "t16_mis_5": {
+   "printed": ".112",
+   "location": "Table 16 p.34, COCO 10-NN B, row 'Mistral-7B'"
+  },
+  "t16_mis_6": {
+   "printed": ".539",
+   "location": "Table 16 p.34, COCO CKA B, row 'Mistral-7B'"
+  },
+  "t16_l8_0": {
+   "printed": ".130",
+   "location": "Table 16 p.34, WIT DINOv2-S, row 'Llama-3-8B'"
+  },
+  "t16_l8_1": {
+   "printed": ".145",
+   "location": "Table 16 p.34, WIT DINOv2-B, row 'Llama-3-8B'"
+  },
+  "t16_l8_2": {
+   "printed": ".165",
+   "location": "Table 16 p.34, WIT DINOv2-L, row 'Llama-3-8B'"
+  },
+  "t16_l8_3": {
+   "printed": ".164",
+   "location": "Table 16 p.34, WIT DINOv2-g, row 'Llama-3-8B'"
+  },
+  "t16_l8_4": {
+   "printed": ".377",
+   "location": "Table 16 p.34, WIT CKA B, row 'Llama-3-8B'"
+  },
+  "t16_l8_5": {
+   "printed": ".109",
+   "location": "Table 16 p.34, COCO 10-NN B, row 'Llama-3-8B'"
+  },
+  "t16_l8_6": {
+   "printed": ".599",
+   "location": "Table 16 p.34, COCO CKA B, row 'Llama-3-8B'"
+  },
+  "t16_l70_0": {
+   "printed": ".136",
+   "location": "Table 16 p.34, WIT DINOv2-S, row 'Llama-3-70B'"
+  },
+  "t16_l70_1": {
+   "printed": ".151",
+   "location": "Table 16 p.34, WIT DINOv2-B, row 'Llama-3-70B'"
+  },
+  "t16_l70_2": {
+   "printed": ".166",
+   "location": "Table 16 p.34, WIT DINOv2-L, row 'Llama-3-70B'"
+  },
+  "t16_l70_3": {
+   "printed": ".166",
+   "location": "Table 16 p.34, WIT DINOv2-g, row 'Llama-3-70B'"
+  },
+  "t16_l70_4": {
+   "printed": ".380",
+   "location": "Table 16 p.34, WIT CKA B, row 'Llama-3-70B'"
+  },
+  "t16_l70_5": {
+   "printed": ".113",
+   "location": "Table 16 p.34, COCO 10-NN B, row 'Llama-3-70B'"
+  },
+  "t16_l70_6": {
+   "printed": ".587",
+   "location": "Table 16 p.34, COCO CKA B, row 'Llama-3-70B'"
+  },
+  "t16_ours_0": {
+   "printed": ".166",
+   "location": "Table 16 p.34, WIT DINOv2-S, row 'ours: good-view text JEPA, 109M'"
+  },
+  "t16_ours_1": {
+   "printed": ".184",
+   "location": "Table 16 p.34, WIT DINOv2-B, row 'ours: good-view text JEPA, 109M'"
+  },
+  "t16_ours_2": {
+   "printed": ".196",
+   "location": "Table 16 p.34, WIT DINOv2-L, row 'ours: good-view text JEPA, 109M'"
+  },
+  "t16_ours_3": {
+   "printed": ".197",
+   "location": "Table 16 p.34, WIT DINOv2-g, row 'ours: good-view text JEPA, 109M'"
+  },
+  "t16_ours_4": {
+   "printed": ".507",
+   "location": "Table 16 p.34, WIT CKA B, row 'ours: good-view text JEPA, 109M'"
+  },
+  "t16_ours_5": {
+   "printed": ".161",
+   "location": "Table 16 p.34, COCO 10-NN B, row 'ours: good-view text JEPA, 109M'"
+  },
+  "t16_ours_6": {
+   "printed": ".622",
+   "location": "Table 16 p.34, COCO CKA B, row 'ours: good-view text JEPA, 109M'"
+  },
+  "t17_ours940_0": {
+   "printed": ".161",
+   "location": "Table 17 p.35, mutual 10-NN DINOv2-B, row 'ours940'"
+  },
+  "t17_ours940_1": {
+   "printed": ".169",
+   "location": "Table 17 p.35, mutual 10-NN DINOv2-g, row 'ours940'"
+  },
+  "t17_ours940_2": {
+   "printed": ".622",
+   "location": "Table 17 p.35, CKA DINOv2-B, row 'ours940'"
+  },
+  "t17_ours940_3": {
+   "printed": ".667",
+   "location": "Table 17 p.35, CKA DINOv2-g, row 'ours940'"
+  },
+  "t17_ours100_0": {
+   "printed": ".134",
+   "location": "Table 17 p.35, mutual 10-NN DINOv2-B, row 'ours100'"
+  },
+  "t17_ours100_1": {
+   "printed": ".140",
+   "location": "Table 17 p.35, mutual 10-NN DINOv2-g, row 'ours100'"
+  },
+  "t17_ours100_2": {
+   "printed": ".587",
+   "location": "Table 17 p.35, CKA DINOv2-B, row 'ours100'"
+  },
+  "t17_ours100_3": {
+   "printed": ".598",
+   "location": "Table 17 p.35, CKA DINOv2-g, row 'ours100'"
+  },
+  "t17_ours50_0": {
+   "printed": ".126",
+   "location": "Table 17 p.35, mutual 10-NN DINOv2-B, row 'ours50'"
+  },
+  "t17_ours50_1": {
+   "printed": ".135",
+   "location": "Table 17 p.35, mutual 10-NN DINOv2-g, row 'ours50'"
+  },
+  "t17_ours50_2": {
+   "printed": ".578",
+   "location": "Table 17 p.35, CKA DINOv2-B, row 'ours50'"
+  },
+  "t17_ours50_3": {
+   "printed": ".576",
+   "location": "Table 17 p.35, CKA DINOv2-g, row 'ours50'"
+  },
+  "t17_bad50_0": {
+   "printed": ".085",
+   "location": "Table 17 p.35, mutual 10-NN DINOv2-B, row 'bad50'"
+  },
+  "t17_bad50_1": {
+   "printed": ".090",
+   "location": "Table 17 p.35, mutual 10-NN DINOv2-g, row 'bad50'"
+  },
+  "t17_bad50_2": {
+   "printed": ".447",
+   "location": "Table 17 p.35, CKA DINOv2-B, row 'bad50'"
+  },
+  "t17_bad50_3": {
+   "printed": ".423",
+   "location": "Table 17 p.35, CKA DINOv2-g, row 'bad50'"
+  },
+  "t17_nt50_0": {
+   "printed": ".091",
+   "location": "Table 17 p.35, mutual 10-NN DINOv2-B, row 'nt50'"
+  },
+  "t17_nt50_1": {
+   "printed": ".096",
+   "location": "Table 17 p.35, mutual 10-NN DINOv2-g, row 'nt50'"
+  },
+  "t17_nt50_2": {
+   "printed": ".522",
+   "location": "Table 17 p.35, CKA DINOv2-B, row 'nt50'"
+  },
+  "t17_nt50_3": {
+   "printed": ".487",
+   "location": "Table 17 p.35, CKA DINOv2-g, row 'nt50'"
+  },
+  "t17_q05_0": {
+   "printed": ".100",
+   "location": "Table 17 p.35, mutual 10-NN DINOv2-B, row 'q05'"
+  },
+  "t17_q05_1": {
+   "printed": ".105",
+   "location": "Table 17 p.35, mutual 10-NN DINOv2-g, row 'q05'"
+  },
+  "t17_q05_2": {
+   "printed": ".571",
+   "location": "Table 17 p.35, CKA DINOv2-B, row 'q05'"
+  },
+  "t17_q05_3": {
+   "printed": ".529",
+   "location": "Table 17 p.35, CKA DINOv2-g, row 'q05'"
+  },
+  "t17_q15_0": {
+   "printed": ".089",
+   "location": "Table 17 p.35, mutual 10-NN DINOv2-B, row 'q15'"
+  },
+  "t17_q15_1": {
+   "printed": ".095",
+   "location": "Table 17 p.35, mutual 10-NN DINOv2-g, row 'q15'"
+  },
+  "t17_q15_2": {
+   "printed": ".538",
+   "location": "Table 17 p.35, CKA DINOv2-B, row 'q15'"
+  },
+  "t17_q15_3": {
+   "printed": ".505",
+   "location": "Table 17 p.35, CKA DINOv2-g, row 'q15'"
+  },
+  "t17_q3_0": {
+   "printed": ".099",
+   "location": "Table 17 p.35, mutual 10-NN DINOv2-B, row 'q3'"
+  },
+  "t17_q3_1": {
+   "printed": ".104",
+   "location": "Table 17 p.35, mutual 10-NN DINOv2-g, row 'q3'"
+  },
+  "t17_q3_2": {
+   "printed": ".550",
+   "location": "Table 17 p.35, CKA DINOv2-B, row 'q3'"
+  },
+  "t17_q3_3": {
+   "printed": ".525",
+   "location": "Table 17 p.35, CKA DINOv2-g, row 'q3'"
+  },
+  "t17_q7_0": {
+   "printed": ".101",
+   "location": "Table 17 p.35, mutual 10-NN DINOv2-B, row 'q7'"
+  },
+  "t17_q7_1": {
+   "printed": ".107",
+   "location": "Table 17 p.35, mutual 10-NN DINOv2-g, row 'q7'"
+  },
+  "t17_q7_2": {
+   "printed": ".535",
+   "location": "Table 17 p.35, CKA DINOv2-B, row 'q7'"
+  },
+  "t17_q7_3": {
+   "printed": ".510",
+   "location": "Table 17 p.35, CKA DINOv2-g, row 'q7'"
+  },
+  "t17_q14_0": {
+   "printed": ".106",
+   "location": "Table 17 p.35, mutual 10-NN DINOv2-B, row 'q14'"
+  },
+  "t17_q14_1": {
+   "printed": ".112",
+   "location": "Table 17 p.35, mutual 10-NN DINOv2-g, row 'q14'"
+  },
+  "t17_q14_2": {
+   "printed": ".539",
+   "location": "Table 17 p.35, CKA DINOv2-B, row 'q14'"
+  },
+  "t17_q14_3": {
+   "printed": ".526",
+   "location": "Table 17 p.35, CKA DINOv2-g, row 'q14'"
+  },
+  "t17_q32_0": {
+   "printed": ".104",
+   "location": "Table 17 p.35, mutual 10-NN DINOv2-B, row 'q32'"
+  },
+  "t17_q32_1": {
+   "printed": ".109",
+   "location": "Table 17 p.35, mutual 10-NN DINOv2-g, row 'q32'"
+  },
+  "t17_q32_2": {
+   "printed": ".533",
+   "location": "Table 17 p.35, CKA DINOv2-B, row 'q32'"
+  },
+  "t17_q32_3": {
+   "printed": ".521",
+   "location": "Table 17 p.35, CKA DINOv2-g, row 'q32'"
+  },
+  "t17_q72_0": {
+   "printed": ".108",
+   "location": "Table 17 p.35, mutual 10-NN DINOv2-B, row 'q72'"
+  },
+  "t17_q72_1": {
+   "printed": ".113",
+   "location": "Table 17 p.35, mutual 10-NN DINOv2-g, row 'q72'"
+  },
+  "t17_q72_2": {
+   "printed": ".534",
+   "location": "Table 17 p.35, CKA DINOv2-B, row 'q72'"
+  },
+  "t17_q72_3": {
+   "printed": ".521",
+   "location": "Table 17 p.35, CKA DINOv2-g, row 'q72'"
+  },
+  "t17_mis_0": {
+   "printed": ".112",
+   "location": "Table 17 p.35, mutual 10-NN DINOv2-B, row 'mis'"
+  },
+  "t17_mis_1": {
+   "printed": ".118",
+   "location": "Table 17 p.35, mutual 10-NN DINOv2-g, row 'mis'"
+  },
+  "t17_mis_2": {
+   "printed": ".539",
+   "location": "Table 17 p.35, CKA DINOv2-B, row 'mis'"
+  },
+  "t17_mis_3": {
+   "printed": ".526",
+   "location": "Table 17 p.35, CKA DINOv2-g, row 'mis'"
+  },
+  "t17_l8_0": {
+   "printed": ".109",
+   "location": "Table 17 p.35, mutual 10-NN DINOv2-B, row 'l8'"
+  },
+  "t17_l8_1": {
+   "printed": ".115",
+   "location": "Table 17 p.35, mutual 10-NN DINOv2-g, row 'l8'"
+  },
+  "t17_l8_2": {
+   "printed": ".599",
+   "location": "Table 17 p.35, CKA DINOv2-B, row 'l8'"
+  },
+  "t17_l8_3": {
+   "printed": ".560",
+   "location": "Table 17 p.35, CKA DINOv2-g, row 'l8'"
+  },
+  "t17_l70_0": {
+   "printed": ".113",
+   "location": "Table 17 p.35, mutual 10-NN DINOv2-B, row 'l70'"
+  },
+  "t17_l70_1": {
+   "printed": ".118",
+   "location": "Table 17 p.35, mutual 10-NN DINOv2-g, row 'l70'"
+  },
+  "t17_l70_2": {
+   "printed": ".587",
+   "location": "Table 17 p.35, CKA DINOv2-B, row 'l70'"
+  },
+  "t17_l70_3": {
+   "printed": ".529",
+   "location": "Table 17 p.35, CKA DINOv2-g, row 'l70'"
+  },
+  "t17_bert_0": {
+   "printed": ".104",
+   "location": "Table 17 p.35, mutual 10-NN DINOv2-B, row 'bert'"
+  },
+  "t17_bert_1": {
+   "printed": ".109",
+   "location": "Table 17 p.35, mutual 10-NN DINOv2-g, row 'bert'"
+  },
+  "t17_bert_2": {
+   "printed": ".485",
+   "location": "Table 17 p.35, CKA DINOv2-B, row 'bert'"
+  },
+  "t17_bert_3": {
+   "printed": ".475",
+   "location": "Table 17 p.35, CKA DINOv2-g, row 'bert'"
+  },
+  "t17_mpnet_0": {
+   "printed": ".156",
+   "location": "Table 17 p.35, mutual 10-NN DINOv2-B, row 'mpnet'"
+  },
+  "t17_mpnet_1": {
+   "printed": ".162",
+   "location": "Table 17 p.35, mutual 10-NN DINOv2-g, row 'mpnet'"
+  },
+  "t17_mpnet_2": {
+   "printed": ".608",
+   "location": "Table 17 p.35, CKA DINOv2-B, row 'mpnet'"
+  },
+  "t17_mpnet_3": {
+   "printed": ".577",
+   "location": "Table 17 p.35, CKA DINOv2-g, row 'mpnet'"
+  },
+  "t17_clip_0": {
+   "printed": ".132",
+   "location": "Table 17 p.35, mutual 10-NN DINOv2-B, row 'clip'"
+  },
+  "t17_clip_1": {
+   "printed": ".138",
+   "location": "Table 17 p.35, mutual 10-NN DINOv2-g, row 'clip'"
+  },
+  "t17_clip_2": {
+   "printed": ".576",
+   "location": "Table 17 p.35, CKA DINOv2-B, row 'clip'"
+  },
+  "t17_clip_3": {
+   "printed": ".565",
+   "location": "Table 17 p.35, CKA DINOv2-g, row 'clip'"
+  },
+  "coco5k": {
+   "printed": "5,000",
+   "location": "Sec. 4.3 p.11 ('five times larger COCO benchmark'); Table 17 p.35",
+   "exact": true
+  },
+  "wit1024": {
+   "printed": "1,024",
+   "location": "WIT-1024 benchmark size, Sec. 3 / App. B p.23",
+   "exact": true
+  },
+  "t18_mae_b_0": {
+   "printed": ".074",
+   "location": "Table 18 p.35, good 33M, row 'MAE ViT-B/16'"
+  },
+  "t18_mae_b_1": {
+   "printed": ".045",
+   "location": "Table 18 p.35, bad 33M, row 'MAE ViT-B/16'"
+  },
+  "t18_mae_b_2": {
+   "printed": ".053",
+   "location": "Table 18 p.35, next-token 33M, row 'MAE ViT-B/16'"
+  },
+  "t18_mae_b_3": {
+   "printed": ".100",
+   "location": "Table 18 p.35, good 109M, row 'MAE ViT-B/16'"
+  },
+  "t18_mae_b_4": {
+   "printed": ".060",
+   "location": "Table 18 p.35, Qwen2.5-0.5B, row 'MAE ViT-B/16'"
+  },
+  "t18_mae_b_5": {
+   "printed": ".067",
+   "location": "Table 18 p.35, Qwen2.5-7B, row 'MAE ViT-B/16'"
+  },
+  "t18_mae_b_6": {
+   "printed": ".077",
+   "location": "Table 18 p.35, Mistral-7B, row 'MAE ViT-B/16'"
+  },
+  "t18_mae_l_0": {
+   "printed": ".093",
+   "location": "Table 18 p.35, good 33M, row 'MAE ViT-L/16'"
+  },
+  "t18_mae_l_1": {
+   "printed": ".050",
+   "location": "Table 18 p.35, bad 33M, row 'MAE ViT-L/16'"
+  },
+  "t18_mae_l_2": {
+   "printed": ".059",
+   "location": "Table 18 p.35, next-token 33M, row 'MAE ViT-L/16'"
+  },
+  "t18_mae_l_3": {
+   "printed": ".126",
+   "location": "Table 18 p.35, good 109M, row 'MAE ViT-L/16'"
+  },
+  "t18_mae_l_4": {
+   "printed": ".074",
+   "location": "Table 18 p.35, Qwen2.5-0.5B, row 'MAE ViT-L/16'"
+  },
+  "t18_mae_l_5": {
+   "printed": ".084",
+   "location": "Table 18 p.35, Qwen2.5-7B, row 'MAE ViT-L/16'"
+  },
+  "t18_mae_l_6": {
+   "printed": ".097",
+   "location": "Table 18 p.35, Mistral-7B, row 'MAE ViT-L/16'"
+  },
+  "t18_mae_h_0": {
+   "printed": ".092",
+   "location": "Table 18 p.35, good 33M, row 'MAE ViT-H/14'"
+  },
+  "t18_mae_h_1": {
+   "printed": ".050",
+   "location": "Table 18 p.35, bad 33M, row 'MAE ViT-H/14'"
+  },
+  "t18_mae_h_2": {
+   "printed": ".058",
+   "location": "Table 18 p.35, next-token 33M, row 'MAE ViT-H/14'"
+  },
+  "t18_mae_h_3": {
+   "printed": ".125",
+   "location": "Table 18 p.35, good 109M, row 'MAE ViT-H/14'"
+  },
+  "t18_mae_h_4": {
+   "printed": ".071",
+   "location": "Table 18 p.35, Qwen2.5-0.5B, row 'MAE ViT-H/14'"
+  },
+  "t18_mae_h_5": {
+   "printed": ".084",
+   "location": "Table 18 p.35, Qwen2.5-7B, row 'MAE ViT-H/14'"
+  },
+  "t18_mae_h_6": {
+   "printed": ".096",
+   "location": "Table 18 p.35, Mistral-7B, row 'MAE ViT-H/14'"
+  },
+  "t18_ijepa_0": {
+   "printed": ".095",
+   "location": "Table 18 p.35, good 33M, row 'I-JEPA ViT-H/14'"
+  },
+  "t18_ijepa_1": {
+   "printed": ".051",
+   "location": "Table 18 p.35, bad 33M, row 'I-JEPA ViT-H/14'"
+  },
+  "t18_ijepa_2": {
+   "printed": ".059",
+   "location": "Table 18 p.35, next-token 33M, row 'I-JEPA ViT-H/14'"
+  },
+  "t18_ijepa_3": {
+   "printed": ".129",
+   "location": "Table 18 p.35, good 109M, row 'I-JEPA ViT-H/14'"
+  },
+  "t18_ijepa_4": {
+   "printed": ".068",
+   "location": "Table 18 p.35, Qwen2.5-0.5B, row 'I-JEPA ViT-H/14'"
+  },
+  "t18_ijepa_5": {
+   "printed": ".081",
+   "location": "Table 18 p.35, Qwen2.5-7B, row 'I-JEPA ViT-H/14'"
+  },
+  "t18_ijepa_6": {
+   "printed": ".096",
+   "location": "Table 18 p.35, Mistral-7B, row 'I-JEPA ViT-H/14'"
+  },
+  "t18_dino_b_0": {
+   "printed": ".129",
+   "location": "Table 18 p.35, good 33M, row 'DINOv2 ViT-B/14'"
+  },
+  "t18_dino_b_1": {
+   "printed": ".066",
+   "location": "Table 18 p.35, bad 33M, row 'DINOv2 ViT-B/14'"
+  },
+  "t18_dino_b_2": {
+   "printed": ".079",
+   "location": "Table 18 p.35, next-token 33M, row 'DINOv2 ViT-B/14'"
+  },
+  "t18_dino_b_3": {
+   "printed": ".191",
+   "location": "Table 18 p.35, good 109M, row 'DINOv2 ViT-B/14'"
+  },
+  "t18_dino_b_4": {
+   "printed": ".102",
+   "location": "Table 18 p.35, Qwen2.5-0.5B, row 'DINOv2 ViT-B/14'"
+  },
+  "t18_dino_b_5": {
+   "printed": ".118",
+   "location": "Table 18 p.35, Qwen2.5-7B, row 'DINOv2 ViT-B/14'"
+  },
+  "t18_dino_b_6": {
+   "printed": ".140",
+   "location": "Table 18 p.35, Mistral-7B, row 'DINOv2 ViT-B/14'"
+  },
+  "t18_dino_l_0": {
+   "printed": ".133",
+   "location": "Table 18 p.35, good 33M, row 'DINOv2 ViT-L/14'"
+  },
+  "t18_dino_l_1": {
+   "printed": ".069",
+   "location": "Table 18 p.35, bad 33M, row 'DINOv2 ViT-L/14'"
+  },
+  "t18_dino_l_2": {
+   "printed": ".084",
+   "location": "Table 18 p.35, next-token 33M, row 'DINOv2 ViT-L/14'"
+  },
+  "t18_dino_l_3": {
+   "printed": ".199",
+   "location": "Table 18 p.35, good 109M, row 'DINOv2 ViT-L/14'"
+  },
+  "t18_dino_l_4": {
+   "printed": ".114",
+   "location": "Table 18 p.35, Qwen2.5-0.5B, row 'DINOv2 ViT-L/14'"
+  },
+  "t18_dino_l_5": {
+   "printed": ".137",
+   "location": "Table 18 p.35, Qwen2.5-7B, row 'DINOv2 ViT-L/14'"
+  },
+  "t18_dino_l_6": {
+   "printed": ".157",
+   "location": "Table 18 p.35, Mistral-7B, row 'DINOv2 ViT-L/14'"
+  },
+  "t18_clip_b_0": {
+   "printed": ".147",
+   "location": "Table 18 p.35, good 33M, row 'CLIP ViT-B/16'"
+  },
+  "t18_clip_b_1": {
+   "printed": ".076",
+   "location": "Table 18 p.35, bad 33M, row 'CLIP ViT-B/16'"
+  },
+  "t18_clip_b_2": {
+   "printed": ".093",
+   "location": "Table 18 p.35, next-token 33M, row 'CLIP ViT-B/16'"
+  },
+  "t18_clip_b_3": {
+   "printed": ".221",
+   "location": "Table 18 p.35, good 109M, row 'CLIP ViT-B/16'"
+  },
+  "t18_clip_b_4": {
+   "printed": ".135",
+   "location": "Table 18 p.35, Qwen2.5-0.5B, row 'CLIP ViT-B/16'"
+  },
+  "t18_clip_b_5": {
+   "printed": ".156",
+   "location": "Table 18 p.35, Qwen2.5-7B, row 'CLIP ViT-B/16'"
+  },
+  "t18_clip_b_6": {
+   "printed": ".180",
+   "location": "Table 18 p.35, Mistral-7B, row 'CLIP ViT-B/16'"
+  },
+  "t18_clip_l_0": {
+   "printed": ".148",
+   "location": "Table 18 p.35, good 33M, row 'CLIP ViT-L/14'"
+  },
+  "t18_clip_l_1": {
+   "printed": ".078",
+   "location": "Table 18 p.35, bad 33M, row 'CLIP ViT-L/14'"
+  },
+  "t18_clip_l_2": {
+   "printed": ".098",
+   "location": "Table 18 p.35, next-token 33M, row 'CLIP ViT-L/14'"
+  },
+  "t18_clip_l_3": {
+   "printed": ".224",
+   "location": "Table 18 p.35, good 109M, row 'CLIP ViT-L/14'"
+  },
+  "t18_clip_l_4": {
+   "printed": ".144",
+   "location": "Table 18 p.35, Qwen2.5-0.5B, row 'CLIP ViT-L/14'"
+  },
+  "t18_clip_l_5": {
+   "printed": ".164",
+   "location": "Table 18 p.35, Qwen2.5-7B, row 'CLIP ViT-L/14'"
+  },
+  "t18_clip_l_6": {
+   "printed": ".194",
+   "location": "Table 18 p.35, Mistral-7B, row 'CLIP ViT-L/14'"
+  },
+  "t18_clip_h_0": {
+   "printed": ".156",
+   "location": "Table 18 p.35, good 33M, row 'CLIP ViT-H/14'"
+  },
+  "t18_clip_h_1": {
+   "printed": ".080",
+   "location": "Table 18 p.35, bad 33M, row 'CLIP ViT-H/14'"
+  },
+  "t18_clip_h_2": {
+   "printed": ".099",
+   "location": "Table 18 p.35, next-token 33M, row 'CLIP ViT-H/14'"
+  },
+  "t18_clip_h_3": {
+   "printed": ".233",
+   "location": "Table 18 p.35, good 109M, row 'CLIP ViT-H/14'"
+  },
+  "t18_clip_h_4": {
+   "printed": ".148",
+   "location": "Table 18 p.35, Qwen2.5-0.5B, row 'CLIP ViT-H/14'"
+  },
+  "t18_clip_h_5": {
+   "printed": ".169",
+   "location": "Table 18 p.35, Qwen2.5-7B, row 'CLIP ViT-H/14'"
+  },
+  "t18_clip_h_6": {
+   "printed": ".196",
+   "location": "Table 18 p.35, Mistral-7B, row 'CLIP ViT-H/14'"
+  },
+  "in_s0_good": {
+   "printed": ".098",
+   "location": "App. C 'Image JEPAs trained from scratch' p.32, seed-0 triple '.098, .062 and .055'"
+  },
+  "in_s0_nt": {
+   "printed": ".062",
+   "location": "App. C p.32, seed-0 triple"
+  },
+  "t15_in_mis": {
+   "printed": ".101",
+   "location": "Table 15 p.33, ours ViT-S ImageNet row, Mistral-7B"
+  },
+  "t15_in_q7": {
+   "printed": ".087",
+   "location": "Table 15 p.33, ours ViT-S ImageNet row, Qwen2.5-7B"
+  },
+  "n_cells_55": {
+   "printed": "37",
+   "location": "App. C p.26 ('all 37 cells at 5M and 20M samples')",
+   "exact": true
+  },
+  "n_cells_pred": {
+   "printed": "8",
+   "location": "App. C p.26 ('the eight 40M- and 80M-sample cells')",
+   "exact": true
+  },
+  "n_N": {
+   "printed": "4",
+   "location": "App. C p.25: N in {0.41, 2.24, 10.2, 50.9}M (four values; M = 20M)",
+   "exact": true
+  },
+  "n_q8": {
+   "printed": "8",
+   "location": "App. C p.25: q in {0, .001, .003, .01, .03, .1, .3, 1} (eight values)",
+   "exact": true
+  },
+  "n_q5": {
+   "printed": "5",
+   "location": "App. C p.25: q in {0, .01, .1, .3, 1} (five values; 10.2M images)",
+   "exact": true
+  },
+  "n_M_one": {
+   "printed": "1",
+   "location": "App. C p.25: M = 5M (one value)",
+   "exact": true
+  },
+  "n_M_two": {
+   "printed": "2",
+   "location": "App. C p.25: M = 40M and 80M (two values)",
+   "exact": true
+  },
+  "seeds_total": {
+   "printed": "3",
+   "location": "App. C p.26 ('two other seeds each' plus the original run)",
+   "exact": true
+  },
+  "cells_rerun": {
+   "printed": "6",
+   "location": "App. C p.26 ('Reruns of six grid cells')",
+   "exact": true
+  },
+  "sd_seed": {
+   "printed": ".0068",
+   "location": "App. C p.26 ('seed-to-seed standard deviation of one run at .0068')"
+  },
+  "alpha1": {
+   "printed": "1.38",
+   "location": "App. C p.26 (alpha = 1.38 +- .67)"
+  },
+  "beta1": {
+   "printed": ".79",
+   "location": "App. C p.26 (beta = .79 +- .53)"
+  },
+  "m320": {
+   "printed": "320M",
+   "location": "Sec. 4.4 p.13 ('at 320M samples')"
+  },
+  "m80": {
+   "printed": "80M",
+   "location": "Sec. 4.4 p.13 ('four times its longest fitted run'; grid up to 80M)"
+  },
+  "img10": {
+   "printed": "10.2M",
+   "location": "App. C p.25 ('on 10.2M images')"
+  },
+  "m133": {
+   "printed": "133M",
+   "location": "Sec. 4.4 p.13 ('M from 3M to 133M samples')"
+  },
+  "rmse_all": {
+   "printed": ".0093",
+   "location": "Sec. 4.4 p.13 (RMSE .0093 on the 85 random runs)"
+  },
+  "rmse_seed": {
+   "printed": ".0096",
+   "location": "Sec. 4.4 p.13 (two seeds of one run differ by .0096)"
+  },
+  "t13_gg_nn": {
+   "printed": ".067",
+   "location": "Table 13 p.31, mutual 10-NN, combination 'gg' (image, text; g = good, b = bad)"
+  },
+  "t13_gg_r5": {
+   "printed": ".099",
+   "location": "Table 13 p.31, R@5, combination 'gg'"
+  },
+  "t13_bg_nn": {
+   "printed": ".059",
+   "location": "Table 13 p.31, mutual 10-NN, combination 'bg' (image, text; g = good, b = bad)"
+  },
+  "t13_bg_r5": {
+   "printed": ".105",
+   "location": "Table 13 p.31, R@5, combination 'bg'"
+  },
+  "t13_gb_nn": {
+   "printed": ".043",
+   "location": "Table 13 p.31, mutual 10-NN, combination 'gb' (image, text; g = good, b = bad)"
+  },
+  "t13_gb_r5": {
+   "printed": ".063",
+   "location": "Table 13 p.31, R@5, combination 'gb'"
+  },
+  "t13_bb_nn": {
+   "printed": ".039",
+   "location": "Table 13 p.31, mutual 10-NN, combination 'bb' (image, text; g = good, b = bad)"
+  },
+  "t13_bb_r5": {
+   "printed": ".072",
+   "location": "Table 13 p.31, R@5, combination 'bb'"
+  },
+  "t3_ours": {
+   "printed": ".184",
+   "location": "Table 3 p.12, good-view JEPA, WIT DINOv2-B 10-NN"
+  },
+  "t3_ours_cka": {
+   "printed": ".507",
+   "location": "Table 3 p.12, good-view JEPA, WIT CKA"
+  },
+  "t3_ours_coco": {
+   "printed": ".161",
+   "location": "Table 3 p.12, good-view JEPA, COCO 10-NN"
+  },
+  "t3_q72": {
+   "printed": ".154",
+   "location": "Table 3 p.12, Qwen2.5-72B, WIT 10-NN"
+  },
+  "t3_q72_cka": {
+   "printed": ".418",
+   "location": "Table 3 p.12, Qwen2.5-72B, WIT CKA"
+  },
+  "t3_q72_coco": {
+   "printed": ".108",
+   "location": "Table 3 p.12, Qwen2.5-72B, COCO 10-NN"
+  },
+  "t3_l70": {
+   "printed": ".151",
+   "location": "Table 3 p.12, Llama-3-70B, WIT 10-NN"
+  },
+  "t3_l70_cka": {
+   "printed": ".380",
+   "location": "Table 3 p.12, Llama-3-70B, WIT CKA"
+  },
+  "t3_l70_coco": {
+   "printed": ".113",
+   "location": "Table 3 p.12, Llama-3-70B, COCO 10-NN"
+  },
+  "t3_mpnet_coco": {
+   "printed": ".156",
+   "location": "Table 3 p.12, all-mpnet-base-v2, COCO 10-NN"
+  },
+  "t3_clip_coco": {
+   "printed": ".132",
+   "location": "Table 3 p.12, CLIP B/32 text, COCO 10-NN"
+  },
+  "t3_mpnet_r1": {
+   "printed": ".481",
+   "location": "Table 3 p.12, all-mpnet-base-v2, Flickr R@1"
+  },
+  "t3_clip_r1": {
+   "printed": ".489",
+   "location": "Table 3 p.12, CLIP B/32 text, Flickr R@1"
+  },
+  "f1_good": {
+   "printed": ".184",
+   "location": "Fig. 1 p.1, good-view JEPA at 900M samples"
+  },
+  "f1_nt": {
+   "printed": ".111",
+   "location": "Fig. 1 p.1, next-token at 900M samples"
+  },
+  "f1_bad": {
+   "printed": ".088",
+   "location": "Fig. 1 p.1, bad-view JEPA at 900M samples"
+  },
+  "t3_nt": {
+   "printed": ".111",
+   "location": "Table 3 p.12, next-token, WIT DINOv2-B 10-NN"
+  },
+  "t3_bad": {
+   "printed": ".088",
+   "location": "Table 3 p.12, bad-view JEPA, WIT DINOv2-B 10-NN"
+  },
+  "t14_bad_wit": {
+   "printed": ".088",
+   "location": "Table 14 p.33, BERT-B bad views, WIT"
+  },
+  "x_nt50": {
+   "printed": ".348",
+   "location": "Sec. 4.1 p.11 ('.348, .376 and .402 with the texts of 10M, 50M and 100M images')"
+  },
+  "x_50": {
+   "printed": ".376",
+   "location": "Sec. 4.1 p.11"
+  },
+  "x_100": {
+   "printed": ".402",
+   "location": "Sec. 4.1 p.11"
+  },
+  "x_50b": {
+   "printed": ".408",
+   "location": "Sec. 4.1 p.11 ('.408 with BERT-B on 50M')"
+  },
+  "x_good": {
+   "printed": ".346",
+   "location": "Sec. 3.4 p.10 ('.346 for the good-view JEPA')"
+  },
+  "x_good_b": {
+   "printed": ".363",
+   "location": "Sec. 3.4 p.10 ('.363 with BERT-B')"
+  },
+  "x_good_cb": {
+   "printed": ".400",
+   "location": "Sec. 3.4 p.10 ('.400 for a BERT-B trained on Flickr and COCO captions')"
+  },
+  "t15_2m_0": {
+   "printed": ".099",
+   "location": "Table 15 p.33, 2.16M images, good-view JEPA, DINOv2 size index 0"
+  },
+  "t15_2m_1": {
+   "printed": ".108",
+   "location": "Table 15 p.33, 2.16M images, good-view JEPA, DINOv2 size index 1"
+  },
+  "t15_2m_2": {
+   "printed": ".111",
+   "location": "Table 15 p.33, 2.16M images, good-view JEPA, DINOv2 size index 2"
+  },
+  "t15_2m_3": {
+   "printed": ".114",
+   "location": "Table 15 p.33, 2.16M images, good-view JEPA, DINOv2 size index 3"
+  },
+  "t4_fosc_ours": {
+   "printed": ".018",
+   "location": "Table 4 p.14, good-view JEPA 109M, FOSCTTM"
+  }
+ },
+ "items": [
+  {
+   "id": "S5-001",
+   "location": "Abstract p.1; Fig. 1 caption p.1; Sec. 1 Contribution 4 p.2; Sec. 4.2 p.11; Sec. 7 p.15",
+   "quote": "Good views need 42 times fewer training samples than next-token prediction",
+   "kind": "ratio",
+   "formula": "900M / 21.6M",
+   "op": "ratio",
+   "args": [
+    "nt_samples",
+    "gv_samples"
+   ],
+   "reported": "42"
+  },
+  {
+   "id": "S5-002",
+   "location": "Fig. 1 caption p.1; Sec. 4.2 p.11",
+   "quote": "14 times fewer text tokens since a good-view sample reads three texts",
+   "kind": "ratio",
+   "formula": "(900M / 21.6M) / 3",
+   "op": "ratio_div",
+   "args": [
+    "nt_samples",
+    "gv_samples",
+    "texts_per_gv_sample"
+   ],
+   "reported": "14",
+   "note": "Assumes the same number of tokens per text in both runs."
+  },
+  {
+   "id": "S5-003",
+   "location": "Sec. 4.2 p.11",
+   "quote": "435 times fewer unique images",
+   "kind": "ratio",
+   "formula": "940M / 2.16M",
+   "op": "ratio",
+   "args": [
+    "corpus_images",
+    "gv_images"
+   ],
+   "reported": "435",
+   "note": "Uses the corpus size (940M). The next-token run saw 900M samples, so at most 900M unique images; 900M / 2.16M = 416.7 would not match 435."
+  },
+  {
+   "id": "S5-004",
+   "location": "Sec. 1 Contribution 4 p.2; Sec. 4 intro p.10; Table 16 caption p.34",
+   "quote": "models 660 times larger",
+   "kind": "ratio",
+   "formula": "72B / 109M",
+   "op": "ratio",
+   "args": [
+    "params_qwen72",
+    "params_jepa"
+   ],
+   "reported": "660",
+   "note": "Reported integer ends in zero; under the strict pre-registered reading the tolerance is 0.5."
+  },
+  {
+   "id": "S5-005",
+   "location": "Sec. 5.2 p.14",
+   "quote": "our 70 times smaller JEPA",
+   "kind": "ratio",
+   "formula": "8B / 109M",
+   "op": "ratio",
+   "args": [
+    "params_qwen3_8b",
+    "params_jepa"
+   ],
+   "reported": "70",
+   "note": "Reported integer ends in zero; read with one significant figure it would match."
+  },
+  {
+   "id": "S5-006",
+   "location": "Sec. 4.3 p.11",
+   "quote": "over 600 times fewer parameters than Qwen2.5-72B",
+   "kind": "inequality",
+   "formula": "72B / 109M >= 600",
+   "op": "ratio_ge",
+   "args": [
+    "params_qwen72",
+    "params_jepa"
+   ],
+   "params": {
+    "threshold": "600"
+   },
+   "reported": "claim holds"
+  },
+  {
+   "id": "S5-007",
+   "location": "Sec. 1 Contribution 4 p.2; Sec. 4 intro p.10",
+   "quote": "trained on over 100 times more [tokens]",
+   "kind": "inequality",
+   "formula": "min(15T, 18T) / 116B >= 100",
+   "op": "ratio_ge",
+   "args": [
+    "tokens_llama70",
+    "tokens_jepa"
+   ],
+   "params": {
+    "threshold": "100"
+   },
+   "reported": "claim holds"
+  },
+  {
+   "id": "S5-008",
+   "location": "Sec. 4.1 p.10",
+   "quote": "with 23 times more images",
+   "kind": "ratio",
+   "formula": "50M / 2.16M",
+   "op": "ratio",
+   "args": [
+    "images_50M",
+    "gv_images"
+   ],
+   "reported": "23"
+  },
+  {
+   "id": "S5-009",
+   "location": "Sec. 4.1 p.10",
+   "quote": "(1.9 times more steps)",
+   "kind": "ratio",
+   "formula": "40M / 21.6M",
+   "op": "ratio",
+   "args": [
+    "steps_50M_samples",
+    "gv_samples"
+   ],
+   "reported": "1.9",
+   "note": "Steps are taken proportional to samples (same batch 256). With the 20M samples of the 2.24M-image recipe in Table 7 the ratio would be 2.0."
+  },
+  {
+   "id": "S5-010",
+   "location": "Sec. 2.2 p.4",
+   "quote": "0.22M for DINOv2 ViT-B",
+   "kind": "count",
+   "formula": "768*384 - 384*385/2",
+   "op": "free_params",
+   "args": [
+    "vision_dim_b",
+    "text_dim"
+   ],
+   "reported": "0.22M"
+  },
+  {
+   "id": "S5-011",
+   "location": "Sec. 2.2 p.4",
+   "quote": "1.9M for the 5,120-dimensional features of our best captioner",
+   "kind": "count",
+   "formula": "5120*384 - 384*385/2",
+   "op": "free_params",
+   "args": [
+    "captioner_dim",
+    "text_dim"
+   ],
+   "reported": "1.9M"
+  },
+  {
+   "id": "S5-012",
+   "location": "Sec. 3 Setup p.7 (sizes); App. B p.23 (architecture)",
+   "quote": "BERT-T ... of 11M",
+   "kind": "parameter count",
+   "formula": "BertModel with hidden 192, 12 layers, MLP 768, vocabulary 30,522",
+   "op": "bert_parameters",
+   "args": [
+    "bert_T_hidden",
+    "bert_T_layers",
+    "bert_T_ffn",
+    "bert_vocab"
+   ],
+   "reported": "11M",
+   "note": "Canonical count has 512 learned positions and the pooler; the interval spans 64 or 512 positions, with and without the pooler. Uses inputs the paper does not print (flagged 'unprinted')."
+  },
+  {
+   "id": "S5-013",
+   "location": "Sec. 3 Setup p.7 (sizes); App. B p.23 (architecture)",
+   "quote": "(384, 33M parameters",
+   "kind": "parameter count",
+   "formula": "BertModel with hidden 384, 12 layers, MLP 1,536, vocabulary 30,522",
+   "op": "bert_parameters",
+   "args": [
+    "bert_S_hidden",
+    "bert_S_layers",
+    "bert_S_ffn",
+    "bert_vocab"
+   ],
+   "reported": "33M",
+   "note": "Canonical count has 512 learned positions and the pooler; the interval spans 64 or 512 positions, with and without the pooler. Uses inputs the paper does not print (flagged 'unprinted')."
+  },
+  {
+   "id": "S5-014",
+   "location": "Sec. 3 Setup p.7 (sizes); App. B p.23 (architecture)",
+   "quote": "BERT-B ... 109M",
+   "kind": "parameter count",
+   "formula": "BertModel with hidden 768, 12 layers, MLP 3,072, vocabulary 30,522",
+   "op": "bert_parameters",
+   "args": [
+    "bert_B_hidden",
+    "bert_B_layers",
+    "bert_B_ffn",
+    "bert_vocab"
+   ],
+   "reported": "109M",
+   "note": "Canonical count has 512 learned positions and the pooler; the interval spans 64 or 512 positions, with and without the pooler. Uses inputs the paper does not print (flagged 'unprinted')."
+  },
+  {
+   "id": "S5-015",
+   "location": "Sec. 3 Setup p.7 (sizes); App. B p.23 (architecture)",
+   "quote": "BERT-L ... 335M",
+   "kind": "parameter count",
+   "formula": "BertModel with hidden 1,024, 24 layers, MLP 4,096, vocabulary 30,522",
+   "op": "bert_parameters",
+   "args": [
+    "bert_L_hidden",
+    "bert_L_layers",
+    "bert_L_ffn",
+    "bert_vocab"
+   ],
+   "reported": "335M",
+   "note": "Canonical count has 512 learned positions and the pooler; the interval spans 64 or 512 positions, with and without the pooler. Uses inputs the paper does not print (flagged 'unprinted')."
+  },
+  {
+   "id": "S5-016",
+   "location": "Sec. 3 Setup p.7; App. C p.32",
+   "quote": "29k training images",
+   "kind": "count",
+   "formula": "31,014 - 1,014 - 1,000",
+   "op": "diff3",
+   "args": [
+    "flickr_total",
+    "flickr_val",
+    "flickr_test"
+   ],
+   "reported": "29k"
+  },
+  {
+   "id": "S5-017",
+   "location": "Sec. 1 p.2; App. C 'Next-token overfitting' p.24",
+   "quote": "145k Flickr captions",
+   "kind": "count",
+   "formula": "29k * 5",
+   "op": "prod",
+   "args": [
+    "flickr_train",
+    "captions_per_image"
+   ],
+   "reported": "145k"
+  },
+  {
+   "id": "S5-018",
+   "location": "App. C 'Alignment without any pair, in detail' p.30",
+   "quote": "the 30,014 non-test pairs",
+   "kind": "count",
+   "formula": "31,014 - 1,000",
+   "op": "diff",
+   "args": [
+    "flickr_total",
+    "flickr_test"
+   ],
+   "reported": "30,014"
+  },
+  {
+   "id": "S5-019",
+   "location": "Sec. 5.2 p.14",
+   "quote": "(15,007 images and the captions of 15,007 others)",
+   "kind": "count",
+   "formula": "30,014 / 2",
+   "op": "ratio",
+   "args": [
+    "flickr_nontest",
+    "two"
+   ],
+   "reported": "15,007"
+  },
+  {
+   "id": "S5-020",
+   "location": "Sec. 3.1 p.8; App. C p.24",
+   "quote": "all captions of the 2,014 validation and test images",
+   "kind": "count",
+   "formula": "1,014 + 1,000",
+   "op": "sum",
+   "args": [
+    "flickr_val",
+    "flickr_test"
+   ],
+   "reported": "2,014"
+  },
+  {
+   "id": "S5-021",
+   "location": "App. C Table 5 caption p.24",
+   "quote": "among the 5,000 Flickr test captions",
+   "kind": "count",
+   "formula": "1,000 * 5",
+   "op": "prod",
+   "args": [
+    "flickr_test",
+    "captions_per_image"
+   ],
+   "reported": "5,000"
+  },
+  {
+   "id": "S5-022",
+   "location": "App. C 'Robustness' p.26",
+   "quote": "one rotation fitted on 507 of the 1,014 validation pairs",
+   "kind": "count",
+   "formula": "1,014 / 2",
+   "op": "ratio",
+   "args": [
+    "val_half_total",
+    "two"
+   ],
+   "reported": "507"
+  },
+  {
+   "id": "S5-023",
+   "location": "App. C 'Transfer to COCO' p.30",
+   "quote": "a rotation fitted on 2,500 COCO pairs and tested on the other 2,500",
+   "kind": "count",
+   "formula": "5,000 / 2",
+   "op": "ratio",
+   "args": [
+    "coco_test",
+    "two"
+   ],
+   "reported": "2,500"
+  },
+  {
+   "id": "S5-024",
+   "location": "Sec. 3 Metrics p.7; Table 1 'Chance' p.7",
+   "quote": "chance is 10/N = .01",
+   "kind": "chance",
+   "formula": "10 / 1,000",
+   "op": "ratio",
+   "args": [
+    "n_chance_num",
+    "flickr_test"
+   ],
+   "reported": ".01"
+  },
+  {
+   "id": "S5-025",
+   "location": "Sec. 3 Metrics p.7; Table 1 p.7",
+   "quote": "(chance 0.1%)",
+   "kind": "chance",
+   "formula": "1 / 1,000",
+   "op": "ratio",
+   "args": [
+    "one",
+    "flickr_test"
+   ],
+   "reported": ".001"
+  },
+  {
+   "id": "S5-026",
+   "location": "Table 1 'Chance' R@5 p.7",
+   "quote": "Chance .005",
+   "kind": "chance",
+   "formula": "5 / 1,000",
+   "op": "ratio",
+   "args": [
+    "five",
+    "flickr_test"
+   ],
+   "reported": ".005"
+  },
+  {
+   "id": "S5-027",
+   "location": "Table 17 caption p.35",
+   "quote": "chance mutual 10-NN is .002",
+   "kind": "chance",
+   "formula": "10 / 5,000",
+   "op": "ratio",
+   "args": [
+    "n_chance_num",
+    "coco_test"
+   ],
+   "reported": ".002"
+  },
+  {
+   "id": "S5-028",
+   "location": "App. C 'Transfer to COCO' p.30",
+   "quote": "(chance 0.02%; ...)",
+   "kind": "chance",
+   "formula": "100 * 1 / 5,000 (percent)",
+   "op": "ratio",
+   "args": [
+    "one",
+    "coco_test"
+   ],
+   "params": {
+    "scale": "100"
+   },
+   "reported": "0.02"
+  },
+  {
+   "id": "S5-029",
+   "location": "App. C 'Transfer to COCO' p.30",
+   "quote": "(chance 0.04%)",
+   "kind": "chance",
+   "formula": "100 * 1 / 2,500 (percent)",
+   "op": "ratio",
+   "args": [
+    "one",
+    "coco_half"
+   ],
+   "params": {
+    "scale": "100"
+   },
+   "reported": "0.04"
+  },
+  {
+   "id": "S5-030",
+   "location": "Sec. 3 Metrics p.7; Sec. 5.2 p.14 ('chance 0.1%')",
+   "quote": "chance 0.1%",
+   "kind": "chance",
+   "formula": "100 * 1 / 1,000 (percent)",
+   "op": "ratio",
+   "args": [
+    "one",
+    "flickr_test"
+   ],
+   "params": {
+    "scale": "100"
+   },
+   "reported": "0.1"
+  },
+  {
+   "id": "S5-031",
+   "location": "App. B 'MSR-VTT' p.24",
+   "quote": "the 9k split",
+   "kind": "count",
+   "formula": "7,010 + 1,990",
+   "op": "sum",
+   "args": [
+    "msrvtt_7k",
+    "msrvtt_other"
+   ],
+   "reported": "9k"
+  },
+  {
+   "id": "S5-032",
+   "location": "Sec. 5.1 p.14; Table 11 p.29",
+   "quote": "the 2,990 MSR-VTT test clips",
+   "kind": "count",
+   "formula": "1,990 + 1,000",
+   "op": "sum",
+   "args": [
+    "msrvtt_other",
+    "msrvtt_jsf"
+   ],
+   "reported": "2,990"
+  },
+  {
+   "id": "S5-033",
+   "location": "App. B 'MSR-VTT' p.24",
+   "quote": "800 epochs (21.6k steps",
+   "kind": "count",
+   "formula": "floor(7,010 / 256) * 800",
+   "op": "steps",
+   "args": [
+    "msrvtt_7k",
+    "batch256",
+    "msrvtt_epochs"
+   ],
+   "reported": "21.6k",
+   "note": "Assumes incomplete batches are dropped (floor); with ceiling the count would be 22.4k."
+  },
+  {
+   "id": "S5-034",
+   "location": "App. C p.32; Sec. 4.3 p.11",
+   "quote": "26 WIT captions match exactly and 17 more by prefix, at least 43",
+   "kind": "count",
+   "formula": "26 + 17",
+   "op": "sum",
+   "args": [
+    "wit_exact",
+    "wit_prefix"
+   ],
+   "reported": "43"
+  },
+  {
+   "id": "S5-035",
+   "location": "App. C p.32",
+   "quote": "the 981 remaining pairs",
+   "kind": "count",
+   "formula": "1,024 - 43",
+   "op": "diff",
+   "args": [
+    "wit_total",
+    "wit_43"
+   ],
+   "reported": "981"
+  },
+  {
+   "id": "S5-036",
+   "location": "App. C 'Uncertainty on WIT' p.31",
+   "quote": "224/800 times the full score's standard error",
+   "kind": "count",
+   "formula": "1,024 - 800",
+   "op": "diff",
+   "args": [
+    "wit_total",
+    "wit_sub"
+   ],
+   "reported": "224"
+  },
+  {
+   "id": "S5-037",
+   "location": "App. C p.32",
+   "quote": "at least 178 of the 31,014 Flickr30k photos",
+   "kind": "count",
+   "formula": "166 + 6 + 6",
+   "op": "sum",
+   "args": [
+    "fl_train_ov",
+    "fl_val_ov",
+    "fl_test_ov"
+   ],
+   "reported": "178"
+  },
+  {
+   "id": "S5-038",
+   "location": "App. C p.32",
+   "quote": "can move Flickr test retrieval by at most .006",
+   "kind": "ratio",
+   "formula": "6 / 1,000",
+   "op": "ratio",
+   "args": [
+    "fl_test_ov",
+    "flickr_test"
+   ],
+   "reported": ".006"
+  },
+  {
+   "id": "S5-039",
+   "location": "Sec. 1 p.3; Sec. 5.2 p.14; Table 4 caption p.14",
+   "quote": "21 pairs of seven vision and three language models",
+   "kind": "count",
+   "formula": "7 * 3",
+   "op": "prod",
+   "args": [
+    "n_vision",
+    "n_language"
+   ],
+   "reported": "21"
+  },
+  {
+   "id": "S5-040",
+   "location": "Table 4 'good-view JEPA, 109M (15)' p.14",
+   "quote": "three training seeds, five method seeds each",
+   "kind": "count",
+   "formula": "3 * 5",
+   "op": "prod",
+   "args": [
+    "train_seeds",
+    "method_seeds"
+   ],
+   "reported": "15"
+  },
+  {
+   "id": "S5-041",
+   "location": "Sec. 3.1 p.8",
+   "quote": "4.4% of test images through one rotation, 44 times chance",
+   "kind": "ratio",
+   "formula": ".044 / .001",
+   "op": "ratio",
+   "args": [
+    "t1_r1",
+    "t1_chance_r1"
+   ],
+   "reported": "44"
+  },
+  {
+   "id": "S5-042",
+   "location": "Table 6 p.25 (k = 32, 'Good-view JEPA')",
+   "quote": "bound 12.6 from rho .804",
+   "kind": "bound",
+   "formula": "2k(1 - rho), k = 32",
+   "op": "bound2k",
+   "args": [
+    "k32",
+    "t6_32_good_flickr_rho"
+   ],
+   "reported": "12.6",
+   "note": "The paper states the bounds come from the unrounded fractions, so a small gap to the rounded rho is expected."
+  },
+  {
+   "id": "S5-043",
+   "location": "Table 6 p.25 (k = 32, 'Bad-view JEPA')",
+   "quote": "bound 22.1 from rho .655",
+   "kind": "bound",
+   "formula": "2k(1 - rho), k = 32",
+   "op": "bound2k",
+   "args": [
+    "k32",
+    "t6_32_bad_flickr_rho"
+   ],
+   "reported": "22.1",
+   "note": "The paper states the bounds come from the unrounded fractions, so a small gap to the rounded rho is expected."
+  },
+  {
+   "id": "S5-044",
+   "location": "Table 6 p.25 (k = 32, 'Next-token')",
+   "quote": "bound 25.1 from rho .608",
+   "kind": "bound",
+   "formula": "2k(1 - rho), k = 32",
+   "op": "bound2k",
+   "args": [
+    "k32",
+    "t6_32_nt_flickr_rho"
+   ],
+   "reported": "25.1",
+   "note": "The paper states the bounds come from the unrounded fractions, so a small gap to the rounded rho is expected."
+  },
+  {
+   "id": "S5-045",
+   "location": "Table 6 p.25 (k = 32, 'Good-view JEPA, 50M images')",
+   "quote": "bound 12.7 from rho .802",
+   "kind": "bound",
+   "formula": "2k(1 - rho), k = 32",
+   "op": "bound2k",
+   "args": [
+    "k32",
+    "t6_32_good_50M_rho"
+   ],
+   "reported": "12.7",
+   "note": "The paper states the bounds come from the unrounded fractions, so a small gap to the rounded rho is expected."
+  },
+  {
+   "id": "S5-046",
+   "location": "Table 6 p.25 (k = 32, 'Bad-view JEPA, 50M images')",
+   "quote": "bound 20.9 from rho .673",
+   "kind": "bound",
+   "formula": "2k(1 - rho), k = 32",
+   "op": "bound2k",
+   "args": [
+    "k32",
+    "t6_32_bad_50M_rho"
+   ],
+   "reported": "20.9",
+   "note": "The paper states the bounds come from the unrounded fractions, so a small gap to the rounded rho is expected."
+  },
+  {
+   "id": "S5-047",
+   "location": "Table 6 p.25 (k = 32, 'Next-token, 50M images')",
+   "quote": "bound 24.4 from rho .618",
+   "kind": "bound",
+   "formula": "2k(1 - rho), k = 32",
+   "op": "bound2k",
+   "args": [
+    "k32",
+    "t6_32_nt_50M_rho"
+   ],
+   "reported": "24.4",
+   "note": "The paper states the bounds come from the unrounded fractions, so a small gap to the rounded rho is expected."
+  },
+  {
+   "id": "S5-048",
+   "location": "Table 6 p.25 (k = 32, 'Good-view JEPA, 100M images')",
+   "quote": "bound 12.4 from rho .806",
+   "kind": "bound",
+   "formula": "2k(1 - rho), k = 32",
+   "op": "bound2k",
+   "args": [
+    "k32",
+    "t6_32_good_100M_rho"
+   ],
+   "reported": "12.4",
+   "note": "The paper states the bounds come from the unrounded fractions, so a small gap to the rounded rho is expected."
+  },
+  {
+   "id": "S5-049",
+   "location": "Table 6 p.25 (k = 32, 'Good-view JEPA, BERT-B, 940M images')",
+   "quote": "bound 10.9 from rho .830",
+   "kind": "bound",
+   "formula": "2k(1 - rho), k = 32",
+   "op": "bound2k",
+   "args": [
+    "k32",
+    "t6_32_good_940M_rho"
+   ],
+   "reported": "10.9",
+   "note": "The paper states the bounds come from the unrounded fractions, so a small gap to the rounded rho is expected."
+  },
+  {
+   "id": "S5-050",
+   "location": "Table 6 p.25 (k = 128, 'Good-view JEPA')",
+   "quote": "bound 88.6 from rho .654",
+   "kind": "bound",
+   "formula": "2k(1 - rho), k = 128",
+   "op": "bound2k",
+   "args": [
+    "k128",
+    "t6_128_good_flickr_rho"
+   ],
+   "reported": "88.6",
+   "note": "The paper states the bounds come from the unrounded fractions, so a small gap to the rounded rho is expected."
+  },
+  {
+   "id": "S5-051",
+   "location": "Table 6 p.25 (k = 128, 'Bad-view JEPA')",
+   "quote": "bound 126.1 from rho .507",
+   "kind": "bound",
+   "formula": "2k(1 - rho), k = 128",
+   "op": "bound2k",
+   "args": [
+    "k128",
+    "t6_128_bad_flickr_rho"
+   ],
+   "reported": "126.1",
+   "note": "The paper states the bounds come from the unrounded fractions, so a small gap to the rounded rho is expected."
+  },
+  {
+   "id": "S5-052",
+   "location": "Table 6 p.25 (k = 128, 'Next-token')",
+   "quote": "bound 143.4 from rho .440",
+   "kind": "bound",
+   "formula": "2k(1 - rho), k = 128",
+   "op": "bound2k",
+   "args": [
+    "k128",
+    "t6_128_nt_flickr_rho"
+   ],
+   "reported": "143.4",
+   "note": "The paper states the bounds come from the unrounded fractions, so a small gap to the rounded rho is expected."
+  },
+  {
+   "id": "S5-053",
+   "location": "Table 6 p.25 (k = 128, 'Good-view JEPA, 50M images')",
+   "quote": "bound 91.7 from rho .642",
+   "kind": "bound",
+   "formula": "2k(1 - rho), k = 128",
+   "op": "bound2k",
+   "args": [
+    "k128",
+    "t6_128_good_50M_rho"
+   ],
+   "reported": "91.7",
+   "note": "The paper states the bounds come from the unrounded fractions, so a small gap to the rounded rho is expected."
+  },
+  {
+   "id": "S5-054",
+   "location": "Table 6 p.25 (k = 128, 'Bad-view JEPA, 50M images')",
+   "quote": "bound 126.4 from rho .506",
+   "kind": "bound",
+   "formula": "2k(1 - rho), k = 128",
+   "op": "bound2k",
+   "args": [
+    "k128",
+    "t6_128_bad_50M_rho"
+   ],
+   "reported": "126.4",
+   "note": "The paper states the bounds come from the unrounded fractions, so a small gap to the rounded rho is expected."
+  },
+  {
+   "id": "S5-055",
+   "location": "Table 6 p.25 (k = 128, 'Next-token, 50M images')",
+   "quote": "bound 132.3 from rho .483",
+   "kind": "bound",
+   "formula": "2k(1 - rho), k = 128",
+   "op": "bound2k",
+   "args": [
+    "k128",
+    "t6_128_nt_50M_rho"
+   ],
+   "reported": "132.3",
+   "note": "The paper states the bounds come from the unrounded fractions, so a small gap to the rounded rho is expected."
+  },
+  {
+   "id": "S5-056",
+   "location": "Table 6 p.25 (k = 128, 'Good-view JEPA, 100M images')",
+   "quote": "bound 86.9 from rho .661",
+   "kind": "bound",
+   "formula": "2k(1 - rho), k = 128",
+   "op": "bound2k",
+   "args": [
+    "k128",
+    "t6_128_good_100M_rho"
+   ],
+   "reported": "86.9",
+   "note": "The paper states the bounds come from the unrounded fractions, so a small gap to the rounded rho is expected."
+  },
+  {
+   "id": "S5-057",
+   "location": "Table 6 p.25 (k = 128, 'Good-view JEPA, BERT-B, 940M images')",
+   "quote": "bound 71.1 from rho .722",
+   "kind": "bound",
+   "formula": "2k(1 - rho), k = 128",
+   "op": "bound2k",
+   "args": [
+    "k128",
+    "t6_128_good_940M_rho"
+   ],
+   "reported": "71.1",
+   "note": "The paper states the bounds come from the unrounded fractions, so a small gap to the rounded rho is expected."
+  },
+  {
+   "id": "S5-058",
+   "location": "Table 6 caption p.25",
+   "quote": "uncorrelated embeddings give 2k, i.e., 64",
+   "kind": "bound",
+   "formula": "2 * 32",
+   "op": "prod",
+   "args": [
+    "two_const",
+    "k32"
+   ],
+   "reported": "64"
+  },
+  {
+   "id": "S5-059",
+   "location": "Table 6 caption p.25",
+   "quote": "uncorrelated embeddings give 2k, i.e., ... 256",
+   "kind": "bound",
+   "formula": "2 * 128",
+   "op": "prod",
+   "args": [
+    "two_const",
+    "k128"
+   ],
+   "reported": "256"
+  },
+  {
+   "id": "S5-060",
+   "location": "Table 6 caption p.25; Sec. 3.1 p.8 (k = 32)",
+   "quote": "which the measured errors respect",
+   "kind": "inequality",
+   "formula": "printed bound <= printed error, all 8 rows at k = 32",
+   "op": "all_le",
+   "args": [
+    [
+     "t6_32_good_flickr_bound",
+     "t6_32_bad_flickr_bound",
+     "t6_32_nt_flickr_bound",
+     "t6_32_good_50M_bound",
+     "t6_32_bad_50M_bound",
+     "t6_32_nt_50M_bound",
+     "t6_32_good_100M_bound",
+     "t6_32_good_940M_bound"
+    ],
+    [
+     "t6_32_good_flickr_err",
+     "t6_32_bad_flickr_err",
+     "t6_32_nt_flickr_err",
+     "t6_32_good_50M_err",
+     "t6_32_bad_50M_err",
+     "t6_32_nt_50M_err",
+     "t6_32_good_100M_err",
+     "t6_32_good_940M_err"
+    ]
+   ],
+   "reported": "claim holds"
+  },
+  {
+   "id": "S5-061",
+   "location": "Sec. 3.1 p.8",
+   "quote": "the measured errors respect [the bounds] and follow in order",
+   "kind": "ordering",
+   "formula": "error(good) < error(bad) < error(next-token), k = 32",
+   "op": "ordered_asc",
+   "args": [
+    "t6_32_good_flickr_err",
+    "t6_32_bad_flickr_err",
+    "t6_32_nt_flickr_err"
+   ],
+   "reported": "claim holds"
+  },
+  {
+   "id": "S5-062",
+   "location": "Sec. 3.1 p.8",
+   "quote": "[the bound] follows in order",
+   "kind": "ordering",
+   "formula": "bound(good) < bound(bad) < bound(next-token), k = 32",
+   "op": "ordered_asc",
+   "args": [
+    "t6_32_good_flickr_bound",
+    "t6_32_bad_flickr_bound",
+    "t6_32_nt_flickr_bound"
+   ],
+   "reported": "claim holds"
+  },
+  {
+   "id": "S5-063",
+   "location": "Table 6 caption p.25; Sec. 3.1 p.8 (k = 128)",
+   "quote": "the bound holds for every encoder",
+   "kind": "inequality",
+   "formula": "printed bound <= printed error, all 8 rows at k = 128",
+   "op": "all_le",
+   "args": [
+    [
+     "t6_128_good_flickr_bound",
+     "t6_128_bad_flickr_bound",
+     "t6_128_nt_flickr_bound",
+     "t6_128_good_50M_bound",
+     "t6_128_bad_50M_bound",
+     "t6_128_nt_50M_bound",
+     "t6_128_good_100M_bound",
+     "t6_128_good_940M_bound"
+    ],
+    [
+     "t6_128_good_flickr_err",
+     "t6_128_bad_flickr_err",
+     "t6_128_nt_flickr_err",
+     "t6_128_good_50M_err",
+     "t6_128_bad_50M_err",
+     "t6_128_nt_50M_err",
+     "t6_128_good_100M_err",
+     "t6_128_good_940M_err"
+    ]
+   ],
+   "reported": "claim holds"
+  },
+  {
+   "id": "S5-064",
+   "location": "Sec. 3.1 p.8 ('k = 128 gives the same ordering'); Table 6 p.25",
+   "quote": "the measured errors respect [the bounds] and follow in order",
+   "kind": "ordering",
+   "formula": "error(good) < error(bad) < error(next-token), k = 128",
+   "op": "ordered_asc",
+   "args": [
+    "t6_128_good_flickr_err",
+    "t6_128_bad_flickr_err",
+    "t6_128_nt_flickr_err"
+   ],
+   "reported": "claim holds"
+  },
+  {
+   "id": "S5-065",
+   "location": "Sec. 3.1 p.8; Table 6 p.25",
+   "quote": "[the bound] follows in order",
+   "kind": "ordering",
+   "formula": "bound(good) < bound(bad) < bound(next-token), k = 128",
+   "op": "ordered_asc",
+   "args": [
+    "t6_128_good_flickr_bound",
+    "t6_128_bad_flickr_bound",
+    "t6_128_nt_flickr_bound"
+   ],
+   "reported": "claim holds"
+  },
+  {
+   "id": "S5-066",
+   "location": "Sec. 3.1 p.8; Table 6 p.25",
+   "quote": "(each within +-.005 across seeds)",
+   "kind": "inequality",
+   "formula": "all six half-ranges <= .005",
+   "op": "all_le_const",
+   "args": [
+    "t6_32_good_flickr_hr",
+    "t6_32_bad_flickr_hr",
+    "t6_32_nt_flickr_hr",
+    "t6_128_good_flickr_hr",
+    "t6_128_bad_flickr_hr",
+    "t6_128_nt_flickr_hr"
+   ],
+   "params": {
+    "limit": "0.005"
+   },
+   "reported": "claim holds"
+  },
+  {
+   "id": "S5-067",
+   "location": "App. C 'Which texts give the gain' p.24-25",
+   "quote": "ranks the nine encoders as WIT does but for one adjacent pair (Spearman .98)",
+   "kind": "correlation",
+   "formula": "Spearman(WIT, scene-explained) over the nine rows of Table 7",
+   "op": "spearman",
+   "args": [
+    [
+     "t7_a2_alt_llava_g_wit",
+     "t7_a2_alt_para_g_wit",
+     "t7_a2_llava_g_wit",
+     "t7_a2_alt_b_wit",
+     "t7_a50_alt_llava_g_wit",
+     "t7_a50_llava_g_wit",
+     "t7_a50_alt_llava_b_wit",
+     "t7_a50_llava_b_wit",
+     "t7_a50_alt_b_wit"
+    ],
+    [
+     "t7_a2_alt_llava_g_sc",
+     "t7_a2_alt_para_g_sc",
+     "t7_a2_llava_g_sc",
+     "t7_a2_alt_b_sc",
+     "t7_a50_alt_llava_g_sc",
+     "t7_a50_llava_g_sc",
+     "t7_a50_alt_llava_b_sc",
+     "t7_a50_llava_b_sc",
+     "t7_a50_alt_b_sc"
+    ]
+   ],
+   "reported": ".98",
+   "note": "Nine rows, one adjacent transposition in rank order: rho = 1 - 6*2/(9*80) = .9833. The last row's scene-explained value (.618) equals the Table 6 next-token value for 50M images (.618); if it were a copy rather than a separate measurement the rank statistic would change."
+  },
+  {
+   "id": "S5-068",
+   "location": "Table 7 caption p.25",
+   "quote": "with the same texts, good views double alignment",
+   "kind": "ratio",
+   "formula": ".125 / .063",
+   "op": "ratio",
+   "args": [
+    "t7_a50_alt_llava_g_wit",
+    "t7_a50_alt_llava_b_wit"
+   ],
+   "reported": "2",
+   "note": "Verbal quantity 'double' entered as 2 (tolerance 0.5)."
+  },
+  {
+   "id": "S5-069",
+   "location": "Table 7 p.25 (same-recipe pair at 2.24M images)",
+   "quote": "good views double alignment (alt-text, bad .055 vs .107)",
+   "kind": "ratio",
+   "formula": ".107 / .055",
+   "op": "ratio",
+   "args": [
+    "t7_a2_alt_llava_g_wit",
+    "t7_a2_alt_b_wit"
+   ],
+   "reported": "2",
+   "note": "Verbal quantity entered as 2; the texts differ (alt-text vs alt-text + recaptions)."
+  },
+  {
+   "id": "S5-070",
+   "location": "Table 8 p.27 (row 'Default: 2 + 6 views, mask 15%, lr 5e-4, lambda 0.02')",
+   "quote": "mean .246 over the seeds that do not collapse",
+   "kind": "mean",
+   "formula": "mean of the non-collapsed seeds",
+   "op": "mean",
+   "args": [
+    "t8_default_s0",
+    "t8_default_s1",
+    "t8_default_s2"
+   ],
+   "reported": ".246",
+   "note": "Mean over non-collapsed seeds, as defined in the Table 8 caption."
+  },
+  {
+   "id": "S5-071",
+   "location": "Table 8 p.27 (row 'BERT-B (768 wide; lr 1e-4, clipping 1)')",
+   "quote": "mean .260 over the seeds that do not collapse",
+   "kind": "mean",
+   "formula": "mean of the non-collapsed seeds",
+   "op": "mean",
+   "args": [
+    "t8_bert_b_s0",
+    "t8_bert_b_s1",
+    "t8_bert_b_s2"
+   ],
+   "reported": ".260",
+   "note": "Mean over non-collapsed seeds, as defined in the Table 8 caption."
+  },
+  {
+   "id": "S5-072",
+   "location": "Table 8 p.27 (row 'BERT-T (192 wide)')",
+   "quote": "mean .234 over the seeds that do not collapse",
+   "kind": "mean",
+   "formula": "mean of the non-collapsed seeds",
+   "op": "mean",
+   "args": [
+    "t8_bert_t_s0",
+    "t8_bert_t_s1",
+    "t8_bert_t_s2"
+   ],
+   "reported": ".234",
+   "note": "Mean over non-collapsed seeds, as defined in the Table 8 caption."
+  },
+  {
+   "id": "S5-073",
+   "location": "Table 8 p.27 (row 'no masking')",
+   "quote": "mean .242 over the seeds that do not collapse",
+   "kind": "mean",
+   "formula": "mean of the non-collapsed seeds",
+   "op": "mean",
+   "args": [
+    "t8_no_mask_s0",
+    "t8_no_mask_s1",
+    "t8_no_mask_s2"
+   ],
+   "reported": ".242",
+   "note": "Mean over non-collapsed seeds, as defined in the Table 8 caption."
+  },
+  {
+   "id": "S5-074",
+   "location": "Table 8 p.27 (row 'mask 30%')",
+   "quote": "mean .254 over the seeds that do not collapse",
+   "kind": "mean",
+   "formula": "mean of the non-collapsed seeds",
+   "op": "mean",
+   "args": [
+    "t8_mask30_s0",
+    "t8_mask30_s1",
+    "t8_mask30_s2"
+   ],
+   "reported": ".254",
+   "note": "Mean over non-collapsed seeds, as defined in the Table 8 caption."
+  },
+  {
+   "id": "S5-075",
+   "location": "Table 8 p.27 (row 'no trimming (whole captions)')",
+   "quote": "mean .185 over the seeds that do not collapse",
+   "kind": "mean",
+   "formula": "mean of the non-collapsed seeds",
+   "op": "mean",
+   "args": [
+    "t8_no_trim_s0",
+    "t8_no_trim_s1",
+    "t8_no_trim_s2"
+   ],
+   "reported": ".185",
+   "note": "Mean over non-collapsed seeds, as defined in the Table 8 caption."
+  },
+  {
+   "id": "S5-076",
+   "location": "Table 8 p.27 (row 'milder trimming')",
+   "quote": "mean .202 over the seeds that do not collapse",
+   "kind": "mean",
+   "formula": "mean of the non-collapsed seeds",
+   "op": "mean",
+   "args": [
+    "t8_mild_trim_s0",
+    "t8_mild_trim_s1",
+    "t8_mild_trim_s2"
+   ],
+   "reported": ".202",
+   "note": "Mean over non-collapsed seeds, as defined in the Table 8 caption."
+  },
+  {
+   "id": "S5-077",
+   "location": "Table 8 p.27 (row '2 + 2 views')",
+   "quote": "mean .247 over the seeds that do not collapse",
+   "kind": "mean",
+   "formula": "mean of the non-collapsed seeds",
+   "op": "mean",
+   "args": [
+    "t8_v22_s0",
+    "t8_v22_s1",
+    "t8_v22_s2"
+   ],
+   "reported": ".247",
+   "note": "Mean over non-collapsed seeds, as defined in the Table 8 caption."
+  },
+  {
+   "id": "S5-078",
+   "location": "Table 8 p.27 (row '2 + 2 views, clipping 1')",
+   "quote": "mean .262 over the seeds that do not collapse",
+   "kind": "mean",
+   "formula": "mean of the non-collapsed seeds",
+   "op": "mean",
+   "args": [
+    "t8_v22_clip_s0",
+    "t8_v22_clip_s1",
+    "t8_v22_clip_s2"
+   ],
+   "reported": ".262",
+   "note": "Mean over non-collapsed seeds, as defined in the Table 8 caption."
+  },
+  {
+   "id": "S5-079",
+   "location": "Table 8 p.27 (row '2 + 10 views')",
+   "quote": "mean .248 over the seeds that do not collapse",
+   "kind": "mean",
+   "formula": "mean of the non-collapsed seeds",
+   "op": "mean",
+   "args": [
+    "t8_v210_s0",
+    "t8_v210_s1",
+    "t8_v210_s2"
+   ],
+   "reported": ".248",
+   "note": "Mean over non-collapsed seeds, as defined in the Table 8 caption."
+  },
+  {
+   "id": "S5-080",
+   "location": "Table 8 p.27 (row '4 + 4 views')",
+   "quote": "mean .246 over the seeds that do not collapse",
+   "kind": "mean",
+   "formula": "mean of the non-collapsed seeds",
+   "op": "mean",
+   "args": [
+    "t8_v44_s0",
+    "t8_v44_s1",
+    "t8_v44_s2"
+   ],
+   "reported": ".246",
+   "note": "Mean over non-collapsed seeds, as defined in the Table 8 caption."
+  },
+  {
+   "id": "S5-081",
+   "location": "Table 8 p.27 (row 'lr 2e-4')",
+   "quote": "mean .255 over the seeds that do not collapse",
+   "kind": "mean",
+   "formula": "mean of the non-collapsed seeds",
+   "op": "mean",
+   "args": [
+    "t8_lr2e4_s0",
+    "t8_lr2e4_s1",
+    "t8_lr2e4_s2"
+   ],
+   "reported": ".255",
+   "note": "Mean over non-collapsed seeds, as defined in the Table 8 caption."
+  },
+  {
+   "id": "S5-082",
+   "location": "Table 8 p.27 (row 'batch 512')",
+   "quote": "mean .241 over the seeds that do not collapse",
+   "kind": "mean",
+   "formula": "mean of the non-collapsed seeds",
+   "op": "mean",
+   "args": [
+    "t8_batch512_s0",
+    "t8_batch512_s1",
+    "t8_batch512_s2"
+   ],
+   "reported": ".241",
+   "note": "Mean over non-collapsed seeds, as defined in the Table 8 caption."
+  },
+  {
+   "id": "S5-083",
+   "location": "Table 8 p.27 (row '100 epochs')",
+   "quote": "mean .247 over the seeds that do not collapse",
+   "kind": "mean",
+   "formula": "mean of the non-collapsed seeds",
+   "op": "mean",
+   "args": [
+    "t8_ep100_s0",
+    "t8_ep100_s1",
+    "t8_ep100_s2"
+   ],
+   "reported": ".247",
+   "note": "Mean over non-collapsed seeds, as defined in the Table 8 caption."
+  },
+  {
+   "id": "S5-084",
+   "location": "Sec. 3.2 p.9; Table 8 caption p.27",
+   "quote": "3 of the 36 runs with the default SIGReg weight collapse [without gradient clipping]",
+   "kind": "count",
+   "formula": "12 rows without clipping at the default weight x 3 seeds",
+   "op": "count",
+   "args": [
+    [
+     "t8_default_s0",
+     "t8_default_s1",
+     "t8_default_s2",
+     "t8_bert_t_s0",
+     "t8_bert_t_s1",
+     "t8_bert_t_s2",
+     "t8_no_mask_s0",
+     "t8_no_mask_s1",
+     "t8_no_mask_s2",
+     "t8_mask30_s0",
+     "t8_mask30_s1",
+     "t8_mask30_s2",
+     "t8_no_trim_s0",
+     "t8_no_trim_s1",
+     "t8_no_trim_s2",
+     "t8_mild_trim_s0",
+     "t8_mild_trim_s1",
+     "t8_mild_trim_s2",
+     "t8_v22_s0",
+     "t8_v22_s1",
+     "t8_v22_s2",
+     "t8_v210_s0",
+     "t8_v210_s1",
+     "t8_v210_s2",
+     "t8_v44_s0",
+     "t8_v44_s1",
+     "t8_v44_s2",
+     "t8_lr2e4_s0",
+     "t8_lr2e4_s1",
+     "t8_lr2e4_s2",
+     "t8_batch512_s0",
+     "t8_batch512_s1",
+     "t8_batch512_s2",
+     "t8_ep100_s0",
+     "t8_ep100_s1",
+     "t8_ep100_s2"
+    ]
+   ],
+   "reported": "36"
+  },
+  {
+   "id": "S5-085",
+   "location": "Sec. 3.2 p.9; Table 8 caption p.27",
+   "quote": "Without gradient clipping, 3 of the 36 runs ... collapse",
+   "kind": "count",
+   "formula": "number of 'x' entries in those 36 runs",
+   "op": "count_collapsed",
+   "args": [
+    [
+     "t8_default_s0",
+     "t8_default_s1",
+     "t8_default_s2",
+     "t8_bert_t_s0",
+     "t8_bert_t_s1",
+     "t8_bert_t_s2",
+     "t8_no_mask_s0",
+     "t8_no_mask_s1",
+     "t8_no_mask_s2",
+     "t8_mask30_s0",
+     "t8_mask30_s1",
+     "t8_mask30_s2",
+     "t8_no_trim_s0",
+     "t8_no_trim_s1",
+     "t8_no_trim_s2",
+     "t8_mild_trim_s0",
+     "t8_mild_trim_s1",
+     "t8_mild_trim_s2",
+     "t8_v22_s0",
+     "t8_v22_s1",
+     "t8_v22_s2",
+     "t8_v210_s0",
+     "t8_v210_s1",
+     "t8_v210_s2",
+     "t8_v44_s0",
+     "t8_v44_s1",
+     "t8_v44_s2",
+     "t8_lr2e4_s0",
+     "t8_lr2e4_s1",
+     "t8_lr2e4_s2",
+     "t8_batch512_s0",
+     "t8_batch512_s1",
+     "t8_batch512_s2",
+     "t8_ep100_s0",
+     "t8_ep100_s1",
+     "t8_ep100_s2"
+    ]
+   ],
+   "reported": "3"
+  },
+  {
+   "id": "S5-086",
+   "location": "Sec. 3.2 p.9",
+   "quote": "(two of three seeds with 2 + 2 views",
+   "kind": "count",
+   "formula": "'x' entries in the 2 + 2 views row",
+   "op": "count_collapsed",
+   "args": [
+    [
+     "t8_v22_s0",
+     "t8_v22_s1",
+     "t8_v22_s2"
+    ]
+   ],
+   "reported": "2"
+  },
+  {
+   "id": "S5-087",
+   "location": "Sec. 3.2 p.9",
+   "quote": "one with mask 30%",
+   "kind": "count",
+   "formula": "'x' entries in the mask 30% row",
+   "op": "count_collapsed",
+   "args": [
+    [
+     "t8_mask30_s0",
+     "t8_mask30_s1",
+     "t8_mask30_s2"
+    ]
+   ],
+   "reported": "1"
+  },
+  {
+   "id": "S5-088",
+   "location": "Sec. 3.2 p.9; Fig. 7 p.9 (label)",
+   "quote": "whole captions as views lose a quarter of the alignment (-25%)",
+   "kind": "percent",
+   "formula": "100 * (.185 / .246 - 1)",
+   "op": "pct_change",
+   "args": [
+    "t8_no_trim_mean",
+    "t8_default_mean"
+   ],
+   "reported": "-25"
+  },
+  {
+   "id": "S5-089",
+   "location": "Fig. 7 p.9 (label)",
+   "quote": "milder trimming -18%",
+   "kind": "percent",
+   "formula": "100 * (.202 / .246 - 1)",
+   "op": "pct_change",
+   "args": [
+    "t8_mild_trim_mean",
+    "t8_default_mean"
+   ],
+   "reported": "-18"
+  },
+  {
+   "id": "S5-090",
+   "location": "Sec. 3.2 p.9",
+   "quote": "lose a quarter of the alignment (.185 against .246)",
+   "kind": "fraction",
+   "formula": "(.246 - .185) / .246",
+   "op": "frac_loss",
+   "args": [
+    "t8_no_trim_mean",
+    "t8_default_mean"
+   ],
+   "reported": "0.25",
+   "note": "Verbal quantity 'a quarter' entered as 0.25."
+  },
+  {
+   "id": "S5-091",
+   "location": "Sec. 3.2 p.9",
+   "quote": "Masking, the number of views, batch size, width and schedule move the mean by at most .016",
+   "kind": "difference",
+   "formula": "max |mean - .246| over those rows",
+   "op": "max_abs_dev",
+   "args": [
+    [
+     "t8_bert_b_mean",
+     "t8_bert_t_mean",
+     "t8_no_mask_mean",
+     "t8_mask30_mean",
+     "t8_v22_clip_mean",
+     "t8_v210_mean",
+     "t8_v44_mean",
+     "t8_lr2e4_mean",
+     "t8_batch512_mean",
+     "t8_ep100_mean"
+    ],
+    "t8_default_mean"
+   ],
+   "reported": ".016",
+   "note": "Uses the clipped 2 + 2 views row (.262), the largest deviation."
+  },
+  {
+   "id": "S5-092",
+   "location": "Sec. 3.2 p.9",
+   "quote": "every run that does not collapse lands between .18 and .28",
+   "kind": "range",
+   "formula": ".18 <= every non-collapsed run in Table 8 <= .28",
+   "op": "within",
+   "args": [
+    [
+     "t8_default_s0",
+     "t8_default_s1",
+     "t8_default_s2",
+     "t8_bert_b_s0",
+     "t8_bert_b_s1",
+     "t8_bert_b_s2",
+     "t8_bert_t_s0",
+     "t8_bert_t_s1",
+     "t8_bert_t_s2",
+     "t8_no_mask_s0",
+     "t8_no_mask_s1",
+     "t8_no_mask_s2",
+     "t8_mask30_s0",
+     "t8_mask30_s1",
+     "t8_mask30_s2",
+     "t8_no_trim_s0",
+     "t8_no_trim_s1",
+     "t8_no_trim_s2",
+     "t8_mild_trim_s0",
+     "t8_mild_trim_s1",
+     "t8_mild_trim_s2",
+     "t8_v22_s0",
+     "t8_v22_s1",
+     "t8_v22_s2",
+     "t8_v22_clip_s0",
+     "t8_v22_clip_s1",
+     "t8_v22_clip_s2",
+     "t8_v210_s0",
+     "t8_v210_s1",
+     "t8_v210_s2",
+     "t8_v44_s0",
+     "t8_v44_s1",
+     "t8_v44_s2",
+     "t8_lr2e4_s0",
+     "t8_lr2e4_s1",
+     "t8_lr2e4_s2",
+     "t8_batch512_s0",
+     "t8_batch512_s1",
+     "t8_batch512_s2",
+     "t8_ep100_s0",
+     "t8_ep100_s1",
+     "t8_ep100_s2",
+     "t8_lam005c_s0",
+     "t8_lam01c_s0",
+     "t8_ep1000_s0"
+    ]
+   ],
+   "params": {
+    "low": "0.18",
+    "high": "0.28"
+   },
+   "reported": "claim holds"
+  },
+  {
+   "id": "S5-093",
+   "location": "Sec. 3.2 p.9",
+   "quote": "the spread of the default's own seeds (.230-.260)",
+   "kind": "range",
+   "formula": "min and max of the three default seeds",
+   "op": "range",
+   "args": [
+    [
+     "t8_default_s0",
+     "t8_default_s1",
+     "t8_default_s2"
+    ]
+   ],
+   "reported": [
+    ".230",
+    ".260"
+   ]
+  },
+  {
+   "id": "S5-094",
+   "location": "Sec. 3.4 p.10",
+   "quote": "our good-view JEPAs have the neighborhoods that agree most with DINOv2's (mutual 10-NN .204-.257",
+   "kind": "range",
+   "formula": "min and max of the 14 good-view rows' mutual 10-NN in Table 2",
+   "op": "range",
+   "args": [
+    [
+     "t2_flickr_nn",
+     "t2_flickr_b_nn",
+     "t2_coco_t_nn",
+     "t2_coco_s_nn",
+     "t2_coco_b_nn",
+     "t2_coco_l_nn",
+     "t2_r2_nn",
+     "t2_r2_b_nn",
+     "t2_r10_nn",
+     "t2_r10_b_nn",
+     "t2_r50_nn",
+     "t2_r50_b_nn",
+     "t2_r100_nn",
+     "t2_r940_nn"
+    ]
+   ],
+   "reported": [
+    ".204",
+    ".257"
+   ]
+  },
+  {
+   "id": "S5-095",
+   "location": "Sec. 3.4 p.10",
+   "quote": "against .21-.25 for the bad-view JEPA and next-token prediction",
+   "kind": "range",
+   "formula": "min and max of the three 30k-pair R@1 values",
+   "op": "range",
+   "args": [
+    "t2_bad_r1_30k",
+    "t2_nt_r1_30k",
+    "t2_ntp_r1_30k"
+   ],
+   "reported": [
+    ".21",
+    ".25"
+   ]
+  },
+  {
+   "id": "S5-096",
+   "location": "Sec. 3.4 p.10",
+   "quote": "and .48-.49 for the two reference encoders",
+   "kind": "range",
+   "formula": "min and max of the two reference R@1 values",
+   "op": "range",
+   "args": [
+    "t2_mpnet_r1_30k",
+    "t2_clip_r1_30k"
+   ],
+   "reported": [
+    ".48",
+    ".49"
+   ]
+  },
+  {
+   "id": "S5-097",
+   "location": "Sec. 3.4 p.10",
+   "quote": "about twice the bad-view JEPA (.133)",
+   "kind": "ratio",
+   "formula": ".246 / .133",
+   "op": "ratio",
+   "args": [
+    "t2_good_r1_1k",
+    "t2_bad_r1_1k"
+   ],
+   "reported": "2",
+   "note": "Verbal quantity 'about twice' entered as 2."
+  },
+  {
+   "id": "S5-098",
+   "location": "Sec. 3.2 p.9",
+   "quote": "the bad-view JEPA (.13) and next-token prediction (.12)",
+   "kind": "identity",
+   "formula": "Table 2 values rounded to two digits",
+   "op": "vector",
+   "args": [
+    "t2_bad_r1_1k",
+    "t2_nt_r1_1k"
+   ],
+   "reported": [
+    ".13",
+    ".12"
+   ]
+  },
+  {
+   "id": "S5-099",
+   "location": "Sec. 4.1 p.11",
+   "quote": "(.335, .367, .400 and .376 for 11M, 33M, 109M and 335M parameters) ... grows with the size ... up to BERT-B and then drops",
+   "kind": "ordering",
+   "formula": "R@1 rises to the third entry (BERT-B) and falls at BERT-L",
+   "op": "peak_then_drop",
+   "args": [
+    "t2_coco_t_r1_30k",
+    "t2_coco_s_r1_30k",
+    "t2_coco_b_r1_30k",
+    "t2_coco_l_r1_30k"
+   ],
+   "params": {
+    "peak": "2"
+   },
+   "reported": "claim holds"
+  },
+  {
+   "id": "S5-100",
+   "location": "Sec. 4.1 p.11",
+   "quote": "BERT-B ... WIT .109 and .116, at or below BERT-S (.108 and .125)",
+   "kind": "comparison",
+   "formula": "(.109, .116) <= (.108, .125) elementwise",
+   "op": "all_le",
+   "args": [
+    [
+     "t4_bertb_wit_2m",
+     "t4_bertb_wit_50m"
+    ],
+    [
+     "t4_berts_wit_2m",
+     "t4_berts_wit_50m"
+    ]
+   ],
+   "reported": "claim holds",
+   "note": "First element exceeds by .001, one unit of the last digit and far below the seed spread (+-.009)."
+  },
+  {
+   "id": "S5-101",
+   "location": "Sec. 5.1 p.13",
+   "quote": "nine times a random rotation",
+   "kind": "ratio",
+   "formula": ".396 / .043",
+   "op": "ratio",
+   "args": [
+    "t9_cider_1014",
+    "t9_cider_random"
+   ],
+   "reported": "9",
+   "note": "Verbal quantity 'nine times' entered as 9."
+  },
+  {
+   "id": "S5-102",
+   "location": "Sec. 5.1 p.13",
+   "quote": "2.5 times retrieving the nearest caption through the same rotation",
+   "kind": "ratio",
+   "formula": ".396 / .158",
+   "op": "ratio",
+   "args": [
+    "t9_cider_1014",
+    "t9_cider_ret1014"
+   ],
+   "reported": "2.5"
+  },
+  {
+   "id": "S5-103",
+   "location": "Table 9 caption p.27",
+   "quote": "the random map's ... captions score above 1,014-pair retrieval on BLEU-4, not on CIDEr",
+   "kind": "comparison",
+   "formula": "BLEU-4(random) > BLEU-4(retrieval) and CIDEr(retrieval) > CIDEr(random)",
+   "op": "all_gt",
+   "args": [
+    [
+     "t9_bleu_random",
+     "t9_cider_ret1014"
+    ],
+    [
+     "t9_bleu_ret1014",
+     "t9_cider_random"
+    ]
+   ],
+   "reported": "claim holds"
+  },
+  {
+   "id": "S5-104",
+   "location": "Sec. 5.1 p.13; App. C p.27",
+   "quote": "from 30 pairs, the captioner (.169) matches caption retrieval with 1,014 pairs (.158)",
+   "kind": "comparison",
+   "formula": ".169 >= .158",
+   "op": "ge",
+   "args": [
+    "t9_cider_30pairs",
+    "t9_cider_ret1014"
+   ],
+   "reported": "claim holds"
+  },
+  {
+   "id": "S5-105",
+   "location": "Sec. 5.1 p.13",
+   "quote": "loses a fifth on COCO (.635 against .802)",
+   "kind": "fraction",
+   "formula": "(.802 - .635) / .802",
+   "op": "frac_loss",
+   "args": [
+    "t10_coco_lin",
+    "t10_coco_rot"
+   ],
+   "reported": "0.2",
+   "note": "Verbal quantity 'a fifth' entered as 0.2."
+  },
+  {
+   "id": "S5-106",
+   "location": "Sec. 5.1 p.13",
+   "quote": "an unconstrained linear map gains a little on Flickr (CIDEr .531 against .504",
+   "kind": "comparison",
+   "formula": ".531 > .504",
+   "op": "gt",
+   "args": [
+    "t10_flickr_lin",
+    "t10_flickr_rot"
+   ],
+   "reported": "claim holds"
+  },
+  {
+   "id": "S5-107",
+   "location": "Sec. 5.1 p.13",
+   "quote": "a two-layer MLP loses on both (.498 and .585)",
+   "kind": "comparison",
+   "formula": "rotation > MLP on Flickr and on COCO",
+   "op": "all_gt",
+   "args": [
+    [
+     "t10_flickr_rot",
+     "t10_coco_rot"
+    ],
+    [
+     "t10_flickr_mlp",
+     "t10_coco_mlp"
+    ]
+   ],
+   "reported": "claim holds"
+  },
+  {
+   "id": "S5-108",
+   "location": "Sec. 5.1 p.13",
+   "quote": "sigma = (c^-2 - 1)^(1/2) ~ 3",
+   "kind": "noise",
+   "formula": "sqrt(.3^-2 - 1) = 3.18",
+   "op": "sigma",
+   "args": [
+    "c_cos"
+   ],
+   "reported": "3",
+   "note": "Reported with one digit; the paper then uses sigma = 3."
+  },
+  {
+   "id": "S5-109",
+   "location": "App. C 'Decoder noise' p.30",
+   "quote": "(c = .29 held out, sigma ~ 3.3",
+   "kind": "noise",
+   "formula": "sqrt(.29^-2 - 1)",
+   "op": "sigma",
+   "args": [
+    "c_val"
+   ],
+   "reported": "3.3"
+  },
+  {
+   "id": "S5-110",
+   "location": "App. C 'Decoder noise' p.30",
+   "quote": "c = .33 on test pairs, sigma ~ 2.9",
+   "kind": "noise",
+   "formula": "sqrt(.33^-2 - 1)",
+   "op": "sigma",
+   "args": [
+    "c_test"
+   ],
+   "reported": "2.9"
+  },
+  {
+   "id": "S5-111",
+   "location": "Table 10 caption p.29; App. C p.30",
+   "quote": "noise matched to the cosine c = .47 (sigma = 1.9)",
+   "kind": "noise",
+   "formula": "sqrt(.47^-2 - 1)",
+   "op": "sigma",
+   "args": [
+    "c_web"
+   ],
+   "reported": "1.9"
+  },
+  {
+   "id": "S5-112",
+   "location": "Sec. 5.1 p.13",
+   "quote": "Gaussian noise ... leaves an expected cosine of (1 + sigma^2)^(-1/2)",
+   "kind": "noise",
+   "formula": "(1 + 3^2)^(-1/2) = .316",
+   "op": "cosine_after_noise",
+   "args": [
+    "sigma_3"
+   ],
+   "reported": ".3"
+  },
+  {
+   "id": "S5-113",
+   "location": "Sec. 5.2 p.14",
+   "quote": "beats it by ... 16.8 on ImageNet-100",
+   "kind": "difference",
+   "formula": "64.4 - 47.6",
+   "op": "diff",
+   "args": [
+    "t4_in100_ours",
+    "t4_in100_qwen"
+   ],
+   "reported": "16.8"
+  },
+  {
+   "id": "S5-114",
+   "location": "Sec. 1 p.3",
+   "quote": "by 17 points of zero-shot ImageNet-100 accuracy",
+   "kind": "difference",
+   "formula": "64.4 - 47.6",
+   "op": "diff",
+   "args": [
+    "t4_in100_ours",
+    "t4_in100_qwen"
+   ],
+   "reported": "17"
+  },
+  {
+   "id": "S5-115",
+   "location": "Sec. 5.2 p.14",
+   "quote": "beats it by 5.5 points on CIFAR-100",
+   "kind": "difference",
+   "formula": "67.2 - 61.7",
+   "op": "diff",
+   "args": [
+    "t4_c100_ours",
+    "t4_c100_qwen"
+   ],
+   "reported": "5.5"
+  },
+  {
+   "id": "S5-116",
+   "location": "Sec. 5.2 p.14; Table 4 p.14",
+   "quote": "above every zero-shot accuracy of their paper ... (at most 82%, 62% and 56%)",
+   "kind": "comparison",
+   "formula": "(86.0, 67.2, 64.4) > (82, 62, 56)",
+   "op": "all_gt",
+   "args": [
+    [
+     "t4_c10_ours",
+     "t4_c100_ours",
+     "t4_in100_ours"
+    ],
+    [
+     "t4_best_c10",
+     "t4_best_c100",
+     "t4_best_in100"
+    ]
+   ],
+   "reported": "claim holds"
+  },
+  {
+   "id": "S5-117",
+   "location": "Abstract p.1",
+   "quote": "64% against at most 56% top-5 on ImageNet-100",
+   "kind": "identity",
+   "formula": "64.4 rounded",
+   "op": "identity",
+   "args": [
+    "t4_in100_ours"
+   ],
+   "reported": "64"
+  },
+  {
+   "id": "S5-118",
+   "location": "Table 4 caption p.14",
+   "quote": "our reruns of their MPNet pair ... reproduce their reported .04, 70, 46 and 45",
+   "kind": "identity",
+   "formula": "Table 4 MPNet row rounded to the reported digits",
+   "op": "vector",
+   "args": [
+    "t4_mpnet",
+    "t4_mpnet_c10",
+    "t4_mpnet_c100",
+    "t4_mpnet_in100"
+   ],
+   "reported": [
+    ".04",
+    "70",
+    "46",
+    "45"
+   ]
+  },
+  {
+   "id": "S5-119",
+   "location": "Sec. 5.2 p.14",
+   "quote": "retrieves the right caption first for 16.4%",
+   "kind": "identity",
+   "formula": ".164 as percent",
+   "op": "identity",
+   "args": [
+    "flk_zero_pair"
+   ],
+   "params": {
+    "scale": "100"
+   },
+   "reported": "16.4"
+  },
+  {
+   "id": "S5-120",
+   "location": "App. C 'Scaling to the texts of 940M images' p.32; Tables 3, 15, 16",
+   "quote": "(three seeds: .184 and .478) [WIT]",
+   "kind": "mean",
+   "formula": "mean of .191, .181, .179",
+   "op": "mean",
+   "args": [
+    "t14_s0_wit",
+    "t14_s1_wit",
+    "t14_s2_wit"
+   ],
+   "reported": ".184"
+  },
+  {
+   "id": "S5-121",
+   "location": "App. C p.32; Table 3 p.12 (.478)",
+   "quote": "(three seeds: .184 and .478) [Flickr R@1]",
+   "kind": "mean",
+   "formula": "mean of .464, .484, .485",
+   "op": "mean",
+   "args": [
+    "t14_s0_r1",
+    "t14_s1_r1",
+    "t14_s2_r1"
+   ],
+   "reported": ".478"
+  },
+  {
+   "id": "S5-122",
+   "location": "Sec. 4.3 p.11; App. C p.32",
+   "quote": "all four seeds average .168",
+   "kind": "mean",
+   "formula": "mean of .191, .181, .179, .121",
+   "op": "mean",
+   "args": [
+    "t14_s0_wit",
+    "t14_s1_wit",
+    "t14_s2_wit",
+    "t14_s3_wit"
+   ],
+   "reported": ".168"
+  },
+  {
+   "id": "S5-123",
+   "location": "Fig. 1 p.1; Table 3 p.12; App. C p.32",
+   "quote": "three next-token seeds .109, .111 and .112 on WIT [next-token .111]",
+   "kind": "mean",
+   "formula": "mean of .109, .111, .112",
+   "op": "mean",
+   "args": [
+    "t14_nt0_wit",
+    "t14_nt1_wit",
+    "t14_nt2_wit"
+   ],
+   "reported": ".111"
+  },
+  {
+   "id": "S5-124",
+   "location": "Table 3 p.12 (Flickr R@1 .335)",
+   "quote": "three next-token seeds ... .346, .332 and .328 Flickr R@1 [Table 3 .335]",
+   "kind": "mean",
+   "formula": "mean of .346, .332, .328",
+   "op": "mean",
+   "args": [
+    "t14_nt0_r1",
+    "t14_nt1_r1",
+    "t14_nt2_r1"
+   ],
+   "reported": ".335"
+  },
+  {
+   "id": "S5-125",
+   "location": "Table 15 p.33 (50M good .125); Sec. 4.1 p.10",
+   "quote": "the three seeds of the 50M-image JEPA score .129, .118 and .127",
+   "kind": "mean",
+   "formula": "mean of .129, .118, .127",
+   "op": "mean",
+   "args": [
+    "s50_0",
+    "s50_1",
+    "s50_2"
+   ],
+   "reported": ".125"
+  },
+  {
+   "id": "S5-126",
+   "location": "Table 7 p.25 (50M, good, .125 (.118-.129))",
+   "quote": "range of the seeds of the 50M-image JEPA",
+   "kind": "range",
+   "formula": "min and max of .129, .118, .127",
+   "op": "range",
+   "args": [
+    "s50_0",
+    "s50_1",
+    "s50_2"
+   ],
+   "reported": [
+    ".118",
+    ".129"
+   ]
+  },
+  {
+   "id": "S5-127",
+   "location": "App. C p.32",
+   "quote": "the three good-view seeds average .166-.197 (Table 15)",
+   "kind": "range",
+   "formula": "min and max of the 109M column of Table 15",
+   "op": "range",
+   "args": [
+    "t15_109_s",
+    "t15_109_b",
+    "t15_109_l",
+    "t15_109_g"
+   ],
+   "reported": [
+    ".166",
+    ".197"
+   ]
+  },
+  {
+   "id": "S5-128",
+   "location": "Table 14 p.33; App. C p.32",
+   "quote": "16 GPUs of 128 [global batch 2,048]",
+   "kind": "count",
+   "formula": "16 * 128",
+   "op": "prod",
+   "args": [
+    "g16",
+    "pb128"
+   ],
+   "reported": "2,048"
+  },
+  {
+   "id": "S5-129",
+   "location": "Table 14 p.33; App. C p.32",
+   "quote": "8 GPUs of 256 [global batch 2,048]",
+   "kind": "count",
+   "formula": "8 * 256",
+   "op": "prod",
+   "args": [
+    "g8",
+    "pb256"
+   ],
+   "reported": "2,048"
+  },
+  {
+   "id": "S5-130",
+   "location": "Table 14 p.33; App. C p.32",
+   "quote": "2 GPUs of 128 [global batch 256]",
+   "kind": "count",
+   "formula": "2 * 128",
+   "op": "prod",
+   "args": [
+    "g2",
+    "pb128"
+   ],
+   "reported": "256"
+  },
+  {
+   "id": "S5-131",
+   "location": "App. C p.32",
+   "quote": "the first 940M run (16 GPUs of 128) trains with the equivalent of lambda = .01 on a single GPU",
+   "kind": "weight",
+   "formula": ".02 * 128 / 256",
+   "op": "mul_div",
+   "args": [
+    "lam_ref",
+    "pb128",
+    "pb256"
+   ],
+   "reported": ".01",
+   "note": "Rule from the same paragraph: effective weight grows with the per-GPU batch."
+  },
+  {
+   "id": "S5-132",
+   "location": "App. C p.32",
+   "quote": "a second seed on 8 GPUs of 256, i.e., at lambda = .02 [twice the effective weight]",
+   "kind": "ratio",
+   "formula": "256 / 128",
+   "op": "ratio",
+   "args": [
+    "pb256",
+    "pb128"
+   ],
+   "reported": "2"
+  },
+  {
+   "id": "S5-133",
+   "location": "Table 8 caption p.27",
+   "quote": "x2 for batch 512",
+   "kind": "weight",
+   "formula": "512 / 256",
+   "op": "ratio",
+   "args": [
+    "b512",
+    "pb256"
+   ],
+   "reported": "2"
+  },
+  {
+   "id": "S5-134",
+   "location": "Table 8 caption p.27",
+   "quote": "x1.5 for 2 + 10 views",
+   "kind": "weight",
+   "formula": "(2 + 10) / (2 + 6), effective weight proportional to the number of embeddings seen",
+   "op": "sum_ratio",
+   "args": [
+    [
+     "v_g",
+     "v_l10"
+    ],
+    [
+     "v_g",
+     "v_l6"
+    ]
+   ],
+   "reported": "1.5",
+   "note": "Rule stated in the Table 8 caption: 'scaled by the number of embeddings it sees'."
+  },
+  {
+   "id": "S5-135",
+   "location": "Table 8 caption p.27",
+   "quote": "x1/2 for 2 + 2 views",
+   "kind": "weight",
+   "formula": "(2 + 2) / (2 + 6)",
+   "op": "sum_ratio",
+   "args": [
+    [
+     "v_g",
+     "v_l2"
+    ],
+    [
+     "v_g",
+     "v_l6"
+    ]
+   ],
+   "reported": "0.5",
+   "note": "The PDF text layer flattens the stacked fraction to 'x 12'; the rendered page 27 shows x1/2. Checked against the rendered page."
+  },
+  {
+   "id": "S5-136",
+   "location": "Sec. 4.3 p.11; App. C 'Larger language models' p.34; Table 16 title",
+   "quote": "no language model reaches the 109M good-view JEPA with any DINOv2 size, either metric or either benchmark",
+   "kind": "comparison",
+   "formula": "ours > each of the ten language models in each of the seven columns",
+   "op": "dominates",
+   "args": [
+    [
+     "t16_ours_0",
+     "t16_ours_1",
+     "t16_ours_2",
+     "t16_ours_3",
+     "t16_ours_4",
+     "t16_ours_5",
+     "t16_ours_6"
+    ],
+    [
+     "t16_q05_0",
+     "t16_q05_1",
+     "t16_q05_2",
+     "t16_q05_3",
+     "t16_q05_4",
+     "t16_q05_5",
+     "t16_q05_6"
+    ],
+    [
+     "t16_q15_0",
+     "t16_q15_1",
+     "t16_q15_2",
+     "t16_q15_3",
+     "t16_q15_4",
+     "t16_q15_5",
+     "t16_q15_6"
+    ],
+    [
+     "t16_q3_0",
+     "t16_q3_1",
+     "t16_q3_2",
+     "t16_q3_3",
+     "t16_q3_4",
+     "t16_q3_5",
+     "t16_q3_6"
+    ],
+    [
+     "t16_q7_0",
+     "t16_q7_1",
+     "t16_q7_2",
+     "t16_q7_3",
+     "t16_q7_4",
+     "t16_q7_5",
+     "t16_q7_6"
+    ],
+    [
+     "t16_q14_0",
+     "t16_q14_1",
+     "t16_q14_2",
+     "t16_q14_3",
+     "t16_q14_4",
+     "t16_q14_5",
+     "t16_q14_6"
+    ],
+    [
+     "t16_q32_0",
+     "t16_q32_1",
+     "t16_q32_2",
+     "t16_q32_3",
+     "t16_q32_4",
+     "t16_q32_5",
+     "t16_q32_6"
+    ],
+    [
+     "t16_q72_0",
+     "t16_q72_1",
+     "t16_q72_2",
+     "t16_q72_3",
+     "t16_q72_4",
+     "t16_q72_5",
+     "t16_q72_6"
+    ],
+    [
+     "t16_mis_0",
+     "t16_mis_1",
+     "t16_mis_2",
+     "t16_mis_3",
+     "t16_mis_4",
+     "t16_mis_5",
+     "t16_mis_6"
+    ],
+    [
+     "t16_l8_0",
+     "t16_l8_1",
+     "t16_l8_2",
+     "t16_l8_3",
+     "t16_l8_4",
+     "t16_l8_5",
+     "t16_l8_6"
+    ],
+    [
+     "t16_l70_0",
+     "t16_l70_1",
+     "t16_l70_2",
+     "t16_l70_3",
+     "t16_l70_4",
+     "t16_l70_5",
+     "t16_l70_6"
+    ]
+   ],
+   "reported": "claim holds"
+  },
+  {
+   "id": "S5-137",
+   "location": "App. C p.34",
+   "quote": "Qwen2.5 reaches .118-.130 from 7B to 32B with DINOv2 ViT-B",
+   "kind": "range",
+   "formula": "min and max over the 7B, 14B, 32B rows",
+   "op": "range",
+   "args": [
+    "t16_q7_1",
+    "t16_q14_1",
+    "t16_q32_1"
+   ],
+   "reported": [
+    ".118",
+    ".130"
+   ]
+  },
+  {
+   "id": "S5-138",
+   "location": "App. C 'A second benchmark' p.34; Table 17 caption p.35",
+   "quote": "the 109M good-view JEPA leads every text encoder with both DINOv2 sizes and both metrics",
+   "kind": "comparison",
+   "formula": "940M row > each of the 17 other rows in each of the four columns",
+   "op": "dominates",
+   "args": [
+    [
+     "t17_ours940_0",
+     "t17_ours940_1",
+     "t17_ours940_2",
+     "t17_ours940_3"
+    ],
+    [
+     "t17_ours100_0",
+     "t17_ours100_1",
+     "t17_ours100_2",
+     "t17_ours100_3"
+    ],
+    [
+     "t17_ours50_0",
+     "t17_ours50_1",
+     "t17_ours50_2",
+     "t17_ours50_3"
+    ],
+    [
+     "t17_bad50_0",
+     "t17_bad50_1",
+     "t17_bad50_2",
+     "t17_bad50_3"
+    ],
+    [
+     "t17_nt50_0",
+     "t17_nt50_1",
+     "t17_nt50_2",
+     "t17_nt50_3"
+    ],
+    [
+     "t17_q05_0",
+     "t17_q05_1",
+     "t17_q05_2",
+     "t17_q05_3"
+    ],
+    [
+     "t17_q15_0",
+     "t17_q15_1",
+     "t17_q15_2",
+     "t17_q15_3"
+    ],
+    [
+     "t17_q3_0",
+     "t17_q3_1",
+     "t17_q3_2",
+     "t17_q3_3"
+    ],
+    [
+     "t17_q7_0",
+     "t17_q7_1",
+     "t17_q7_2",
+     "t17_q7_3"
+    ],
+    [
+     "t17_q14_0",
+     "t17_q14_1",
+     "t17_q14_2",
+     "t17_q14_3"
+    ],
+    [
+     "t17_q32_0",
+     "t17_q32_1",
+     "t17_q32_2",
+     "t17_q32_3"
+    ],
+    [
+     "t17_q72_0",
+     "t17_q72_1",
+     "t17_q72_2",
+     "t17_q72_3"
+    ],
+    [
+     "t17_mis_0",
+     "t17_mis_1",
+     "t17_mis_2",
+     "t17_mis_3"
+    ],
+    [
+     "t17_l8_0",
+     "t17_l8_1",
+     "t17_l8_2",
+     "t17_l8_3"
+    ],
+    [
+     "t17_l70_0",
+     "t17_l70_1",
+     "t17_l70_2",
+     "t17_l70_3"
+    ],
+    [
+     "t17_bert_0",
+     "t17_bert_1",
+     "t17_bert_2",
+     "t17_bert_3"
+    ],
+    [
+     "t17_mpnet_0",
+     "t17_mpnet_1",
+     "t17_mpnet_2",
+     "t17_mpnet_3"
+    ],
+    [
+     "t17_clip_0",
+     "t17_clip_1",
+     "t17_clip_2",
+     "t17_clip_3"
+    ]
+   ],
+   "reported": "claim holds"
+  },
+  {
+   "id": "S5-139",
+   "location": "App. C p.34",
+   "quote": "at fixed data the good-view JEPA is ahead of next-token prediction and the bad-view JEPA",
+   "kind": "comparison",
+   "formula": "good 50M > bad 50M and > next-token 50M in each column",
+   "op": "dominates",
+   "args": [
+    [
+     "t17_ours50_0",
+     "t17_ours50_1",
+     "t17_ours50_2",
+     "t17_ours50_3"
+    ],
+    [
+     "t17_bad50_0",
+     "t17_bad50_1",
+     "t17_bad50_2",
+     "t17_bad50_3"
+    ],
+    [
+     "t17_nt50_0",
+     "t17_nt50_1",
+     "t17_nt50_2",
+     "t17_nt50_3"
+    ]
+   ],
+   "reported": "claim holds"
+  },
+  {
+   "id": "S5-140",
+   "location": "Sec. 4.3 p.11; Table 17 caption p.35",
+   "quote": "the five times larger COCO benchmark",
+   "kind": "ratio",
+   "formula": "5,000 / 1,024 = 4.88",
+   "op": "ratio",
+   "args": [
+    "coco5k",
+    "wit1024"
+   ],
+   "reported": "5"
+  },
+  {
+   "id": "S5-141",
+   "location": "App. C 'Other vision families' p.34; Table 18 caption p.35",
+   "quote": "good views beat next-token prediction and bad views with every vision encoder",
+   "kind": "comparison",
+   "formula": "good > next-token > bad in all 9 rows",
+   "op": "dominates",
+   "args": [
+    [
+     "t18_mae_b_0",
+     "t18_mae_l_0",
+     "t18_mae_h_0",
+     "t18_ijepa_0",
+     "t18_dino_b_0",
+     "t18_dino_l_0",
+     "t18_clip_b_0",
+     "t18_clip_l_0",
+     "t18_clip_h_0"
+    ],
+    [
+     "t18_mae_b_2",
+     "t18_mae_l_2",
+     "t18_mae_h_2",
+     "t18_ijepa_2",
+     "t18_dino_b_2",
+     "t18_dino_l_2",
+     "t18_clip_b_2",
+     "t18_clip_l_2",
+     "t18_clip_h_2"
+    ],
+    [
+     "t18_mae_b_1",
+     "t18_mae_l_1",
+     "t18_mae_h_1",
+     "t18_ijepa_1",
+     "t18_dino_b_1",
+     "t18_dino_l_1",
+     "t18_clip_b_1",
+     "t18_clip_l_1",
+     "t18_clip_h_1"
+    ]
+   ],
+   "reported": "claim holds"
+  },
+  {
+   "id": "S5-142",
+   "location": "App. C p.34; Table 18 caption p.35",
+   "quote": "the 109M good-view JEPA beats the three language models with each of them",
+   "kind": "comparison",
+   "formula": "109M > each of three LMs in all 9 rows",
+   "op": "dominates",
+   "args": [
+    [
+     "t18_mae_b_3",
+     "t18_mae_l_3",
+     "t18_mae_h_3",
+     "t18_ijepa_3",
+     "t18_dino_b_3",
+     "t18_dino_l_3",
+     "t18_clip_b_3",
+     "t18_clip_l_3",
+     "t18_clip_h_3"
+    ],
+    [
+     "t18_mae_b_4",
+     "t18_mae_l_4",
+     "t18_mae_h_4",
+     "t18_ijepa_4",
+     "t18_dino_b_4",
+     "t18_dino_l_4",
+     "t18_clip_b_4",
+     "t18_clip_l_4",
+     "t18_clip_h_4"
+    ],
+    [
+     "t18_mae_b_5",
+     "t18_mae_l_5",
+     "t18_mae_h_5",
+     "t18_ijepa_5",
+     "t18_dino_b_5",
+     "t18_dino_l_5",
+     "t18_clip_b_5",
+     "t18_clip_l_5",
+     "t18_clip_h_5"
+    ],
+    [
+     "t18_mae_b_6",
+     "t18_mae_l_6",
+     "t18_mae_h_6",
+     "t18_ijepa_6",
+     "t18_dino_b_6",
+     "t18_dino_l_6",
+     "t18_clip_b_6",
+     "t18_clip_l_6",
+     "t18_clip_h_6"
+    ]
+   ],
+   "reported": "claim holds"
+  },
+  {
+   "id": "S5-143",
+   "location": "App. C 'Other vision families' p.34",
+   "quote": "with each of the six, the good-view text JEPA beats next-token prediction and the bad-view JEPA",
+   "kind": "count",
+   "formula": "number of vision encoders (rows) in Table 18",
+   "op": "count",
+   "args": [
+    [
+     "t18_mae_b_0",
+     "t18_mae_l_0",
+     "t18_mae_h_0",
+     "t18_ijepa_0",
+     "t18_dino_b_0",
+     "t18_dino_l_0",
+     "t18_clip_b_0",
+     "t18_clip_l_0",
+     "t18_clip_h_0"
+    ]
+   ],
+   "reported": "6",
+   "note": "Table 18 has nine rows. Six rows are non-CLIP encoders (MAE x3, I-JEPA, DINOv2 x2), which is the likely referent; the three CLIP rows appear to have been added later."
+  },
+  {
+   "id": "S5-144",
+   "location": "App. C 'Uncertainty on WIT' p.32",
+   "quote": "on 50M images, +.050 [good-view JEPA minus next-token]",
+   "kind": "difference",
+   "formula": ".129 - .079 (Table 18, seed 0)",
+   "op": "diff",
+   "args": [
+    "t18_dino_b_0",
+    "t18_dino_b_2"
+   ],
+   "reported": ".050"
+  },
+  {
+   "id": "S5-145",
+   "location": "App. C p.32",
+   "quote": "and +.063 [good-view JEPA minus bad-view JEPA, 50M images]",
+   "kind": "difference",
+   "formula": ".129 - .066 (Table 18, seed 0)",
+   "op": "diff",
+   "args": [
+    "t18_dino_b_0",
+    "t18_dino_b_1"
+   ],
+   "reported": ".063"
+  },
+  {
+   "id": "S5-146",
+   "location": "App. C p.32",
+   "quote": "the 50M-image JEPA minus Qwen2.5-7B is +.010",
+   "kind": "difference",
+   "formula": ".129 - .118",
+   "op": "diff",
+   "args": [
+    "t18_dino_b_0",
+    "t18_dino_b_5"
+   ],
+   "reported": ".010",
+   "note": "Seed 0 taken as .129 (first of the three seeds listed). Table 18 prints the same .129 for seed 0."
+  },
+  {
+   "id": "S5-147",
+   "location": "App. C p.32",
+   "quote": "and minus Qwen2.5-3B +.003",
+   "kind": "difference",
+   "formula": ".129 - .125",
+   "op": "diff",
+   "args": [
+    "t18_dino_b_0",
+    "t16_q3_1"
+   ],
+   "reported": ".003"
+  },
+  {
+   "id": "S5-148",
+   "location": "App. C p.32",
+   "quote": "our text JEPA minus Mistral-7B is -.003",
+   "kind": "difference",
+   "formula": ".098 - .101",
+   "op": "diff",
+   "args": [
+    "in_s0_good",
+    "t15_in_mis"
+   ],
+   "reported": "-.003"
+  },
+  {
+   "id": "S5-149",
+   "location": "App. C p.32",
+   "quote": "and minus Qwen2.5-7B +.011",
+   "kind": "difference",
+   "formula": ".098 - .087",
+   "op": "diff",
+   "args": [
+    "in_s0_good",
+    "t15_in_q7"
+   ],
+   "reported": ".011"
+  },
+  {
+   "id": "S5-150",
+   "location": "App. C p.32",
+   "quote": "it beats next-token prediction on the same texts by +.037",
+   "kind": "difference",
+   "formula": ".098 - .062",
+   "op": "diff",
+   "args": [
+    "in_s0_good",
+    "in_s0_nt"
+   ],
+   "reported": ".037"
+  },
+  {
+   "id": "S5-151",
+   "location": "Sec. 4.4 p.13; App. C p.26",
+   "quote": "fits the 45 cells of a grid up to 80M samples",
+   "kind": "count",
+   "formula": "37 + 8",
+   "op": "sum",
+   "args": [
+    "n_cells_55",
+    "n_cells_pred"
+   ],
+   "reported": "45"
+  },
+  {
+   "id": "S5-152",
+   "location": "App. C p.26",
+   "quote": "all 37 cells at 5M and 20M samples",
+   "kind": "count",
+   "formula": "4 * 8 (20M samples) + 5 * 1 (5M samples)",
+   "op": "sumprod",
+   "args": [
+    [
+     [
+      "n_N",
+      "n_q8"
+     ],
+     [
+      "n_q5",
+      "n_M_one"
+     ]
+    ]
+   ],
+   "reported": "37"
+  },
+  {
+   "id": "S5-153",
+   "location": "Sec. 4.4 p.13; App. C p.25-26",
+   "quote": "45 cells ... up to 80M samples [grid as described]",
+   "kind": "count",
+   "formula": "4 * 8 + 5 * 1 + 5 * 2",
+   "op": "sumprod",
+   "args": [
+    [
+     [
+      "n_N",
+      "n_q8"
+     ],
+     [
+      "n_q5",
+      "n_M_one"
+     ],
+     [
+      "n_q5",
+      "n_M_two"
+     ]
+    ]
+   ],
+   "reported": "45",
+   "note": "The grid as described (4 images x 8 q-levels at 20M, and 5 q-levels at each of M = 5, 40, 80M) has 47 cells, not 45. The 37 + 8 split of the same paragraph gives 45, which fits the 40M row having three q-levels, as in the released upstream data (5 + 3 + 5 = 13 cells at 10.2M images instead of 15)."
+  },
+  {
+   "id": "S5-154",
+   "location": "Sec. 4.4 p.13; App. C p.26",
+   "quote": "(pooled, 18 runs)",
+   "kind": "count",
+   "formula": "6 cells * 3 seeds",
+   "op": "prod",
+   "args": [
+    "cells_rerun",
+    "seeds_total"
+   ],
+   "reported": "18"
+  },
+  {
+   "id": "S5-155",
+   "location": "Sec. 4.4 p.13; App. C p.26",
+   "quote": "two seeds of one run differ by sqrt(2) x .0068 = .0096",
+   "kind": "noise",
+   "formula": "sqrt(2) * .0068",
+   "op": "sqrt2_times",
+   "args": [
+    "sd_seed"
+   ],
+   "reported": ".0096"
+  },
+  {
+   "id": "S5-156",
+   "location": "App. C p.26",
+   "quote": "q ~ M^(-beta/alpha) = M^-0.57",
+   "kind": "exponent",
+   "formula": ".79 / 1.38",
+   "op": "ratio",
+   "args": [
+    "beta1",
+    "alpha1"
+   ],
+   "reported": ".57"
+  },
+  {
+   "id": "S5-157",
+   "location": "Sec. 4.4 p.13; App. C p.26",
+   "quote": "four times the longest fitted run",
+   "kind": "ratio",
+   "formula": "320M / 80M",
+   "op": "ratio",
+   "args": [
+    "m320",
+    "m80"
+   ],
+   "reported": "4"
+  },
+  {
+   "id": "S5-158",
+   "location": "Sec. 4.4 p.13; App. C p.26",
+   "quote": "31 passes over the images",
+   "kind": "ratio",
+   "formula": "320M / 10.2M",
+   "op": "ratio",
+   "args": [
+    "m320",
+    "img10"
+   ],
+   "reported": "31"
+  },
+  {
+   "id": "S5-159",
+   "location": "Fig. 11 caption p.12",
+   "quote": "predicts unseen runs ... up to twice its range",
+   "kind": "inequality",
+   "formula": "133M / 80M <= 2",
+   "op": "ratio_le",
+   "args": [
+    "m133",
+    "m80"
+   ],
+   "params": {
+    "threshold": "2"
+   },
+   "reported": "claim holds"
+  },
+  {
+   "id": "S5-160",
+   "location": "App. C p.26",
+   "quote": "RMSE .0093 pooled over the three q-groups",
+   "kind": "inequality",
+   "formula": "min(group RMSE) <= overall RMSE <= max(group RMSE)",
+   "op": "within",
+   "args": [
+    "rmse_all"
+   ],
+   "params": {
+    "low": "0.0065",
+    "high": "0.012"
+   },
+   "reported": "claim holds",
+   "note": "Group RMSEs from App. C p.26: .0065 (q >= .1), .0071 (.01 <= q < .1), .012 (below .01)."
+  },
+  {
+   "id": "S5-161",
+   "location": "Sec. 4.4 p.13",
+   "quote": "the law predicts a run it has never seen as well as rerunning that run with another seed",
+   "kind": "comparison",
+   "formula": ".0096 >= .0093",
+   "op": "ge",
+   "args": [
+    "rmse_seed",
+    "rmse_all"
+   ],
+   "reported": "claim holds"
+  },
+  {
+   "id": "S5-162",
+   "location": "Sec. 3.3 p.9; Table 13 caption p.31",
+   "quote": ".067 when both sides have good views, .059 with good text views only, .043 with good image views only and .039 with neither",
+   "kind": "ordering",
+   "formula": "gg > bg > gb > bb in mutual 10-NN",
+   "op": "ordered_desc",
+   "args": [
+    "t13_gg_nn",
+    "t13_bg_nn",
+    "t13_gb_nn",
+    "t13_bb_nn"
+   ],
+   "reported": "claim holds"
+  },
+  {
+   "id": "S5-163",
+   "location": "Table 13 caption p.31",
+   "quote": "the image-side effect is small and reverses on R@5",
+   "kind": "comparison",
+   "formula": "R@5(bad image) > R@5(good image) for each text side",
+   "op": "all_gt",
+   "args": [
+    [
+     "t13_bg_r5",
+     "t13_bb_r5"
+    ],
+    [
+     "t13_gg_r5",
+     "t13_gb_r5"
+    ]
+   ],
+   "reported": "claim holds"
+  },
+  {
+   "id": "S5-164",
+   "location": "Table 3 p.12 vs Table 16 p.34",
+   "quote": "Table 3 and Table 16 report the same scores for the same models",
+   "kind": "crossref",
+   "formula": "nine cells of Table 3 equal the matching cells of Table 16",
+   "op": "all_equal",
+   "args": [
+    [
+     "t3_ours",
+     "t3_ours_cka",
+     "t3_ours_coco",
+     "t3_q72",
+     "t3_q72_cka",
+     "t3_q72_coco",
+     "t3_l70",
+     "t3_l70_cka",
+     "t3_l70_coco"
+    ],
+    [
+     "t16_ours_1",
+     "t16_ours_4",
+     "t16_ours_5",
+     "t16_q72_1",
+     "t16_q72_4",
+     "t16_q72_5",
+     "t16_l70_1",
+     "t16_l70_4",
+     "t16_l70_5"
+    ]
+   ],
+   "reported": "claim holds"
+  },
+  {
+   "id": "S5-165",
+   "location": "Table 3 p.12 vs Table 17 p.35",
+   "quote": "Table 3 COCO column equals the DINOv2-B 10-NN column of Table 17",
+   "kind": "crossref",
+   "formula": "three cells of Table 3 equal the matching cells of Table 17",
+   "op": "all_equal",
+   "args": [
+    [
+     "t3_ours_coco",
+     "t3_mpnet_coco",
+     "t3_clip_coco"
+    ],
+    [
+     "t17_ours940_0",
+     "t17_mpnet_0",
+     "t17_clip_0"
+    ]
+   ],
+   "reported": "claim holds"
+  },
+  {
+   "id": "S5-166",
+   "location": "Table 3 p.12 vs Table 2 p.12",
+   "quote": "reference encoders' Flickr R@1",
+   "kind": "crossref",
+   "formula": "two cells of Table 3 equal Table 2",
+   "op": "all_equal",
+   "args": [
+    [
+     "t3_mpnet_r1",
+     "t3_clip_r1"
+    ],
+    [
+     "t2_mpnet_r1_30k",
+     "t2_clip_r1_30k"
+    ]
+   ],
+   "reported": "claim holds"
+  },
+  {
+   "id": "S5-167",
+   "location": "Fig. 1 p.1 vs Table 3 p.12 vs Table 14 p.33",
+   "quote": "the headline scores are the same in the figure and the tables",
+   "kind": "crossref",
+   "formula": ".184, .111, .088 (and .088 in Table 14)",
+   "op": "all_equal",
+   "args": [
+    [
+     "f1_good",
+     "f1_nt",
+     "f1_bad",
+     "f1_bad"
+    ],
+    [
+     "t3_ours",
+     "t3_nt",
+     "t3_bad",
+     "t14_bad_wit"
+    ]
+   ],
+   "reported": "claim holds"
+  },
+  {
+   "id": "S5-168",
+   "location": "Table 18 p.35 vs Tables 14-16",
+   "quote": "language-model and seed-0 scores repeated in Table 18",
+   "kind": "crossref",
+   "formula": "DINOv2-B and -L language-model cells and the 109M seed-0 score agree across tables",
+   "op": "all_equal",
+   "args": [
+    [
+     "t18_dino_b_4",
+     "t18_dino_b_5",
+     "t18_dino_b_6",
+     "t18_dino_l_4",
+     "t18_dino_l_5",
+     "t18_dino_l_6",
+     "t14_s0_wit"
+    ],
+    [
+     "t16_q05_1",
+     "t16_q7_1",
+     "t16_mis_1",
+     "t16_q05_2",
+     "t16_q7_2",
+     "t16_mis_2",
+     "t18_dino_b_3"
+    ]
+   ],
+   "reported": "claim holds"
+  },
+  {
+   "id": "S5-169",
+   "location": "Sec. 3.4 p.10 and Sec. 4.1 p.11 vs Table 2 p.12",
+   "quote": "R@1 values quoted in the text equal Table 2",
+   "kind": "crossref",
+   "formula": "seven quoted values equal the matching Table 2 cells",
+   "op": "all_equal",
+   "args": [
+    [
+     "x_nt50",
+     "x_50",
+     "x_100",
+     "x_50b",
+     "x_good",
+     "x_good_b",
+     "x_good_cb"
+    ],
+    [
+     "t2_r10_r1_30k",
+     "t2_r50_r1_30k",
+     "t2_r100_r1_30k",
+     "t2_r50_b_r1_30k",
+     "t2_flickr_r1_30k",
+     "t2_flickr_b_r1_30k",
+     "t2_coco_b_r1_30k"
+    ]
+   ],
+   "reported": "claim holds"
+  },
+  {
+   "id": "S5-170",
+   "location": "App. C 'WIT, PRH protocol' p.32-33",
+   "quote": "With DINOv2, pretrained language models reach .09-.16",
+   "kind": "range",
+   "formula": "min and max over Qwen2.5 0.5B-7B and Mistral-7B at the four DINOv2 sizes (Table 15 cells)",
+   "op": "range",
+   "args": [
+    "t16_q05_0",
+    "t16_q05_1",
+    "t16_q05_2",
+    "t16_q05_3",
+    "t16_q15_0",
+    "t16_q15_1",
+    "t16_q15_2",
+    "t16_q15_3",
+    "t16_q3_0",
+    "t16_q3_1",
+    "t16_q3_2",
+    "t16_q3_3",
+    "t16_q7_0",
+    "t16_q7_1",
+    "t16_q7_2",
+    "t16_q7_3",
+    "t16_mis_0",
+    "t16_mis_1",
+    "t16_mis_2",
+    "t16_mis_3"
+   ],
+   "reported": [
+    ".09",
+    ".16"
+   ],
+   "note": "Table 15 has the same cells as the first rows of Table 16; Qwen2.5 14B-72B and Llama-3 are not in Table 15."
+  },
+  {
+   "id": "S5-171",
+   "location": "App. C p.33",
+   "quote": "reaches .099-.114 depending on the DINOv2 size (means of three seeds)",
+   "kind": "range",
+   "formula": "min and max of the 2.16M good-view column of Table 15",
+   "op": "range",
+   "args": [
+    "t15_2m_0",
+    "t15_2m_1",
+    "t15_2m_2",
+    "t15_2m_3"
+   ],
+   "reported": [
+    ".099",
+    ".114"
+   ]
+  },
+  {
+   "id": "S5-172",
+   "location": "Sec. 5.2 p.14",
+   "quote": "level with their best FOSCTTM on these data (.02)",
+   "kind": "identity",
+   "formula": ".018 rounded to .02",
+   "op": "identity",
+   "args": [
+    "t4_fosc_ours"
+   ],
+   "reported": ".02"
+  },
+  {
+   "id": "S5-173",
+   "location": "Sec. 4.3 p.11; App. C p.32",
+   "quote": "four seeds ... .198, .202 and .212 with CLIP ViT-B, -L and -H",
+   "kind": "average",
+   "formula": "mean of four good-view seeds with CLIP",
+   "op": null,
+   "args": [],
+   "reason": "The three-seed values (.215, .219, .230) are printed, the fourth-seed CLIP scores are not.",
+   "note": "Implied fourth-seed values would be .147, .151 and .158; nothing in the paper allows a check."
+  },
+  {
+   "id": "S5-174",
+   "location": "App. C 'Uncertainty on WIT' p.32",
+   "quote": "the 2M-image JEPA minus Qwen2.5-0.5B +.005; the 100M-image JEPA minus Mistral-7B -.011",
+   "kind": "difference",
+   "formula": "seed-0 score minus language model",
+   "op": null,
+   "args": [],
+   "reason": "Seed-0 scores for the 2M- and 100M-image JEPAs are not printed (Table 15 gives three-seed means: .108 - .102 = +.006; .125 - .140 = -.015)."
+  },
+  {
+   "id": "S5-175",
+   "location": "App. C 'Uncertainty on WIT' p.31-32",
+   "quote": "on 2M images, the good-view JEPA minus next-token prediction is +.037 ... and minus the bad-view JEPA +.054",
+   "kind": "difference",
+   "formula": "seed-0 differences",
+   "op": null,
+   "args": [],
+   "reason": "Seed-0 values for the 2M-image runs are not printed (three-seed means give .108 - .071 = +.037 and .108 - .053 = +.055)."
+  },
+  {
+   "id": "S5-176",
+   "location": "App. C 'Uncertainty on WIT' p.32",
+   "quote": "at least +.040 over next-token prediction and +.056 over the bad-view JEPA for every seed",
+   "kind": "inequality",
+   "formula": "per-seed gaps",
+   "op": null,
+   "args": [],
+   "reason": "Per-seed scores of the next-token and bad-view runs at 50M images are not printed."
+  },
+  {
+   "id": "S5-177",
+   "location": "Sec. 1 p.2",
+   "quote": "our 109M encoder, which read 116B text tokens",
+   "kind": "ratio",
+   "formula": "900M samples x 3 texts x tokens per text",
+   "op": null,
+   "args": [],
+   "reason": "Tokens per text are not printed (the cap is 64, so at most 172.8B).",
+   "note": "116B / 2.7B texts = 43 tokens per text, within the 64-token cap."
+  },
+  {
+   "id": "S5-178",
+   "location": "Sec. 2.2 p.4",
+   "quote": "1.9M for the 5,120-dimensional features of our best captioner",
+   "kind": "count",
+   "formula": "5,120 = 2 x 1,536 (DINOv2-g) + 2 x 1,024 (DINOv3-L)",
+   "op": null,
+   "args": [],
+   "reason": "The encoder widths are not printed in the paper; the 5,120 enters item S5 as printed."
+  },
+  {
+   "id": "S5-179",
+   "location": "App. C p.31-32",
+   "quote": "(Spearman .88 with DINOv2 ViT-B and .86 with ViT-L) across the 16 text models",
+   "kind": "correlation",
+   "formula": "Spearman over 16 text models",
+   "op": null,
+   "args": [],
+   "reason": "The two metric tables are not printed for all 16 models (only for the subsets of Tables 3, 15, 16, 17)."
+  },
+  {
+   "id": "S5-180",
+   "location": "App. C p.32; Table 15 caption p.33",
+   "quote": "next-token prediction .101-.122 and bad-view control .082-.097 across DINOv2 sizes",
+   "kind": "range",
+   "formula": "min and max over four DINOv2 sizes",
+   "op": null,
+   "args": [],
+   "reason": "The 109M bad-view and next-token scores for DINOv2 S/L/g are not printed."
+  },
+  {
+   "id": "S5-181",
+   "location": "App. C p.33 vs Table 15 caption",
+   "quote": "(.029-.037 for every objective) vs '.029-.036 with every DINOv2 size'",
+   "kind": "range",
+   "formula": "range of Flickr-trained text encoders",
+   "op": null,
+   "args": [],
+   "reason": "Per-cell scores are not printed; the two ranges differ by .001 at the top (the text range also includes next-token prediction on caption pairs)."
+  },
+  {
+   "id": "S5-182",
+   "location": "Sec. 4.1 p.10; Table 15 caption p.33",
+   "quote": "seeds differ by at most +-.009 with DINOv2 ViT-B",
+   "kind": "seed noise",
+   "formula": "half-range of seeds of every 33M entry",
+   "op": null,
+   "args": [],
+   "reason": "Only the 50M-image seeds are printed; their half-range is .0055."
+  },
+  {
+   "id": "S5-183",
+   "location": "App. C p.26",
+   "quote": "RMSE .0067, .0115, .0068, .0072, .0093 and the .007 / .024 maxima",
+   "kind": "rmse",
+   "formula": "RMSE over the grid or random runs",
+   "op": null,
+   "args": [],
+   "reason": "The per-run predictions and measurements are not printed in the paper."
+  },
+  {
+   "id": "S5-184",
+   "location": "Sec. 4.4 p.13; App. C p.26",
+   "quote": "the same lines run as M^-0.30 with an equally good fit (RMSE .0072)",
+   "kind": "exponent",
+   "formula": "beta / alpha of the v2 fit",
+   "op": null,
+   "args": [],
+   "reason": "The v2 exponents alpha and beta are not printed (only the v1 values, 1.38 and .79)."
+  },
+  {
+   "id": "S5-185",
+   "location": "App. C 'Decoder noise' p.30",
+   "quote": "The 30k-pair rotation leaves a smaller residual (sigma ~ 2.1 held out, 2.3 on test pairs)",
+   "kind": "noise",
+   "formula": "sqrt(c^-2 - 1) for the 30k-pair rotation",
+   "op": null,
+   "args": [],
+   "reason": "The cosines for the 30k-pair rotation are not printed (they would be .43 and .40)."
+  }
+ ],
+ "primary_not_recomputable": [
+  {
+   "location": "Tables 1, 5, 9, 11, 13",
+   "what": "Alignment and retrieval scores of single runs or three-seed means (R@1, R@5, mutual 10-NN, CIDEr, BLEU-4, ROUGE)."
+  },
+  {
+   "location": "Tables 2, 3, 12, 14, 15, 16, 17, 18",
+   "what": "Benchmark scores of our encoders and of the language models; only the cross-checks and claims listed above are derived."
+  },
+  {
+   "location": "Table 4",
+   "what": "FOSCTTM and zero-shot accuracies, means over 5 or 15 runs; standard deviations in App. C."
+  },
+  {
+   "location": "Table 6 (rho, error columns)",
+   "what": "Measured scene-explained fraction and best-rotation error; only the bound column is derived."
+  },
+  {
+   "location": "Table 7, Table 8 seed columns",
+   "what": "Per-seed and range measurements; the Table 8 means and Table 7 rank correlation are derived."
+  },
+  {
+   "location": "Figures 2, 4, 6, 9, 11, 12",
+   "what": "Simulation and training curves; only quantities restated in the text are checked."
+  },
+  {
+   "location": "Sec. 5.2 and App. C",
+   "what": "Mann-Whitney p-values, Spearman coefficients over runs, intervals, audit counts."
+  }
+ ]
+}

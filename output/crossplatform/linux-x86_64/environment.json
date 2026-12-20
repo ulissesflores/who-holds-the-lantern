@@ -1,0 +1,26 @@
+{
+ "status": "post hoc evidence for ADR 0014; a comparison only, never used by any decision",
+ "date": "2026-12-19",
+ "platform": {
+  "os": "Ubuntu 24.04.4 LTS",
+  "machine": "x86_64",
+  "cpu_cores": 4,
+  "python": "3.12.3",
+  "blas": "OpenBLAS 0.3.34 (scipy-openblas, bundled with numpy)"
+ },
+ "files": {
+  "study2c_predictions.json": {
+   "command": "python scripts/study2c_predict.py --out study2c_predictions.json",
+   "packages": {"numpy": "2.5.5", "scipy": "1.18.1", "torch": "2.15.0 (CPU build)"},
+   "wall_time_minutes": 25
+  },
+  "study4_decision.json": {
+   "command": "python scripts/study4_decide.py --outputs output/study4/registered --out study4_decision.json",
+   "packages": {"numpy": "2.5.5", "scipy": "1.18.1", "torch": "2.16.0 (CPU build)", "pandas": "3.1.2"}
+  }
+ },
+ "frozen_counterparts": {
+  "study2c_predictions.json": "data/study2c_predictions.json",
+  "study4_decision.json": "output/study4/decision.json"
+ }
+}

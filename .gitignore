@@ -1,0 +1,18 @@
+__pycache__/
+*.pyc
+.venv/
+.pytest_cache/
+.ruff_cache/
+.DS_Store
+*.egg-info/
+
+# Local tooling
+.run_all_tmp/
+lantern-run-all-*/
+.coverage
+.idea/
+.vscode/
+*.ots.bak
+
+# Article PDF and DOCX enter only with the DOI
+docs/paper/

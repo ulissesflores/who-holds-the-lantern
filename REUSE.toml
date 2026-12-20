@@ -1,0 +1,58 @@
+# SPDX-License-Identifier: Apache-2.0
+# Copyright 2026 Carlos Ulisses Flores (Codex Hash Ltda.)
+#
+# Machine-readable copy of the licence policy in NOTICE (https://reuse.software). It covers the
+# files that cannot carry an SPDX header: JSON, Markdown, CSV, logs, tensors, certificates,
+# time-stamp proofs and archives. Frozen files are never edited to add a header, so they are
+# covered here. When several annotations match a file, the last one wins; with precedence
+# "closest", a header inside a file takes precedence over this file.
+version = 1
+
+# Documents, data, figures and frozen outputs: CC-BY-4.0 (NOTICE, second item). Default for
+# every file; the annotations below narrow it for code and third-party material.
+[[annotations]]
+path = "**"
+precedence = "closest"
+SPDX-FileCopyrightText = "2026 Carlos Ulisses Flores (Codex Hash Ltda.)"
+SPDX-License-Identifier = "CC-BY-4.0"
+
+# Code and configuration: Apache-2.0 (NOTICE, first item).
+[[annotations]]
+path = [
+  "**/*.py",
+  "**/*.ipynb",
+  "**/*.yml",
+  "**/*.toml",
+  ".gitignore",
+  ".gitattributes",
+  "requirements.txt",
+  "requirements.lock",
+  "uv.lock",
+  "bundles/*.tar.gz",
+]
+precedence = "closest"
+SPDX-FileCopyrightText = "2026 Carlos Ulisses Flores (Codex Hash Ltda.)"
+SPDX-License-Identifier = "Apache-2.0"
+
+# Public certificates of the FreeTSA time-stamp authority, reproduced unmodified.
+[[annotations]]
+path = "timestamps/freetsa-*"
+precedence = "override"
+SPDX-FileCopyrightText = "FreeTSA (https://freetsa.org), reproduced unmodified"
+SPDX-License-Identifier = "LicenseRef-FreeTSA-public-certificate"
+
+# The two notebooks quote their SPDX line inside a JSON string, which the REUSE parser cannot
+# read as a tag; this file states their licence. They are frozen and are not edited.
+[[annotations]]
+path = "colab/*.ipynb"
+precedence = "override"
+SPDX-FileCopyrightText = "2026 Carlos Ulisses Flores (Codex Hash Ltda.)"
+SPDX-License-Identifier = "Apache-2.0"
+
+# The laboratory mark: all rights reserved, outside both licences (NOTICE). Listed after the
+# default annotation above, so that it wins for these two files.
+[[annotations]]
+path = ["assets/brand/lab-lockup-light.png", "assets/brand/lab-lockup-dark.png"]
+precedence = "override"
+SPDX-FileCopyrightText = "2026 Carlos Ulisses Flores (Codex Hash Ltda.)"
+SPDX-License-Identifier = "LicenseRef-All-Rights-Reserved"

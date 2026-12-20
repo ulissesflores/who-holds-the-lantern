@@ -1,0 +1,122 @@
+{
+  "status": "decided",
+  "runs": [
+    {
+      "arm": "jepa",
+      "seed": 0,
+      "role": "registered",
+      "primary_R@1": 0.254,
+      "primary_mknn": 0.2288,
+      "primary_effective_rank": 189.02823264912325,
+      "collapsed": false,
+      "collapse_reasons": [],
+      "used_in_decision": true
+    },
+    {
+      "arm": "jepa",
+      "seed": 1,
+      "role": "registered",
+      "primary_R@1": 0.246,
+      "primary_mknn": 0.2343,
+      "primary_effective_rank": 200.22035544325524,
+      "collapsed": false,
+      "collapse_reasons": [],
+      "used_in_decision": true
+    },
+    {
+      "arm": "jepa",
+      "seed": 2,
+      "role": "registered",
+      "primary_R@1": 0.255,
+      "primary_mknn": 0.2305,
+      "primary_effective_rank": 199.97311091004894,
+      "collapsed": false,
+      "collapse_reasons": [],
+      "used_in_decision": true
+    },
+    {
+      "arm": "ntp",
+      "seed": 0,
+      "role": "registered",
+      "primary_R@1": 0.224,
+      "primary_mknn": 0.1855,
+      "primary_effective_rank": 188.58223623493313,
+      "collapsed": false,
+      "collapse_reasons": [],
+      "pooled_R@1": 0.149,
+      "pooled_mknn": 0.1334,
+      "pooled_effective_rank": 300.41956897971073,
+      "used_in_decision": true
+    },
+    {
+      "arm": "ntp",
+      "seed": 1,
+      "role": "registered",
+      "primary_R@1": 0.209,
+      "primary_mknn": 0.1671,
+      "primary_effective_rank": 185.92266156189004,
+      "collapsed": false,
+      "collapse_reasons": [],
+      "pooled_R@1": 0.13,
+      "pooled_mknn": 0.1328,
+      "pooled_effective_rank": 300.04151363107707,
+      "used_in_decision": true
+    },
+    {
+      "arm": "ntp",
+      "seed": 2,
+      "role": "registered",
+      "primary_R@1": 0.228,
+      "primary_mknn": 0.1743,
+      "primary_effective_rank": 178.91023823589242,
+      "collapsed": false,
+      "collapse_reasons": [],
+      "pooled_R@1": 0.139,
+      "pooled_mknn": 0.1349,
+      "pooled_effective_rank": 300.69318455604105,
+      "used_in_decision": true
+    }
+  ],
+  "replacements": [],
+  "pending_replacements": [],
+  "replacement_exhausted": [],
+  "unused_replacement_runs": [],
+  "choices": [
+    "registered text ambiguous: effective rank is RankMe as computed by stable-pretraining (exp of the entropy of s / sum(s) + 1e-5, uncentred), on all 2,014 validation and test embeddings (key embedding) of the final checkpoint's read-out, as upstream's RankMe callback sees them during validation (queue length 2048).",
+    "registered text ambiguous: a run is collapsed when R@1 < 0.005 (a fraction) or effective rank < 10 on its primary read-out (JEPA: default; NTP: last token); the NTP pooled read-out is reported but does not decide collapse.",
+    "registered text ambiguous: replacement seeds are consumed in order, 3 then 4, one per collapsed run of an arm; a replacement is never replaced (a collapsed replacement, or a third collapse, stays in the decision and is flagged).",
+    "registered text ambiguous: when a replacement is required but its run is absent, no verdict is issued (status pending_replacement).",
+    "registered text ambiguous: G_s uses the mean of the JEPA effective runs and the NTP run of slot s (paired within checkpoint); with mean(JEPA) - pool_s <= 0 the ratio is undefined and cannot support (c).",
+    "registered text ambiguous: for mutual 10-NN, the JEPA lead is mean(JEPA) minus the NTP value of seed slot s; 'stays > 0.03' is read as the lead over NTP-[SEP] > 0.03 in every slot.",
+    "registered text ambiguous: the run's R@1 and mutual 10-NN are the single epoch row of align (frozen DINOv2 against the final checkpoint's text embedding; rotation fitted on the 1,014 validation pairs by 'embed --pairs flickr')."
+  ],
+  "D_points": 3.1333333333333333,
+  "verdict_D": "inconclusive",
+  "G_s": [
+    0.7305194805194806,
+    0.6493150684931507,
+    0.7899408284023669
+  ],
+  "thesis_c_supported": true,
+  "mknn_slots": [
+    {
+      "lead_over_sep": 0.0457,
+      "lead_over_pooling": 0.0978,
+      "smaller_than_pooling_lead": true,
+      "above_floor": true
+    },
+    {
+      "lead_over_sep": 0.0641,
+      "lead_over_pooling": 0.0984,
+      "smaller_than_pooling_lead": true,
+      "above_floor": true
+    },
+    {
+      "lead_over_sep": 0.0569,
+      "lead_over_pooling": 0.0963,
+      "smaller_than_pooling_lead": true,
+      "above_floor": true
+    }
+  ],
+  "mknn_audit_replicates": true
+}

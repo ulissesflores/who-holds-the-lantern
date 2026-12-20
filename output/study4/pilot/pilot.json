@@ -1,0 +1,37 @@
+{
+  "utc": "2026-12-19T00:45:56+00:00",
+  "gpu": {
+    "utc": "2026-12-19T00:38:39+00:00",
+    "gpus": [
+      {
+        "name": "NVIDIA A100-SXM4-40GB",
+        "memory_total": "40960 MiB",
+        "driver_version": "580.82.07"
+      }
+    ],
+    "cuda_runtime": "13.0",
+    "torch": "2.14.1+cu130",
+    "bf16_supported": true,
+    "python": "3.13.18"
+  },
+  "seed": 100,
+  "full_steps": 22600,
+  "arms": {
+    "ntp": {
+      "seconds_per_step": 0.11070871509200014,
+      "startup_seconds": 53.85481375240001,
+      "hours_per_run": 0.9941981211464453
+    },
+    "jepa": {
+      "seconds_per_step": 0.3085627957520001,
+      "startup_seconds": 37.59062979539999,
+      "hours_per_run": 2.145925494417556
+    }
+  },
+  "hours_six_runs": 9.420370846692004,
+  "overhead_hours_assumed": 1.0,
+  "units_per_hour_assumed": 9.59,
+  "units_six_runs": 99.93135641977632,
+  "fits_ceiling": true,
+  "replacement_runs_that_fit": 2
+}

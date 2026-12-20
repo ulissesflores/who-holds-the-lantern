@@ -1,0 +1,26 @@
+{
+ "paper": {
+  "title": "Proving and Improving the Platonic Representation Hypothesis with JEPAs",
+  "authors": "Randall Balestriero, Yann LeCun",
+  "identifier": "arXiv:2610.39302v1 [cs.AI], 29 Oct 2026",
+  "location": "Appendix, Table 7, printed page 25",
+  "verified": "2026-12-17, against the text layer of the arXiv PDF"
+ },
+ "status": "Post hoc transcription (not part of any registered study). Values exactly as printed; the range is over three seeds.",
+ "columns": {
+  "wit": "WIT-1024 alignment with DINOv2 ViT-B, mean and range over three seeds",
+  "flickr_r1": "Flickr R@1 through one rotation fitted on 30k pairs, mean and range over three seeds",
+  "scene_explained": "rho(f) on Flickr captions, k = 32, seed 0"
+ },
+ "rows": [
+  {"id": "2M-recap3-good", "images": "2.24M", "texts": "alt-text, two LLaVA recaptions", "views": "good", "wit": ["0.107", "0.095", "0.115"], "flickr_r1": ["0.339", "0.336", "0.344"], "scene_explained": "0.793"},
+  {"id": "2M-alt-para-good", "images": "2.24M", "texts": "alt-text, text-only paraphrase", "views": "good", "wit": ["0.060", "0.058", "0.061"], "flickr_r1": ["0.233", "0.230", "0.235"], "scene_explained": "0.654"},
+  {"id": "2M-llava2-good", "images": "2.24M", "texts": "two LLaVA recaptions", "views": "good", "wit": ["0.080", "0.076", "0.082"], "flickr_r1": ["0.348", "0.346", "0.351"], "scene_explained": "0.778"},
+  {"id": "2M-alt-bad", "images": "2.24M", "texts": "alt-text", "views": "bad", "wit": ["0.055", "0.054", "0.056"], "flickr_r1": ["0.180", "0.179", "0.180"], "scene_explained": "0.606"},
+  {"id": "50M-recap3-good", "images": "50M", "texts": "alt-text, two LLaVA recaptions", "views": "good", "wit": ["0.125", "0.118", "0.129"], "flickr_r1": ["0.376", "0.370", "0.381"], "scene_explained": "0.802"},
+  {"id": "50M-llava2-good", "images": "50M", "texts": "two LLaVA recaptions", "views": "good", "wit": ["0.096", "0.093", "0.100"], "flickr_r1": ["0.386", "0.373", "0.396"], "scene_explained": "0.789"},
+  {"id": "50M-recap3-bad", "images": "50M", "texts": "alt-text, two LLaVA recaptions", "views": "bad", "wit": ["0.063", "0.062", "0.066"], "flickr_r1": ["0.290", "0.283", "0.301"], "scene_explained": "0.673"},
+  {"id": "50M-llava2-bad", "images": "50M", "texts": "two LLaVA recaptions", "views": "bad", "wit": ["0.092", "0.090", "0.093"], "flickr_r1": ["0.325", "0.323", "0.329"], "scene_explained": "0.734"},
+  {"id": "50M-alt-bad", "images": "50M", "texts": "alt-text", "views": "bad", "wit": ["0.056", "0.056", "0.057"], "flickr_r1": ["0.199", "0.193", "0.203"], "scene_explained": "0.618"}
+ ]
+}

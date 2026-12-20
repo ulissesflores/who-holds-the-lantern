@@ -1,0 +1,15 @@
+{
+  "upstream": "https://github.com/galilai-group/prh-proof",
+  "source": "local-mirror",
+  "commit": "5f660895d370083eeecb6a8da86407835cf50ceb",
+  "test_functions": 19,
+  "cases": 37,
+  "passed": 37,
+  "failed": 0,
+  "pytest_exit_code": 0,
+  "python": "3.12.12",
+  "numpy": "2.5.5",
+  "torch": "2.15.0",
+  "scipy": "1.18.1",
+  "pytest": "9.2.0"
+}

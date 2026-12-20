@@ -1,0 +1,76 @@
+{
+  "run": "jepa-s1",
+  "arm": "jepa",
+  "seed": 1,
+  "utc": "2026-12-19T05:07:09+00:00",
+  "note": null,
+  "resumed": false,
+  "segments": [
+    {
+      "event": "start",
+      "utc": "2026-12-19T03:07:01+00:00",
+      "command": [
+        "/usr/bin/python3",
+        "train.py",
+        "--modality",
+        "text",
+        "--caption-views",
+        "--seed",
+        "1",
+        "--cache-dir",
+        "/content/prh-work/cache/jepa-s1-1797649621"
+      ],
+      "resumed": false,
+      "resumed_from_step": null,
+      "gpus": [
+        {
+          "name": "NVIDIA A100-SXM4-40GB",
+          "memory_total": "40960 MiB",
+          "driver_version": "580.82.07"
+        }
+      ],
+      "bf16_supported": true,
+      "torch": "2.14.1+cu130",
+      "cuda_runtime": "13.0",
+      "upstream_commit": "5f660895d370083eeecb6a8da86407835cf50ceb",
+      "stable_pretraining_commit": "ab836bf699a2be712dfcf980a5eb70d36391e876"
+    },
+    {
+      "event": "end",
+      "start_utc": "2026-12-19T03:07:01+00:00",
+      "utc": "2026-12-19T05:07:09+00:00",
+      "seconds": 7205.797656151,
+      "return_code": 0
+    }
+  ],
+  "train_seconds_total": 7205.797656151,
+  "commands": [
+    [
+      "/usr/bin/python3",
+      "train.py",
+      "--modality",
+      "text",
+      "--caption-views",
+      "--seed",
+      "1",
+      "--cache-dir",
+      "/content/prh-work/cache/jepa-s1-1797649621"
+    ]
+  ],
+  "gpus_seen": [
+    [
+      {
+        "name": "NVIDIA A100-SXM4-40GB",
+        "memory_total": "40960 MiB",
+        "driver_version": "580.82.07"
+      }
+    ]
+  ],
+  "ceiling_amendment": null,
+  "upstream_commit": "5f660895d370083eeecb6a8da86407835cf50ceb",
+  "stable_pretraining_commit": "ab836bf699a2be712dfcf980a5eb70d36391e876",
+  "checkpoint_sha256": "1b4c0ef7e8cf11850a596fdedf0510bec9e18ca2ddaaa95b11269cb65b88f7ed",
+  "checkpoint_global_step": 22600,
+  "checkpoint_epoch": 199,
+  "replacement_amendment": null
+}

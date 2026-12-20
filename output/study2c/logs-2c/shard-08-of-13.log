@@ -1,0 +1,3 @@
+w3202_n36_k4_same_smooth_mlp_s2.0: median R(A-A')=0.0004 nan_pairs=0 2982.2s
+w3301_n36_k4_same_unstructured_mlp_s0.5: median R(A-A')=0.5776 nan_pairs=0 1692.0s
+w3302_n36_k4_same_unstructured_mlp_s16.0: median R(A-A')=0.2204 nan_pairs=0 1696.5s

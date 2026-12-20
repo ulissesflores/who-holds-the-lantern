@@ -1,0 +1,4 @@
+10:27:59 | INFO  | __init__.py | TensorFlow version 2.22.0 available.
+10:27:59 | INFO  | __init__.py | JAX version 0.11.1 available.
+ epoch   mknn    R@1    R@5   wR@1   wR@5    cos
+     0 0.2288 0.2540 0.5540 0.1120 0.2870 0.3294

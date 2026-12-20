@@ -1,0 +1,4677 @@
+{
+ "_readme": "Every number that the article states as a result or as a property of the evaluated paper, with the file and the computation that reproduce it. Checked by verify_paper_numbers.py and tests/test_paper_numbers.py. 'printed' is the English-edition form; 'value' is the number as printed, as a float; 'rounding' is how the article rounds it (decimals, sig figures, abs tolerance or order of magnitude); 'relation' lt/gt marks a stated bound; 'status': diverges marks a printed number that does not match the frozen data after correct rounding. 'compute' is an expression tree evaluated over source_file (operations in verify_paper_numbers.evaluate). A glob in source_file is hashed as the sorted list of path and digest of its files.",
+ "entries": [
+  {
+   "id": "abs.tests_passed",
+   "where": "Abstract",
+   "printed": "37",
+   "value": 37.0,
+   "rounding": {
+    "decimals": 0
+   },
+   "source_file": "output/study1/upstream.json",
+   "key": "passed",
+   "compute": {
+    "get": [
+     "passed"
+    ]
+   },
+   "script": "scripts/study1_upstream.py",
+   "source_sha256": "4b1ce8f46d12185686d379d5ffa5028268bb168b59802844282f9eb2f6ecf423",
+   "script_sha256": "b4015ebe4a8454f1b9824530020dfb53a5b794b7ae26e60f5614a79b99832e7e"
+  },
+  {
+   "id": "abs.tests_total",
+   "where": "Abstract",
+   "printed": "37",
+   "value": 37.0,
+   "rounding": {
+    "decimals": 0
+   },
+   "source_file": "output/study1/upstream.json",
+   "key": "cases",
+   "compute": {
+    "get": [
+     "cases"
+    ]
+   },
+   "script": "scripts/study1_upstream.py",
+   "source_sha256": "4b1ce8f46d12185686d379d5ffa5028268bb168b59802844282f9eb2f6ecf423",
+   "script_sha256": "b4015ebe4a8454f1b9824530020dfb53a5b794b7ae26e60f5614a79b99832e7e"
+  },
+  {
+   "id": "abs.recomputable",
+   "where": "Abstract",
+   "printed": "172",
+   "value": 172.0,
+   "rounding": {
+    "decimals": 0
+   },
+   "source_file": "output/study5/results.json",
+   "key": "summary.recomputable",
+   "compute": {
+    "get": [
+     "summary",
+     "recomputable"
+    ]
+   },
+   "script": "scripts/study5_run.py",
+   "source_sha256": "8846778df086f8b57936f5ee3556c9b87eadd3a7ca6967d775df3fbf51670b44",
+   "script_sha256": "2089835f085cb484444fec8f5536e13bf18c5309990491e2df968ed44ecf9392"
+  },
+  {
+   "id": "abs.match",
+   "where": "Abstract",
+   "printed": "157",
+   "value": 157.0,
+   "rounding": {
+    "decimals": 0
+   },
+   "source_file": "output/study5/results.json",
+   "key": "summary.match",
+   "compute": {
+    "get": [
+     "summary",
+     "match"
+    ]
+   },
+   "script": "scripts/study5_run.py",
+   "source_sha256": "8846778df086f8b57936f5ee3556c9b87eadd3a7ca6967d775df3fbf51670b44",
+   "script_sha256": "2089835f085cb484444fec8f5536e13bf18c5309990491e2df968ed44ecf9392"
+  },
+  {
+   "id": "abs.text_inconsistencies",
+   "where": "Abstract",
+   "printed": "2",
+   "value": 2.0,
+   "rounding": {
+    "decimals": 0
+   },
+   "source_file": "output/study5/results.json",
+   "key": "summary.divergence_not_explained",
+   "compute": {
+    "get": [
+     "summary",
+     "divergence_not_explained"
+    ]
+   },
+   "script": "scripts/study5_run.py",
+   "source_sha256": "8846778df086f8b57936f5ee3556c9b87eadd3a7ca6967d775df3fbf51670b44",
+   "script_sha256": "2089835f085cb484444fec8f5536e13bf18c5309990491e2df968ed44ecf9392"
+  },
+  {
+   "id": "abs.cells_confirming",
+   "where": "Abstract",
+   "printed": "94",
+   "value": 94.0,
+   "rounding": {
+    "decimals": 0
+   },
+   "source_file": "output/study2b/decision.json",
+   "key": "count of informative_cells[*].confirms == true",
+   "compute": {
+    "count_true": {
+     "pluck": [
+      {
+       "get": [
+        "informative_cells"
+       ]
+      },
+      "confirms"
+     ]
+    }
+   },
+   "script": "scripts/study2b_decide.py",
+   "source_sha256": "1ee60ba10e72cfa0863fe79bb3b05fdddb8c3bab770efeb3094f66ab19aa8ebc",
+   "script_sha256": "eb4ec7acad3144a37c4d51a11cca4e10d5647da88a43fdf071f7c02a658b231b"
+  },
+  {
+   "id": "abs.cells_informative",
+   "where": "Abstract",
+   "printed": "96",
+   "value": 96.0,
+   "rounding": {
+    "decimals": 0
+   },
+   "source_file": "output/study2b/decision.json",
+   "key": "len(informative_cells)",
+   "compute": {
+    "len": {
+     "get": [
+      "informative_cells"
+     ]
+    }
+   },
+   "script": "scripts/study2b_decide.py",
+   "source_sha256": "1ee60ba10e72cfa0863fe79bb3b05fdddb8c3bab770efeb3094f66ab19aa8ebc",
+   "script_sha256": "eb4ec7acad3144a37c4d51a11cca4e10d5647da88a43fdf071f7c02a658b231b"
+  },
+  {
+   "id": "abs.hypotheses_confirmed",
+   "where": "Abstract",
+   "printed": "5",
+   "value": 5.0,
+   "rounding": {
+    "decimals": 0
+   },
+   "source_file": "output/study2c/decision.json",
+   "key": "count of hypotheses with verdict confirmed",
+   "compute": {
+    "len": {
+     "where": [
+      {
+       "values": {
+        "get": [
+         "hypotheses"
+        ]
+       }
+      },
+      "verdict",
+      "confirmed"
+     ]
+    }
+   },
+   "script": "scripts/study2c_decide.py",
+   "source_sha256": "c6ad4fefdeb97d467de2faeb5ede7ae1dc2bef38ea1fa4c1a5c79e77767f434a",
+   "script_sha256": "45421ec69a867c36c3a3eae4a061d7b0ff1957a9c0df3e6484a843c587ecf685"
+  },
+  {
+   "id": "abs.captions",
+   "where": "Abstract",
+   "printed": "145,000",
+   "value": 145000.0,
+   "rounding": {
+    "decimals": 0
+   },
+   "source_file": "output/study3/results.json",
+   "key": "n_captions",
+   "compute": {
+    "get": [
+     "n_captions"
+    ]
+   },
+   "script": "scripts/study3_run.py",
+   "source_sha256": "131e4dd94a8c2e1647b6b2e17910122b18a150003d60d6f8ed4595b81269f3e3",
+   "script_sha256": "bf07aab3aa9fd3c800e564154064d2d9bd4c1aa6f41ad1909d84ba21c41698f4"
+  },
+  {
+   "id": "abs.R_low",
+   "where": "Abstract",
+   "printed": ".22",
+   "value": 0.22,
+   "rounding": {
+    "decimals": 2
+   },
+   "source_file": "output/study7/results.json",
+   "key": "min of cross_map.32.R over the three pairs",
+   "compute": {
+    "min": {
+     "list": [
+      {
+       "get": [
+        "cross_map",
+        "32",
+        "R",
+        "tfidf_svd",
+        "bert_mean"
+       ]
+      },
+      {
+       "get": [
+        "cross_map",
+        "32",
+        "R",
+        "tfidf_svd",
+        "jepa_cls"
+       ]
+      },
+      {
+       "get": [
+        "cross_map",
+        "32",
+        "R",
+        "bert_mean",
+        "jepa_cls"
+       ]
+      }
+     ]
+    }
+   },
+   "script": "scripts/study7_run.py",
+   "source_sha256": "ca1c29e240c24abae7d38bf86f3c54514f58f1e97cd70453447778f28eff31d4",
+   "script_sha256": "41b6686ec6bd786c90c73f1a98b9d04dad57cf25ef1b3365834b5cc96ebf0618"
+  },
+  {
+   "id": "abs.R_high",
+   "where": "Abstract",
+   "printed": ".44",
+   "value": 0.44,
+   "rounding": {
+    "decimals": 2
+   },
+   "source_file": "output/study7/results.json",
+   "key": "max of cross_map.32.R over the three pairs",
+   "compute": {
+    "max": {
+     "list": [
+      {
+       "get": [
+        "cross_map",
+        "32",
+        "R",
+        "tfidf_svd",
+        "bert_mean"
+       ]
+      },
+      {
+       "get": [
+        "cross_map",
+        "32",
+        "R",
+        "tfidf_svd",
+        "jepa_cls"
+       ]
+      },
+      {
+       "get": [
+        "cross_map",
+        "32",
+        "R",
+        "bert_mean",
+        "jepa_cls"
+       ]
+      }
+     ]
+    }
+   },
+   "script": "scripts/study7_run.py",
+   "source_sha256": "ca1c29e240c24abae7d38bf86f3c54514f58f1e97cd70453447778f28eff31d4",
+   "script_sha256": "41b6686ec6bd786c90c73f1a98b9d04dad57cf25ef1b3365834b5cc96ebf0618"
+  },
+  {
+   "id": "abs.R_chance",
+   "where": "Abstract",
+   "printed": ".97",
+   "value": 0.97,
+   "rounding": {
+    "decimals": 2
+   },
+   "source_file": "output/study7/results.json",
+   "key": "mean of cross_map.32.chance_permuted_images",
+   "compute": {
+    "mean": {
+     "list": [
+      {
+       "get": [
+        "cross_map",
+        "32",
+        "chance_permuted_images",
+        "tfidf_svd"
+       ]
+      },
+      {
+       "get": [
+        "cross_map",
+        "32",
+        "chance_permuted_images",
+        "bert_mean"
+       ]
+      },
+      {
+       "get": [
+        "cross_map",
+        "32",
+        "chance_permuted_images",
+        "jepa_cls"
+       ]
+      }
+     ]
+    }
+   },
+   "script": "scripts/study7_run.py",
+   "source_sha256": "ca1c29e240c24abae7d38bf86f3c54514f58f1e97cd70453447778f28eff31d4",
+   "script_sha256": "41b6686ec6bd786c90c73f1a98b9d04dad57cf25ef1b3365834b5cc96ebf0618"
+  },
+  {
+   "id": "abs.gap_before",
+   "where": "Abstract",
+   "printed": "11.2",
+   "value": 11.2,
+   "rounding": {
+    "decimals": 1
+   },
+   "source_file": "output/study4/decision.json",
+   "key": "100 x (mean JEPA R@1 - mean next-token pooled R@1) over runs",
+   "compute": {
+    "mul": [
+     {
+      "sub": [
+       {
+        "mean": {
+         "pluck": [
+          {
+           "where": [
+            {
+             "get": [
+              "runs"
+             ]
+            },
+            "arm",
+            "jepa"
+           ]
+          },
+          "primary_R@1"
+         ]
+        }
+       },
+       {
+        "mean": {
+         "pluck": [
+          {
+           "where": [
+            {
+             "get": [
+              "runs"
+             ]
+            },
+            "arm",
+            "ntp"
+           ]
+          },
+          "pooled_R@1"
+         ]
+        }
+       }
+      ]
+     },
+     100
+    ]
+   },
+   "script": "scripts/study4_decide.py",
+   "source_sha256": "5bea2b629201178b0aff93c1195a4640c8a474ea0c2ba59cb20422c7ca0b5611",
+   "script_sha256": "6e72b733fe48e744c88e8dcfb08dc4709269fba6e4d96e71641bb75fe5ea6214"
+  },
+  {
+   "id": "abs.gap_after",
+   "where": "Abstract",
+   "printed": "3.1",
+   "value": 3.1,
+   "rounding": {
+    "decimals": 1
+   },
+   "source_file": "output/study4/decision.json",
+   "key": "D_points",
+   "compute": {
+    "get": [
+     "D_points"
+    ]
+   },
+   "script": "scripts/study4_decide.py",
+   "source_sha256": "5bea2b629201178b0aff93c1195a4640c8a474ea0c2ba59cb20422c7ca0b5611",
+   "script_sha256": "6e72b733fe48e744c88e8dcfb08dc4709269fba6e4d96e71641bb75fe5ea6214"
+  },
+  {
+   "id": "t1.s1.worlds",
+   "where": "Sec. 3.2, Table 1",
+   "printed": "60",
+   "value": 60.0,
+   "rounding": {
+    "decimals": 0
+   },
+   "source_file": "output/study1/crosscheck.json",
+   "key": "worlds",
+   "compute": {
+    "get": [
+     "worlds"
+    ]
+   },
+   "script": "scripts/study1_crosscheck.py",
+   "source_sha256": "90db029b4abd05fe12627129b8b332d16a322ef4cb52161c663fbb8cadaa1939",
+   "script_sha256": "1a5a6ee17cfad86dd0a6c96a588ddbb0973424181c8880ac34777499476c2386"
+  },
+  {
+   "id": "t1.s2.cells",
+   "where": "Sec. 3.2, Table 1",
+   "printed": "288",
+   "value": 288.0,
+   "rounding": {
+    "decimals": 0
+   },
+   "source_file": "output/study2/grid/*.json",
+   "key": "number of grid cell files",
+   "compute": {
+    "glob_count": true
+   },
+   "script": "scripts/study2_grid_parallel.py",
+   "source_sha256": "7ac1e51c6d528abd310f72e0091f469f6ec1c99eca7ee0b7df941b4a08456f52",
+   "script_sha256": "78be8c5f8eee29ebfc14a813aa0ac5e48da631aa7476033a0f9de463f61f0934"
+  },
+  {
+   "id": "t1.s2.pairs",
+   "where": "Sec. 3.2, Table 1",
+   "printed": "20",
+   "value": 20.0,
+   "rounding": {
+    "decimals": 0
+   },
+   "source_file": "output/study2/decision.json",
+   "key": "rule.pairs",
+   "compute": {
+    "get": [
+     "rule",
+     "pairs"
+    ]
+   },
+   "script": "scripts/study2_decide.py",
+   "source_sha256": "98a416f049678222d695c26f16fa14ce6aefb33ac04f4ca6aa012d6c98ad6b43",
+   "script_sha256": "971b5fc2358456cb67e84ac0fd8a2b28c47dac81f0fb8c0667ee02643ec4a690"
+  },
+  {
+   "id": "t1.s2b.cells",
+   "where": "Sec. 3.2, Table 1",
+   "printed": "160",
+   "value": 160.0,
+   "rounding": {
+    "decimals": 0
+   },
+   "source_file": "output/study2b/grid/*.json",
+   "key": "number of grid cell files",
+   "compute": {
+    "glob_count": true
+   },
+   "script": "scripts/study2b_parallel.py",
+   "source_sha256": "02e57a3a5106f6a9ec817a92a196e645b8b260af5f04a204294a597cc2cf5481",
+   "script_sha256": "f43ab690fd65544a4814f1164d3cea675a703bfb10f742a9a32c70df4ff75e7d"
+  },
+  {
+   "id": "t1.s2b.worlds",
+   "where": "Sec. 3.2, Table 1",
+   "printed": "3",
+   "value": 3.0,
+   "rounding": {
+    "decimals": 0
+   },
+   "source_file": "output/study2b/decision.json",
+   "key": "distinct world_seed in informative_cells",
+   "compute": {
+    "len": {
+     "unique": {
+      "pluck": [
+       {
+        "get": [
+         "informative_cells"
+        ]
+       },
+       "world_seed"
+      ]
+     }
+    }
+   },
+   "script": "scripts/study2b_decide.py",
+   "source_sha256": "1ee60ba10e72cfa0863fe79bb3b05fdddb8c3bab770efeb3094f66ab19aa8ebc",
+   "script_sha256": "eb4ec7acad3144a37c4d51a11cca4e10d5647da88a43fdf071f7c02a658b231b"
+  },
+  {
+   "id": "t1.s2c.cells",
+   "where": "Sec. 3.2, Table 1",
+   "printed": "42",
+   "value": 42.0,
+   "rounding": {
+    "decimals": 0
+   },
+   "source_file": "output/study2c/decision.json",
+   "key": "len(cells)",
+   "compute": {
+    "len": {
+     "get": [
+      "cells"
+     ]
+    }
+   },
+   "script": "scripts/study2c_decide.py",
+   "source_sha256": "c6ad4fefdeb97d467de2faeb5ede7ae1dc2bef38ea1fa4c1a5c79e77767f434a",
+   "script_sha256": "45421ec69a867c36c3a3eae4a061d7b0ff1957a9c0df3e6484a843c587ecf685"
+  },
+  {
+   "id": "t1.s2c.worlds",
+   "where": "Sec. 3.2, Table 1",
+   "printed": "6",
+   "value": 6.0,
+   "rounding": {
+    "decimals": 0
+   },
+   "source_file": "output/study2c/decision.json",
+   "key": "len(hypotheses.H5.worlds)",
+   "compute": {
+    "len": {
+     "get": [
+      "hypotheses",
+      "H5",
+      "worlds"
+     ]
+    }
+   },
+   "script": "scripts/study2c_decide.py",
+   "source_sha256": "c6ad4fefdeb97d467de2faeb5ede7ae1dc2bef38ea1fa4c1a5c79e77767f434a",
+   "script_sha256": "45421ec69a867c36c3a3eae4a061d7b0ff1957a9c0df3e6484a843c587ecf685"
+  },
+  {
+   "id": "t1.s2c.pairs",
+   "where": "Sec. 3.2, Table 1",
+   "printed": "20",
+   "value": 20.0,
+   "rounding": {
+    "decimals": 0
+   },
+   "source_file": "output/study2/decision.json",
+   "key": "rule.pairs (20 encoder pairs per cell, same recipe)",
+   "compute": {
+    "get": [
+     "rule",
+     "pairs"
+    ]
+   },
+   "script": "scripts/study2_decide.py",
+   "source_sha256": "98a416f049678222d695c26f16fa14ce6aefb33ac04f4ca6aa012d6c98ad6b43",
+   "script_sha256": "971b5fc2358456cb67e84ac0fd8a2b28c47dac81f0fb8c0667ee02643ec4a690"
+  },
+  {
+   "id": "t1.s3.captions",
+   "where": "Sec. 3.2, Table 1",
+   "printed": "145,000",
+   "value": 145000.0,
+   "rounding": {
+    "decimals": 0
+   },
+   "source_file": "output/study3/results.json",
+   "key": "n_captions",
+   "compute": {
+    "get": [
+     "n_captions"
+    ]
+   },
+   "script": "scripts/study3_run.py",
+   "source_sha256": "131e4dd94a8c2e1647b6b2e17910122b18a150003d60d6f8ed4595b81269f3e3",
+   "script_sha256": "bf07aab3aa9fd3c800e564154064d2d9bd4c1aa6f41ad1909d84ba21c41698f4"
+  },
+  {
+   "id": "t1.s4.runs",
+   "where": "Sec. 3.2, Table 1",
+   "printed": "6",
+   "value": 6.0,
+   "rounding": {
+    "decimals": 0
+   },
+   "source_file": "output/study4/decision.json",
+   "key": "len(runs)",
+   "compute": {
+    "len": {
+     "get": [
+      "runs"
+     ]
+    }
+   },
+   "script": "scripts/study4_decide.py",
+   "source_sha256": "5bea2b629201178b0aff93c1195a4640c8a474ea0c2ba59cb20422c7ca0b5611",
+   "script_sha256": "6e72b733fe48e744c88e8dcfb08dc4709269fba6e4d96e71641bb75fe5ea6214"
+  },
+  {
+   "id": "t1.s4.seeds",
+   "where": "Sec. 3.2, Table 1",
+   "printed": "3",
+   "value": 3.0,
+   "rounding": {
+    "decimals": 0
+   },
+   "source_file": "output/study4/decision.json",
+   "key": "distinct seed among runs",
+   "compute": {
+    "len": {
+     "unique": {
+      "pluck": [
+       {
+        "get": [
+         "runs"
+        ]
+       },
+       "seed"
+      ]
+     }
+    }
+   },
+   "script": "scripts/study4_decide.py",
+   "source_sha256": "5bea2b629201178b0aff93c1195a4640c8a474ea0c2ba59cb20422c7ca0b5611",
+   "script_sha256": "6e72b733fe48e744c88e8dcfb08dc4709269fba6e4d96e71641bb75fe5ea6214"
+  },
+  {
+   "id": "t1.s5.items",
+   "where": "Sec. 3.2, Table 1",
+   "printed": "185",
+   "value": 185.0,
+   "rounding": {
+    "decimals": 0
+   },
+   "source_file": "output/study5/results.json",
+   "key": "summary.items",
+   "compute": {
+    "get": [
+     "summary",
+     "items"
+    ]
+   },
+   "script": "scripts/study5_run.py",
+   "source_sha256": "8846778df086f8b57936f5ee3556c9b87eadd3a7ca6967d775df3fbf51670b44",
+   "script_sha256": "2089835f085cb484444fec8f5536e13bf18c5309990491e2df968ed44ecf9392"
+  },
+  {
+   "id": "t1.s5.match",
+   "where": "Sec. 3.2, Table 1",
+   "printed": "157",
+   "value": 157.0,
+   "rounding": {
+    "decimals": 0
+   },
+   "source_file": "output/study5/results.json",
+   "key": "summary.match",
+   "compute": {
+    "get": [
+     "summary",
+     "match"
+    ]
+   },
+   "script": "scripts/study5_run.py",
+   "source_sha256": "8846778df086f8b57936f5ee3556c9b87eadd3a7ca6967d775df3fbf51670b44",
+   "script_sha256": "2089835f085cb484444fec8f5536e13bf18c5309990491e2df968ed44ecf9392"
+  },
+  {
+   "id": "t1.s5.recomputable",
+   "where": "Sec. 3.2, Table 1",
+   "printed": "172",
+   "value": 172.0,
+   "rounding": {
+    "decimals": 0
+   },
+   "source_file": "output/study5/results.json",
+   "key": "summary.recomputable",
+   "compute": {
+    "get": [
+     "summary",
+     "recomputable"
+    ]
+   },
+   "script": "scripts/study5_run.py",
+   "source_sha256": "8846778df086f8b57936f5ee3556c9b87eadd3a7ca6967d775df3fbf51670b44",
+   "script_sha256": "2089835f085cb484444fec8f5536e13bf18c5309990491e2df968ed44ecf9392"
+  },
+  {
+   "id": "t1.s7.captions",
+   "where": "Sec. 3.2, Table 1",
+   "printed": "145,000",
+   "value": 145000.0,
+   "rounding": {
+    "decimals": 0
+   },
+   "source_file": "output/study7/results.json",
+   "key": "n_images x captions_per_image",
+   "compute": {
+    "mul": [
+     {
+      "get": [
+       "n_images"
+      ]
+     },
+     {
+      "get": [
+       "captions_per_image"
+      ]
+     }
+    ]
+   },
+   "script": "scripts/study7_run.py",
+   "source_sha256": "ca1c29e240c24abae7d38bf86f3c54514f58f1e97cd70453447778f28eff31d4",
+   "script_sha256": "41b6686ec6bd786c90c73f1a98b9d04dad57cf25ef1b3365834b5cc96ebf0618"
+  },
+  {
+   "id": "t1.s7.encoders",
+   "where": "Sec. 3.2, Table 1",
+   "printed": "3",
+   "value": 3.0,
+   "rounding": {
+    "decimals": 0
+   },
+   "source_file": "output/study7/results.json",
+   "key": "len(maps)",
+   "compute": {
+    "len": {
+     "get": [
+      "maps"
+     ]
+    }
+   },
+   "script": "scripts/study7_run.py",
+   "source_sha256": "ca1c29e240c24abae7d38bf86f3c54514f58f1e97cd70453447778f28eff31d4",
+   "script_sha256": "41b6686ec6bd786c90c73f1a98b9d04dad57cf25ef1b3365834b5cc96ebf0618"
+  },
+  {
+   "id": "4.1.cases",
+   "where": "Sec. 4.1",
+   "printed": "37",
+   "value": 37.0,
+   "rounding": {
+    "decimals": 0
+   },
+   "source_file": "output/study1/upstream.json",
+   "key": "cases",
+   "compute": {
+    "get": [
+     "cases"
+    ]
+   },
+   "script": "scripts/study1_upstream.py",
+   "source_sha256": "4b1ce8f46d12185686d379d5ffa5028268bb168b59802844282f9eb2f6ecf423",
+   "script_sha256": "b4015ebe4a8454f1b9824530020dfb53a5b794b7ae26e60f5614a79b99832e7e"
+  },
+  {
+   "id": "4.1.functions",
+   "where": "Sec. 4.1",
+   "printed": "19",
+   "value": 19.0,
+   "rounding": {
+    "decimals": 0
+   },
+   "source_file": "output/study1/upstream.json",
+   "key": "test_functions",
+   "compute": {
+    "get": [
+     "test_functions"
+    ]
+   },
+   "script": "scripts/study1_upstream.py",
+   "source_sha256": "4b1ce8f46d12185686d379d5ffa5028268bb168b59802844282f9eb2f6ecf423",
+   "script_sha256": "b4015ebe4a8454f1b9824530020dfb53a5b794b7ae26e60f5614a79b99832e7e"
+  },
+  {
+   "id": "4.1.worlds",
+   "where": "Sec. 4.1",
+   "printed": "60",
+   "value": 60.0,
+   "rounding": {
+    "decimals": 0
+   },
+   "source_file": "output/study1/crosscheck.json",
+   "key": "worlds",
+   "compute": {
+    "get": [
+     "worlds"
+    ]
+   },
+   "script": "scripts/study1_crosscheck.py",
+   "source_sha256": "90db029b4abd05fe12627129b8b332d16a322ef4cb52161c663fbb8cadaa1939",
+   "script_sha256": "1a5a6ee17cfad86dd0a6c96a588ddbb0973424181c8880ac34777499476c2386"
+  },
+  {
+   "id": "4.1.diff_low",
+   "where": "Sec. 4.1",
+   "printed": "10^-15",
+   "value": 1e-15,
+   "rounding": {
+    "order": true
+   },
+   "source_file": "output/study1/crosscheck.json",
+   "key": "smallest non-zero value of max_abs_diff (order of magnitude)",
+   "compute": {
+    "min_nonzero": {
+     "values": {
+      "get": [
+       "max_abs_diff"
+      ]
+     }
+    }
+   },
+   "script": "scripts/study1_crosscheck.py",
+   "note": "The article gives the order of magnitude of the smallest differences.",
+   "source_sha256": "90db029b4abd05fe12627129b8b332d16a322ef4cb52161c663fbb8cadaa1939",
+   "script_sha256": "1a5a6ee17cfad86dd0a6c96a588ddbb0973424181c8880ac34777499476c2386"
+  },
+  {
+   "id": "4.1.diff_high",
+   "where": "Sec. 4.1",
+   "printed": "5e-8",
+   "value": 5e-08,
+   "rounding": {
+    "sig": 1
+   },
+   "source_file": "output/study1/crosscheck.json",
+   "key": "max of max_abs_diff",
+   "compute": {
+    "max": {
+     "values": {
+      "get": [
+       "max_abs_diff"
+      ]
+     }
+    }
+   },
+   "script": "scripts/study1_crosscheck.py",
+   "source_sha256": "90db029b4abd05fe12627129b8b332d16a322ef4cb52161c663fbb8cadaa1939",
+   "script_sha256": "1a5a6ee17cfad86dd0a6c96a588ddbb0973424181c8880ac34777499476c2386"
+  },
+  {
+   "id": "4.2.items",
+   "where": "Sec. 4.2",
+   "printed": "185",
+   "value": 185.0,
+   "rounding": {
+    "decimals": 0
+   },
+   "source_file": "output/study5/results.json",
+   "key": "summary.items",
+   "compute": {
+    "get": [
+     "summary",
+     "items"
+    ]
+   },
+   "script": "scripts/study5_run.py",
+   "source_sha256": "8846778df086f8b57936f5ee3556c9b87eadd3a7ca6967d775df3fbf51670b44",
+   "script_sha256": "2089835f085cb484444fec8f5536e13bf18c5309990491e2df968ed44ecf9392"
+  },
+  {
+   "id": "4.2.recomputable",
+   "where": "Sec. 4.2",
+   "printed": "172",
+   "value": 172.0,
+   "rounding": {
+    "decimals": 0
+   },
+   "source_file": "output/study5/results.json",
+   "key": "summary.recomputable",
+   "compute": {
+    "get": [
+     "summary",
+     "recomputable"
+    ]
+   },
+   "script": "scripts/study5_run.py",
+   "source_sha256": "8846778df086f8b57936f5ee3556c9b87eadd3a7ca6967d775df3fbf51670b44",
+   "script_sha256": "2089835f085cb484444fec8f5536e13bf18c5309990491e2df968ed44ecf9392"
+  },
+  {
+   "id": "4.2.match",
+   "where": "Sec. 4.2",
+   "printed": "157",
+   "value": 157.0,
+   "rounding": {
+    "decimals": 0
+   },
+   "source_file": "output/study5/results.json",
+   "key": "summary.match",
+   "compute": {
+    "get": [
+     "summary",
+     "match"
+    ]
+   },
+   "script": "scripts/study5_run.py",
+   "source_sha256": "8846778df086f8b57936f5ee3556c9b87eadd3a7ca6967d775df3fbf51670b44",
+   "script_sha256": "2089835f085cb484444fec8f5536e13bf18c5309990491e2df968ed44ecf9392"
+  },
+  {
+   "id": "4.2.divergences",
+   "where": "Sec. 4.2",
+   "printed": "15",
+   "value": 15.0,
+   "rounding": {
+    "decimals": 0
+   },
+   "source_file": "output/study5/results.json",
+   "key": "summary.divergence",
+   "compute": {
+    "get": [
+     "summary",
+     "divergence"
+    ]
+   },
+   "script": "scripts/study5_run.py",
+   "source_sha256": "8846778df086f8b57936f5ee3556c9b87eadd3a7ca6967d775df3fbf51670b44",
+   "script_sha256": "2089835f085cb484444fec8f5536e13bf18c5309990491e2df968ed44ecf9392"
+  },
+  {
+   "id": "4.2.rounding_explained",
+   "where": "Sec. 4.2",
+   "printed": "13",
+   "value": 13.0,
+   "rounding": {
+    "decimals": 0
+   },
+   "source_file": "output/study5/results.json",
+   "key": "summary.divergence_rounding_explained",
+   "compute": {
+    "get": [
+     "summary",
+     "divergence_rounding_explained"
+    ]
+   },
+   "script": "scripts/study5_run.py",
+   "source_sha256": "8846778df086f8b57936f5ee3556c9b87eadd3a7ca6967d775df3fbf51670b44",
+   "script_sha256": "2089835f085cb484444fec8f5536e13bf18c5309990491e2df968ed44ecf9392"
+  },
+  {
+   "id": "4.2.not_explained",
+   "where": "Sec. 4.2",
+   "printed": "2",
+   "value": 2.0,
+   "rounding": {
+    "decimals": 0
+   },
+   "source_file": "output/study5/results.json",
+   "key": "summary.divergence_not_explained",
+   "compute": {
+    "get": [
+     "summary",
+     "divergence_not_explained"
+    ]
+   },
+   "script": "scripts/study5_run.py",
+   "source_sha256": "8846778df086f8b57936f5ee3556c9b87eadd3a7ca6967d775df3fbf51670b44",
+   "script_sha256": "2089835f085cb484444fec8f5536e13bf18c5309990491e2df968ed44ecf9392"
+  },
+  {
+   "id": "4.2.appC.text_six",
+   "where": "Sec. 4.2 (evaluated paper, App. C)",
+   "printed": "6",
+   "value": 6.0,
+   "rounding": {
+    "decimals": 0
+   },
+   "source_file": "output/study5/results.json",
+   "key": "items S5-143 reported",
+   "compute": {
+    "float": {
+     "index": [
+      {
+       "pluck": [
+        {
+         "where": [
+          {
+           "get": [
+            "items"
+           ]
+          },
+          "id",
+          "S5-143"
+         ]
+        },
+        "reported"
+       ]
+      },
+      0
+     ]
+    }
+   },
+   "script": "scripts/study5_run.py",
+   "source_sha256": "8846778df086f8b57936f5ee3556c9b87eadd3a7ca6967d775df3fbf51670b44",
+   "script_sha256": "2089835f085cb484444fec8f5536e13bf18c5309990491e2df968ed44ecf9392"
+  },
+  {
+   "id": "4.2.appC.table_rows",
+   "where": "Sec. 4.2 (evaluated paper, Table 18)",
+   "printed": "9",
+   "value": 9.0,
+   "rounding": {
+    "decimals": 0
+   },
+   "source_file": "output/study5/results.json",
+   "key": "items S5-143 recomputed",
+   "compute": {
+    "float": {
+     "index": [
+      {
+       "pluck": [
+        {
+         "where": [
+          {
+           "get": [
+            "items"
+           ]
+          },
+          "id",
+          "S5-143"
+         ]
+        },
+        "recomputed"
+       ]
+      },
+      0
+     ]
+    }
+   },
+   "script": "scripts/study5_run.py",
+   "source_sha256": "8846778df086f8b57936f5ee3556c9b87eadd3a7ca6967d775df3fbf51670b44",
+   "script_sha256": "2089835f085cb484444fec8f5536e13bf18c5309990491e2df968ed44ecf9392"
+  },
+  {
+   "id": "4.2.grid_cells_text",
+   "where": "Sec. 4.2 (evaluated paper, Sec. 4.4)",
+   "printed": "45",
+   "value": 45.0,
+   "rounding": {
+    "decimals": 0
+   },
+   "source_file": "output/study5/results.json",
+   "key": "items S5-153 reported",
+   "compute": {
+    "float": {
+     "index": [
+      {
+       "pluck": [
+        {
+         "where": [
+          {
+           "get": [
+            "items"
+           ]
+          },
+          "id",
+          "S5-153"
+         ]
+        },
+        "reported"
+       ]
+      },
+      0
+     ]
+    }
+   },
+   "script": "scripts/study5_run.py",
+   "source_sha256": "8846778df086f8b57936f5ee3556c9b87eadd3a7ca6967d775df3fbf51670b44",
+   "script_sha256": "2089835f085cb484444fec8f5536e13bf18c5309990491e2df968ed44ecf9392"
+  },
+  {
+   "id": "4.2.grid_cells_described",
+   "where": "Sec. 4.2 (evaluated paper, Sec. 4.4)",
+   "printed": "47",
+   "value": 47.0,
+   "rounding": {
+    "decimals": 0
+   },
+   "source_file": "output/study5/results.json",
+   "key": "items S5-153 recomputed",
+   "compute": {
+    "float": {
+     "index": [
+      {
+       "pluck": [
+        {
+         "where": [
+          {
+           "get": [
+            "items"
+           ]
+          },
+          "id",
+          "S5-153"
+         ]
+        },
+        "recomputed"
+       ]
+      },
+      0
+     ]
+    }
+   },
+   "script": "scripts/study5_run.py",
+   "source_sha256": "8846778df086f8b57936f5ee3556c9b87eadd3a7ca6967d775df3fbf51670b44",
+   "script_sha256": "2089835f085cb484444fec8f5536e13bf18c5309990491e2df968ed44ecf9392"
+  },
+  {
+   "id": "4.2.ratio_images",
+   "where": "Sec. 4.2 (evaluated paper)",
+   "printed": "435",
+   "value": 435.0,
+   "rounding": {
+    "decimals": 0
+   },
+   "source_file": "output/study5/results.json",
+   "key": "items S5-003 reported",
+   "compute": {
+    "float": {
+     "index": [
+      {
+       "pluck": [
+        {
+         "where": [
+          {
+           "get": [
+            "items"
+           ]
+          },
+          "id",
+          "S5-003"
+         ]
+        },
+        "reported"
+       ]
+      },
+      0
+     ]
+    }
+   },
+   "script": "scripts/study5_run.py",
+   "source_sha256": "8846778df086f8b57936f5ee3556c9b87eadd3a7ca6967d775df3fbf51670b44",
+   "script_sha256": "2089835f085cb484444fec8f5536e13bf18c5309990491e2df968ed44ecf9392"
+  },
+  {
+   "id": "4.2.corpus_images",
+   "where": "Sec. 4.2 (evaluated paper)",
+   "printed": "940,000,000",
+   "value": 940000000.0,
+   "rounding": {
+    "decimals": 0
+   },
+   "source_file": "data/study5_paper_numbers.json",
+   "key": "inputs.corpus_images.printed",
+   "compute": {
+    "suffix_num": {
+     "get": [
+      "inputs",
+      "corpus_images",
+      "printed"
+     ]
+    }
+   },
+   "script": null,
+   "source_sha256": "f4d641ad06de0b6f85eac0fb920eacd2a38bd5a1aa8b2c8897db7576319b462b",
+   "script_sha256": null
+  },
+  {
+   "id": "4.2.gv_images",
+   "where": "Sec. 4.2 (evaluated paper)",
+   "printed": "2,160,000",
+   "value": 2160000.0,
+   "rounding": {
+    "decimals": 0
+   },
+   "source_file": "data/study5_paper_numbers.json",
+   "key": "inputs.gv_images.printed",
+   "compute": {
+    "suffix_num": {
+     "get": [
+      "inputs",
+      "gv_images",
+      "printed"
+     ]
+    }
+   },
+   "script": null,
+   "source_sha256": "f4d641ad06de0b6f85eac0fb920eacd2a38bd5a1aa8b2c8897db7576319b462b",
+   "script_sha256": null
+  },
+  {
+   "id": "4.2.nt_samples",
+   "where": "Sec. 4.2 (evaluated paper)",
+   "printed": "900,000,000",
+   "value": 900000000.0,
+   "rounding": {
+    "decimals": 0
+   },
+   "source_file": "data/study5_paper_numbers.json",
+   "key": "inputs.nt_samples.printed",
+   "compute": {
+    "suffix_num": {
+     "get": [
+      "inputs",
+      "nt_samples",
+      "printed"
+     ]
+    }
+   },
+   "script": null,
+   "source_sha256": "f4d641ad06de0b6f85eac0fb920eacd2a38bd5a1aa8b2c8897db7576319b462b",
+   "script_sha256": null
+  },
+  {
+   "id": "4.2.ratio_max",
+   "where": "Sec. 4.2",
+   "printed": "416.7",
+   "value": 416.7,
+   "rounding": {
+    "decimals": 1
+   },
+   "source_file": "data/study5_paper_numbers.json",
+   "key": "nt_samples / gv_images",
+   "compute": {
+    "div": [
+     {
+      "suffix_num": {
+       "get": [
+        "inputs",
+        "nt_samples",
+        "printed"
+       ]
+      }
+     },
+     {
+      "suffix_num": {
+       "get": [
+        "inputs",
+        "gv_images",
+        "printed"
+       ]
+      }
+     }
+    ]
+   },
+   "script": null,
+   "source_sha256": "f4d641ad06de0b6f85eac0fb920eacd2a38bd5a1aa8b2c8897db7576319b462b",
+   "script_sha256": null
+  },
+  {
+   "id": "4.2.t7.V2_wit",
+   "where": "Sec. 4.2",
+   "printed": ".004",
+   "value": 0.004,
+   "rounding": {
+    "decimals": 3
+   },
+   "source_file": "output/table7_contrasts.json",
+   "key": "contrasts.V2.wit.difference",
+   "compute": {
+    "float": {
+     "get": [
+      "contrasts",
+      "V2",
+      "wit",
+      "difference"
+     ]
+    }
+   },
+   "script": "scripts/table7_contrasts.py",
+   "source_sha256": "9c311dc4b0ae67517a6131d3b5fb559ade265521f9e4afacf8ea7271118d9314",
+   "script_sha256": "c519b7d9f149a776e98cab96d8eecb8b66f0e923ea318ee7b2e1290b629a4317"
+  },
+  {
+   "id": "4.2.t7.T1_wit",
+   "where": "Sec. 4.2",
+   "printed": ".036",
+   "value": 0.036,
+   "rounding": {
+    "decimals": 3
+   },
+   "source_file": "output/table7_contrasts.json",
+   "key": "contrasts.T1.wit.difference",
+   "compute": {
+    "float": {
+     "get": [
+      "contrasts",
+      "T1",
+      "wit",
+      "difference"
+     ]
+    }
+   },
+   "script": "scripts/table7_contrasts.py",
+   "source_sha256": "9c311dc4b0ae67517a6131d3b5fb559ade265521f9e4afacf8ea7271118d9314",
+   "script_sha256": "c519b7d9f149a776e98cab96d8eecb8b66f0e923ea318ee7b2e1290b629a4317"
+  },
+  {
+   "id": "4.2.t7.V1_wit",
+   "where": "Sec. 4.2",
+   "printed": ".062",
+   "value": 0.062,
+   "rounding": {
+    "decimals": 3
+   },
+   "source_file": "output/table7_contrasts.json",
+   "key": "contrasts.V1.wit.difference",
+   "compute": {
+    "float": {
+     "get": [
+      "contrasts",
+      "V1",
+      "wit",
+      "difference"
+     ]
+    }
+   },
+   "script": "scripts/table7_contrasts.py",
+   "source_sha256": "9c311dc4b0ae67517a6131d3b5fb559ade265521f9e4afacf8ea7271118d9314",
+   "script_sha256": "c519b7d9f149a776e98cab96d8eecb8b66f0e923ea318ee7b2e1290b629a4317"
+  },
+  {
+   "id": "4.3.s2.combinations_faulty",
+   "where": "Sec. 4.3",
+   "printed": "8",
+   "value": 8.0,
+   "rounding": {
+    "decimals": 0
+   },
+   "source_file": "output/study2/decision.json",
+   "key": "count of combinations with status faulty",
+   "compute": {
+    "len": {
+     "where": [
+      {
+       "values": {
+        "get": [
+         "combinations"
+        ]
+       }
+      },
+      "status",
+      "faulty"
+     ]
+    }
+   },
+   "script": "scripts/study2_decide.py",
+   "source_sha256": "98a416f049678222d695c26f16fa14ce6aefb33ac04f4ca6aa012d6c98ad6b43",
+   "script_sha256": "971b5fc2358456cb67e84ac0fd8a2b28c47dac81f0fb8c0667ee02643ec4a690"
+  },
+  {
+   "id": "4.3.s2.condition",
+   "where": "Sec. 4.3",
+   "printed": "3e7",
+   "value": 30000000.0,
+   "rounding": {
+    "sig": 1
+   },
+   "source_file": "output/study2/decision.json",
+   "key": "combinations['45|shared|linear'].rendering_tables[0].condition_top_Z_minus_1",
+   "compute": {
+    "get": [
+     "combinations",
+     "45|shared|linear",
+     "rendering_tables",
+     0,
+     "condition_top_Z_minus_1"
+    ]
+   },
+   "script": "scripts/study2_decide.py",
+   "source_sha256": "98a416f049678222d695c26f16fa14ce6aefb33ac04f4ca6aa012d6c98ad6b43",
+   "script_sha256": "971b5fc2358456cb67e84ac0fd8a2b28c47dac81f0fb8c0667ee02643ec4a690"
+  },
+  {
+   "id": "4.3.s2.states",
+   "where": "Sec. 4.3",
+   "printed": "45",
+   "value": 45.0,
+   "rounding": {
+    "decimals": 0
+   },
+   "source_file": "output/study2/decision.json",
+   "key": "combinations['45|shared|linear'].rendering_tables[0].n_states",
+   "compute": {
+    "get": [
+     "combinations",
+     "45|shared|linear",
+     "rendering_tables",
+     0,
+     "n_states"
+    ]
+   },
+   "script": "scripts/study2_decide.py",
+   "source_sha256": "98a416f049678222d695c26f16fa14ce6aefb33ac04f4ca6aa012d6c98ad6b43",
+   "script_sha256": "971b5fc2358456cb67e84ac0fd8a2b28c47dac81f0fb8c0667ee02643ec4a690"
+  },
+  {
+   "id": "4.3.s2.linear_max_error",
+   "where": "Sec. 4.3",
+   "printed": ".0031",
+   "value": 0.0031,
+   "rounding": {
+    "decimals": 4
+   },
+   "source_file": "output/study2/linear_optimum.json",
+   "key": "max |R_predicted - R_measured_median| over the independent-arm cells",
+   "compute": {
+    "max": {
+     "absdiff": [
+      {
+       "where_contains": [
+        {
+         "get": []
+        },
+        "cell",
+        "independent"
+       ]
+      },
+      "R_predicted",
+      "R_measured_median"
+     ]
+    }
+   },
+   "script": "scripts/study2_linear_optimum.py",
+   "source_sha256": "e25d791a1e77d3d5075a7004a88eacb4c1ef5c0e43dc50fca2fa227b6f012625",
+   "script_sha256": "73ebb0f10b6503eeba02566a37fe41f88bcf7fa395f71b78ecf756cc177b47f1"
+  },
+  {
+   "id": "4.3.s2b.confirming",
+   "where": "Sec. 4.3",
+   "printed": "94",
+   "value": 94.0,
+   "rounding": {
+    "decimals": 0
+   },
+   "source_file": "output/study2b/decision.json",
+   "key": "count of informative_cells[*].confirms == true",
+   "compute": {
+    "count_true": {
+     "pluck": [
+      {
+       "get": [
+        "informative_cells"
+       ]
+      },
+      "confirms"
+     ]
+    }
+   },
+   "script": "scripts/study2b_decide.py",
+   "source_sha256": "1ee60ba10e72cfa0863fe79bb3b05fdddb8c3bab770efeb3094f66ab19aa8ebc",
+   "script_sha256": "eb4ec7acad3144a37c4d51a11cca4e10d5647da88a43fdf071f7c02a658b231b"
+  },
+  {
+   "id": "4.3.s2b.informative",
+   "where": "Sec. 4.3",
+   "printed": "96",
+   "value": 96.0,
+   "rounding": {
+    "decimals": 0
+   },
+   "source_file": "output/study2b/decision.json",
+   "key": "len(informative_cells)",
+   "compute": {
+    "len": {
+     "get": [
+      "informative_cells"
+     ]
+    }
+   },
+   "script": "scripts/study2b_decide.py",
+   "source_sha256": "1ee60ba10e72cfa0863fe79bb3b05fdddb8c3bab770efeb3094f66ab19aa8ebc",
+   "script_sha256": "eb4ec7acad3144a37c4d51a11cca4e10d5647da88a43fdf071f7c02a658b231b"
+  },
+  {
+   "id": "4.3.s2b.controls_confirming",
+   "where": "Sec. 4.3",
+   "printed": "36",
+   "value": 36.0,
+   "rounding": {
+    "decimals": 0
+   },
+   "source_file": "output/study2b/decision.json",
+   "key": "count of negative_control_cells[*].confirms == true",
+   "compute": {
+    "count_true": {
+     "pluck": [
+      {
+       "get": [
+        "negative_control_cells"
+       ]
+      },
+      "confirms"
+     ]
+    }
+   },
+   "script": "scripts/study2b_decide.py",
+   "source_sha256": "1ee60ba10e72cfa0863fe79bb3b05fdddb8c3bab770efeb3094f66ab19aa8ebc",
+   "script_sha256": "eb4ec7acad3144a37c4d51a11cca4e10d5647da88a43fdf071f7c02a658b231b"
+  },
+  {
+   "id": "4.3.s2b.controls",
+   "where": "Sec. 4.3",
+   "printed": "36",
+   "value": 36.0,
+   "rounding": {
+    "decimals": 0
+   },
+   "source_file": "output/study2b/decision.json",
+   "key": "len(negative_control_cells)",
+   "compute": {
+    "len": {
+     "get": [
+      "negative_control_cells"
+     ]
+    }
+   },
+   "script": "scripts/study2b_decide.py",
+   "source_sha256": "1ee60ba10e72cfa0863fe79bb3b05fdddb8c3bab770efeb3094f66ab19aa8ebc",
+   "script_sha256": "eb4ec7acad3144a37c4d51a11cca4e10d5647da88a43fdf071f7c02a658b231b"
+  },
+  {
+   "id": "4.3.s2b.beats_null",
+   "where": "Sec. 4.3",
+   "printed": "96",
+   "value": 96.0,
+   "rounding": {
+    "decimals": 0
+   },
+   "source_file": "output/study2b/decision.json",
+   "key": "count of informative_cells[*].formula_beats_null == true",
+   "compute": {
+    "count_true": {
+     "pluck": [
+      {
+       "get": [
+        "informative_cells"
+       ]
+      },
+      "formula_beats_null"
+     ]
+    }
+   },
+   "script": "scripts/study2b_decide.py",
+   "source_sha256": "1ee60ba10e72cfa0863fe79bb3b05fdddb8c3bab770efeb3094f66ab19aa8ebc",
+   "script_sha256": "eb4ec7acad3144a37c4d51a11cca4e10d5647da88a43fdf071f7c02a658b231b"
+  },
+  {
+   "id": "4.3.s2b.fail1_error",
+   "where": "Sec. 4.3",
+   "printed": ".0054",
+   "value": 0.0054,
+   "rounding": {
+    "decimals": 4
+   },
+   "source_file": "output/study2b/decision.json",
+   "key": "informative_cells[n90_k8_dirichlet_independent_linear_s0.5].error_AAprime",
+   "compute": {
+    "index": [
+     {
+      "pluck": [
+       {
+        "where": [
+         {
+          "get": [
+           "informative_cells"
+          ]
+         },
+         "cell_id",
+         "n90_k8_dirichlet_independent_linear_s0.5",
+         "world_seed",
+         3102
+        ]
+       },
+       "error_AAprime"
+      ]
+     },
+     0
+    ]
+   },
+   "script": "scripts/study2b_decide.py",
+   "source_sha256": "1ee60ba10e72cfa0863fe79bb3b05fdddb8c3bab770efeb3094f66ab19aa8ebc",
+   "script_sha256": "eb4ec7acad3144a37c4d51a11cca4e10d5647da88a43fdf071f7c02a658b231b"
+  },
+  {
+   "id": "4.3.s2b.fail2_error",
+   "where": "Sec. 4.3",
+   "printed": ".0055",
+   "value": 0.0055,
+   "rounding": {
+    "decimals": 4
+   },
+   "source_file": "output/study2b/decision.json",
+   "key": "informative_cells[n45_k8_same_shared_linear_s0.1].error_AB",
+   "compute": {
+    "index": [
+     {
+      "pluck": [
+       {
+        "where": [
+         {
+          "get": [
+           "informative_cells"
+          ]
+         },
+         "cell_id",
+         "n45_k8_same_shared_linear_s0.1",
+         "world_seed",
+         3102
+        ]
+       },
+       "error_AB"
+      ]
+     },
+     0
+    ]
+   },
+   "script": "scripts/study2b_decide.py",
+   "source_sha256": "1ee60ba10e72cfa0863fe79bb3b05fdddb8c3bab770efeb3094f66ab19aa8ebc",
+   "script_sha256": "eb4ec7acad3144a37c4d51a11cca4e10d5647da88a43fdf071f7c02a658b231b"
+  },
+  {
+   "id": "4.3.s2b.fail1_tolerance",
+   "where": "Sec. 4.3",
+   "printed": ".003",
+   "value": 0.003,
+   "rounding": {
+    "decimals": 3
+   },
+   "source_file": "output/study2b/decision.json",
+   "key": "max(0.003, 0.05 x R_pred_AAprime) of n90_k8_dirichlet_independent_linear_s0.5",
+   "compute": {
+    "max": {
+     "list": [
+      {
+       "num": 0.003
+      },
+      {
+       "mul": [
+        {
+         "num": 0.05
+        },
+        {
+         "index": [
+          {
+           "pluck": [
+            {
+             "where": [
+              {
+               "get": [
+                "informative_cells"
+               ]
+              },
+              "cell_id",
+              "n90_k8_dirichlet_independent_linear_s0.5",
+              "world_seed",
+              3102
+             ]
+            },
+            "R_pred_AAprime"
+           ]
+          },
+          0
+         ]
+        }
+       ]
+      }
+     ]
+    }
+   },
+   "script": "scripts/study2b_decide.py",
+   "source_sha256": "1ee60ba10e72cfa0863fe79bb3b05fdddb8c3bab770efeb3094f66ab19aa8ebc",
+   "script_sha256": "eb4ec7acad3144a37c4d51a11cca4e10d5647da88a43fdf071f7c02a658b231b"
+  },
+  {
+   "id": "4.3.s2b.fail2_tolerance",
+   "where": "Sec. 4.3",
+   "printed": ".0054",
+   "value": 0.0054,
+   "rounding": {
+    "decimals": 4
+   },
+   "source_file": "output/study2b/decision.json",
+   "key": "max(0.003, 0.05 x R_pred_AB) of n45_k8_same_shared_linear_s0.1",
+   "compute": {
+    "max": {
+     "list": [
+      {
+       "num": 0.003
+      },
+      {
+       "mul": [
+        {
+         "num": 0.05
+        },
+        {
+         "index": [
+          {
+           "pluck": [
+            {
+             "where": [
+              {
+               "get": [
+                "informative_cells"
+               ]
+              },
+              "cell_id",
+              "n45_k8_same_shared_linear_s0.1",
+              "world_seed",
+              3102
+             ]
+            },
+            "R_pred_AB"
+           ]
+          },
+          0
+         ]
+        }
+       ]
+      }
+     ]
+    }
+   },
+   "script": "scripts/study2b_decide.py",
+   "source_sha256": "1ee60ba10e72cfa0863fe79bb3b05fdddb8c3bab770efeb3094f66ab19aa8ebc",
+   "script_sha256": "eb4ec7acad3144a37c4d51a11cca4e10d5647da88a43fdf071f7c02a658b231b"
+  },
+  {
+   "id": "4.3.s2b.mlp_low",
+   "where": "Sec. 4.3",
+   "printed": ".52",
+   "value": 0.52,
+   "rounding": {
+    "decimals": 2
+   },
+   "source_file": "output/study2b/decision.json",
+   "key": "median R_AAprime of n45_k8_same_independent_mlp_s0.5",
+   "compute": {
+    "median": {
+     "index": [
+      {
+       "pluck": [
+        {
+         "where": [
+          {
+           "get": [
+            "secondary_mlp_cells_not_counted"
+           ]
+          },
+          "cell_id",
+          "n45_k8_same_independent_mlp_s0.5"
+         ]
+        },
+        "R_AAprime"
+       ]
+      },
+      0
+     ]
+    }
+   },
+   "script": "scripts/study2b_decide.py",
+   "source_sha256": "1ee60ba10e72cfa0863fe79bb3b05fdddb8c3bab770efeb3094f66ab19aa8ebc",
+   "script_sha256": "eb4ec7acad3144a37c4d51a11cca4e10d5647da88a43fdf071f7c02a658b231b"
+  },
+  {
+   "id": "4.3.s2b.mlp_high",
+   "where": "Sec. 4.3",
+   "printed": ".62",
+   "value": 0.62,
+   "rounding": {
+    "decimals": 2
+   },
+   "source_file": "output/study2b/decision.json",
+   "key": "median R_AAprime of n45_k4_same_independent_mlp_s0.5",
+   "compute": {
+    "median": {
+     "index": [
+      {
+       "pluck": [
+        {
+         "where": [
+          {
+           "get": [
+            "secondary_mlp_cells_not_counted"
+           ]
+          },
+          "cell_id",
+          "n45_k4_same_independent_mlp_s0.5"
+         ]
+        },
+        "R_AAprime"
+       ]
+      },
+      0
+     ]
+    }
+   },
+   "script": "scripts/study2b_decide.py",
+   "source_sha256": "1ee60ba10e72cfa0863fe79bb3b05fdddb8c3bab770efeb3094f66ab19aa8ebc",
+   "script_sha256": "eb4ec7acad3144a37c4d51a11cca4e10d5647da88a43fdf071f7c02a658b231b"
+  },
+  {
+   "id": "4.3.s2b.class_below",
+   "where": "Sec. 4.3",
+   "printed": "2e-5",
+   "value": 2e-05,
+   "rounding": {
+    "decimals": 0
+   },
+   "source_file": "output/study2b/decision.json",
+   "key": "max of the four medians of the class-kernel MLP cells (R_AB, R_AAprime; k = 4, 8)",
+   "compute": {
+    "max": {
+     "list": [
+      {
+       "median": {
+        "index": [
+         {
+          "pluck": [
+           {
+            "where": [
+             {
+              "get": [
+               "secondary_mlp_cells_not_counted"
+              ]
+             },
+             "cell_id",
+             "n45_k4_class0.2_independent_mlp_s0.5"
+            ]
+           },
+           "R_AB"
+          ]
+         },
+         0
+        ]
+       }
+      },
+      {
+       "median": {
+        "index": [
+         {
+          "pluck": [
+           {
+            "where": [
+             {
+              "get": [
+               "secondary_mlp_cells_not_counted"
+              ]
+             },
+             "cell_id",
+             "n45_k4_class0.2_independent_mlp_s0.5"
+            ]
+           },
+           "R_AAprime"
+          ]
+         },
+         0
+        ]
+       }
+      },
+      {
+       "median": {
+        "index": [
+         {
+          "pluck": [
+           {
+            "where": [
+             {
+              "get": [
+               "secondary_mlp_cells_not_counted"
+              ]
+             },
+             "cell_id",
+             "n45_k8_class0.2_independent_mlp_s0.5"
+            ]
+           },
+           "R_AB"
+          ]
+         },
+         0
+        ]
+       }
+      },
+      {
+       "median": {
+        "index": [
+         {
+          "pluck": [
+           {
+            "where": [
+             {
+              "get": [
+               "secondary_mlp_cells_not_counted"
+              ]
+             },
+             "cell_id",
+             "n45_k8_class0.2_independent_mlp_s0.5"
+            ]
+           },
+           "R_AAprime"
+          ]
+         },
+         0
+        ]
+       }
+      }
+     ]
+    }
+   },
+   "script": "scripts/study2b_decide.py",
+   "relation": "lt",
+   "source_sha256": "1ee60ba10e72cfa0863fe79bb3b05fdddb8c3bab770efeb3094f66ab19aa8ebc",
+   "script_sha256": "eb4ec7acad3144a37c4d51a11cca4e10d5647da88a43fdf071f7c02a658b231b"
+  },
+  {
+   "id": "4.3.s2c.states",
+   "where": "Sec. 4.3",
+   "printed": "36",
+   "value": 36.0,
+   "rounding": {
+    "decimals": 0
+   },
+   "source_file": "data/STUDY2C-PREREGISTRATION.md",
+   "key": "registration text: n = 36",
+   "compute": {
+    "regex": [
+     "\\*\\*States\\.\\*\\* n = (\\d+)",
+     1
+    ]
+   },
+   "script": null,
+   "source_sha256": "2167b32e20b08ca6b392a5a3bf5ea9822c23ead1d55b6f65e26b43c11e4aae1f",
+   "script_sha256": null
+  },
+  {
+   "id": "4.3.s2c.hypotheses",
+   "where": "Sec. 4.3",
+   "printed": "5",
+   "value": 5.0,
+   "rounding": {
+    "decimals": 0
+   },
+   "source_file": "output/study2c/decision.json",
+   "key": "count of hypotheses with verdict confirmed",
+   "compute": {
+    "len": {
+     "where": [
+      {
+       "values": {
+        "get": [
+         "hypotheses"
+        ]
+       }
+      },
+      "verdict",
+      "confirmed"
+     ]
+    }
+   },
+   "script": "scripts/study2c_decide.py",
+   "source_sha256": "c6ad4fefdeb97d467de2faeb5ede7ae1dc2bef38ea1fa4c1a5c79e77767f434a",
+   "script_sha256": "45421ec69a867c36c3a3eae4a061d7b0ff1957a9c0df3e6484a843c587ecf685"
+  },
+  {
+   "id": "4.3.s2c.cross_confirming",
+   "where": "Sec. 4.3",
+   "printed": "30",
+   "value": 30.0,
+   "rounding": {
+    "decimals": 0
+   },
+   "source_file": "output/study2c/decision.json",
+   "key": "count of H1.cross_cells[*].confirms == true",
+   "compute": {
+    "count_true": {
+     "pluck": [
+      {
+       "get": [
+        "hypotheses",
+        "H1",
+        "cross_cells"
+       ]
+      },
+      "confirms"
+     ]
+    }
+   },
+   "script": "scripts/study2c_decide.py",
+   "source_sha256": "c6ad4fefdeb97d467de2faeb5ede7ae1dc2bef38ea1fa4c1a5c79e77767f434a",
+   "script_sha256": "45421ec69a867c36c3a3eae4a061d7b0ff1957a9c0df3e6484a843c587ecf685"
+  },
+  {
+   "id": "4.3.s2c.cross_total",
+   "where": "Sec. 4.3",
+   "printed": "30",
+   "value": 30.0,
+   "rounding": {
+    "decimals": 0
+   },
+   "source_file": "output/study2c/decision.json",
+   "key": "len(H1.cross_cells)",
+   "compute": {
+    "len": {
+     "get": [
+      "hypotheses",
+      "H1",
+      "cross_cells"
+     ]
+    }
+   },
+   "script": "scripts/study2c_decide.py",
+   "source_sha256": "c6ad4fefdeb97d467de2faeb5ede7ae1dc2bef38ea1fa4c1a5c79e77767f434a",
+   "script_sha256": "45421ec69a867c36c3a3eae4a061d7b0ff1957a9c0df3e6484a843c587ecf685"
+  },
+  {
+   "id": "4.3.s2c.H3_low",
+   "where": "Sec. 4.3",
+   "printed": ".58",
+   "value": 0.58,
+   "rounding": {
+    "decimals": 2
+   },
+   "source_file": "output/study2c/decision.json",
+   "key": "min of H3.worlds[*].R_faithful",
+   "compute": {
+    "min": {
+     "pluck": [
+      {
+       "get": [
+        "hypotheses",
+        "H3",
+        "worlds"
+       ]
+      },
+      "R_faithful"
+     ]
+    }
+   },
+   "script": "scripts/study2c_decide.py",
+   "source_sha256": "c6ad4fefdeb97d467de2faeb5ede7ae1dc2bef38ea1fa4c1a5c79e77767f434a",
+   "script_sha256": "45421ec69a867c36c3a3eae4a061d7b0ff1957a9c0df3e6484a843c587ecf685"
+  },
+  {
+   "id": "4.3.s2c.H3_high",
+   "where": "Sec. 4.3",
+   "printed": ".63",
+   "value": 0.63,
+   "rounding": {
+    "decimals": 2
+   },
+   "source_file": "output/study2c/decision.json",
+   "key": "max of H3.worlds[*].R_faithful",
+   "compute": {
+    "max": {
+     "pluck": [
+      {
+       "get": [
+        "hypotheses",
+        "H3",
+        "worlds"
+       ]
+      },
+      "R_faithful"
+     ]
+    }
+   },
+   "script": "scripts/study2c_decide.py",
+   "source_sha256": "c6ad4fefdeb97d467de2faeb5ede7ae1dc2bef38ea1fa4c1a5c79e77767f434a",
+   "script_sha256": "45421ec69a867c36c3a3eae4a061d7b0ff1957a9c0df3e6484a843c587ecf685"
+  },
+  {
+   "id": "t2.H1.fit_confirming",
+   "where": "Sec. 4.3, Table 2",
+   "printed": "10",
+   "value": 10.0,
+   "rounding": {
+    "decimals": 0
+   },
+   "source_file": "output/study2c/decision.json",
+   "key": "count of H1.fit_cells[*].confirms == true",
+   "compute": {
+    "count_true": {
+     "pluck": [
+      {
+       "get": [
+        "hypotheses",
+        "H1",
+        "fit_cells"
+       ]
+      },
+      "confirms"
+     ]
+    }
+   },
+   "script": "scripts/study2c_decide.py",
+   "source_sha256": "c6ad4fefdeb97d467de2faeb5ede7ae1dc2bef38ea1fa4c1a5c79e77767f434a",
+   "script_sha256": "45421ec69a867c36c3a3eae4a061d7b0ff1957a9c0df3e6484a843c587ecf685"
+  },
+  {
+   "id": "t2.H1.fit_total",
+   "where": "Sec. 4.3, Table 2",
+   "printed": "11",
+   "value": 11.0,
+   "rounding": {
+    "decimals": 0
+   },
+   "source_file": "output/study2c/decision.json",
+   "key": "len(H1.fit_cells)",
+   "compute": {
+    "len": {
+     "get": [
+      "hypotheses",
+      "H1",
+      "fit_cells"
+     ]
+    }
+   },
+   "script": "scripts/study2c_decide.py",
+   "source_sha256": "c6ad4fefdeb97d467de2faeb5ede7ae1dc2bef38ea1fa4c1a5c79e77767f434a",
+   "script_sha256": "45421ec69a867c36c3a3eae4a061d7b0ff1957a9c0df3e6484a843c587ecf685"
+  },
+  {
+   "id": "t2.H1.cross_confirming",
+   "where": "Sec. 4.3, Table 2",
+   "printed": "30",
+   "value": 30.0,
+   "rounding": {
+    "decimals": 0
+   },
+   "source_file": "output/study2c/decision.json",
+   "key": "count of H1.cross_cells[*].confirms == true",
+   "compute": {
+    "count_true": {
+     "pluck": [
+      {
+       "get": [
+        "hypotheses",
+        "H1",
+        "cross_cells"
+       ]
+      },
+      "confirms"
+     ]
+    }
+   },
+   "script": "scripts/study2c_decide.py",
+   "source_sha256": "c6ad4fefdeb97d467de2faeb5ede7ae1dc2bef38ea1fa4c1a5c79e77767f434a",
+   "script_sha256": "45421ec69a867c36c3a3eae4a061d7b0ff1957a9c0df3e6484a843c587ecf685"
+  },
+  {
+   "id": "t2.H1.cross_total",
+   "where": "Sec. 4.3, Table 2",
+   "printed": "30",
+   "value": 30.0,
+   "rounding": {
+    "decimals": 0
+   },
+   "source_file": "output/study2c/decision.json",
+   "key": "len(H1.cross_cells)",
+   "compute": {
+    "len": {
+     "get": [
+      "hypotheses",
+      "H1",
+      "cross_cells"
+     ]
+    }
+   },
+   "script": "scripts/study2c_decide.py",
+   "source_sha256": "c6ad4fefdeb97d467de2faeb5ede7ae1dc2bef38ea1fa4c1a5c79e77767f434a",
+   "script_sha256": "45421ec69a867c36c3a3eae4a061d7b0ff1957a9c0df3e6484a843c587ecf685"
+  },
+  {
+   "id": "t2.H1.beats_null",
+   "where": "Sec. 4.3, Table 2",
+   "printed": "26",
+   "value": 26.0,
+   "rounding": {
+    "decimals": 0
+   },
+   "source_file": "output/study2c/decision.json",
+   "key": "count of H1.cross_cells[*].formula_beats_null == true",
+   "compute": {
+    "count_true": {
+     "pluck": [
+      {
+       "get": [
+        "hypotheses",
+        "H1",
+        "cross_cells"
+       ]
+      },
+      "formula_beats_null"
+     ]
+    }
+   },
+   "script": "scripts/study2c_decide.py",
+   "source_sha256": "c6ad4fefdeb97d467de2faeb5ede7ae1dc2bef38ea1fa4c1a5c79e77767f434a",
+   "script_sha256": "45421ec69a867c36c3a3eae4a061d7b0ff1957a9c0df3e6484a843c587ecf685"
+  },
+  {
+   "id": "t2.H1.null_total",
+   "where": "Sec. 4.3, Table 2",
+   "printed": "29",
+   "value": 29.0,
+   "rounding": {
+    "decimals": 0
+   },
+   "source_file": "output/study2c/decision.json",
+   "key": "H1.n_null",
+   "compute": {
+    "get": [
+     "hypotheses",
+     "H1",
+     "n_null"
+    ]
+   },
+   "script": "scripts/study2c_decide.py",
+   "source_sha256": "c6ad4fefdeb97d467de2faeb5ede7ae1dc2bef38ea1fa4c1a5c79e77767f434a",
+   "script_sha256": "45421ec69a867c36c3a3eae4a061d7b0ff1957a9c0df3e6484a843c587ecf685"
+  },
+  {
+   "id": "t2.H2.passing",
+   "where": "Sec. 4.3, Table 2",
+   "printed": "3",
+   "value": 3.0,
+   "rounding": {
+    "decimals": 0
+   },
+   "source_file": "output/study2c/decision.json",
+   "key": "count of H2.worlds[*].passes == true",
+   "compute": {
+    "count_true": {
+     "pluck": [
+      {
+       "get": [
+        "hypotheses",
+        "H2",
+        "worlds"
+       ]
+      },
+      "passes"
+     ]
+    }
+   },
+   "script": "scripts/study2c_decide.py",
+   "source_sha256": "c6ad4fefdeb97d467de2faeb5ede7ae1dc2bef38ea1fa4c1a5c79e77767f434a",
+   "script_sha256": "45421ec69a867c36c3a3eae4a061d7b0ff1957a9c0df3e6484a843c587ecf685"
+  },
+  {
+   "id": "t2.H2.total",
+   "where": "Sec. 4.3, Table 2",
+   "printed": "3",
+   "value": 3.0,
+   "rounding": {
+    "decimals": 0
+   },
+   "source_file": "output/study2c/decision.json",
+   "key": "len(H2.worlds)",
+   "compute": {
+    "len": {
+     "get": [
+      "hypotheses",
+      "H2",
+      "worlds"
+     ]
+    }
+   },
+   "script": "scripts/study2c_decide.py",
+   "source_sha256": "c6ad4fefdeb97d467de2faeb5ede7ae1dc2bef38ea1fa4c1a5c79e77767f434a",
+   "script_sha256": "45421ec69a867c36c3a3eae4a061d7b0ff1957a9c0df3e6484a843c587ecf685"
+  },
+  {
+   "id": "t2.H3.low",
+   "where": "Sec. 4.3, Table 2",
+   "printed": ".58",
+   "value": 0.58,
+   "rounding": {
+    "decimals": 2
+   },
+   "source_file": "output/study2c/decision.json",
+   "key": "min of H3.worlds[*].R_faithful",
+   "compute": {
+    "min": {
+     "pluck": [
+      {
+       "get": [
+        "hypotheses",
+        "H3",
+        "worlds"
+       ]
+      },
+      "R_faithful"
+     ]
+    }
+   },
+   "script": "scripts/study2c_decide.py",
+   "source_sha256": "c6ad4fefdeb97d467de2faeb5ede7ae1dc2bef38ea1fa4c1a5c79e77767f434a",
+   "script_sha256": "45421ec69a867c36c3a3eae4a061d7b0ff1957a9c0df3e6484a843c587ecf685"
+  },
+  {
+   "id": "t2.H3.high",
+   "where": "Sec. 4.3, Table 2",
+   "printed": ".63",
+   "value": 0.63,
+   "rounding": {
+    "decimals": 2
+   },
+   "source_file": "output/study2c/decision.json",
+   "key": "max of H3.worlds[*].R_faithful",
+   "compute": {
+    "max": {
+     "pluck": [
+      {
+       "get": [
+        "hypotheses",
+        "H3",
+        "worlds"
+       ]
+      },
+      "R_faithful"
+     ]
+    }
+   },
+   "script": "scripts/study2c_decide.py",
+   "source_sha256": "c6ad4fefdeb97d467de2faeb5ede7ae1dc2bef38ea1fa4c1a5c79e77767f434a",
+   "script_sha256": "45421ec69a867c36c3a3eae4a061d7b0ff1957a9c0df3e6484a843c587ecf685"
+  },
+  {
+   "id": "t2.H3.worlds",
+   "where": "Sec. 4.3, Table 2",
+   "printed": "3",
+   "value": 3.0,
+   "rounding": {
+    "decimals": 0
+   },
+   "source_file": "output/study2c/decision.json",
+   "key": "len(H3.worlds)",
+   "compute": {
+    "len": {
+     "get": [
+      "hypotheses",
+      "H3",
+      "worlds"
+     ]
+    }
+   },
+   "script": "scripts/study2c_decide.py",
+   "source_sha256": "c6ad4fefdeb97d467de2faeb5ede7ae1dc2bef38ea1fa4c1a5c79e77767f434a",
+   "script_sha256": "45421ec69a867c36c3a3eae4a061d7b0ff1957a9c0df3e6484a843c587ecf685"
+  },
+  {
+   "id": "t2.H4.passing",
+   "where": "Sec. 4.3, Table 2",
+   "printed": "3",
+   "value": 3.0,
+   "rounding": {
+    "decimals": 0
+   },
+   "source_file": "output/study2c/decision.json",
+   "key": "count of H4.worlds[*].passes == true",
+   "compute": {
+    "count_true": {
+     "pluck": [
+      {
+       "get": [
+        "hypotheses",
+        "H4",
+        "worlds"
+       ]
+      },
+      "passes"
+     ]
+    }
+   },
+   "script": "scripts/study2c_decide.py",
+   "source_sha256": "c6ad4fefdeb97d467de2faeb5ede7ae1dc2bef38ea1fa4c1a5c79e77767f434a",
+   "script_sha256": "45421ec69a867c36c3a3eae4a061d7b0ff1957a9c0df3e6484a843c587ecf685"
+  },
+  {
+   "id": "t2.H4.total",
+   "where": "Sec. 4.3, Table 2",
+   "printed": "3",
+   "value": 3.0,
+   "rounding": {
+    "decimals": 0
+   },
+   "source_file": "output/study2c/decision.json",
+   "key": "len(H4.worlds)",
+   "compute": {
+    "len": {
+     "get": [
+      "hypotheses",
+      "H4",
+      "worlds"
+     ]
+    }
+   },
+   "script": "scripts/study2c_decide.py",
+   "source_sha256": "c6ad4fefdeb97d467de2faeb5ede7ae1dc2bef38ea1fa4c1a5c79e77767f434a",
+   "script_sha256": "45421ec69a867c36c3a3eae4a061d7b0ff1957a9c0df3e6484a843c587ecf685"
+  },
+  {
+   "id": "t2.H5.passing",
+   "where": "Sec. 4.3, Table 2",
+   "printed": "5",
+   "value": 5.0,
+   "rounding": {
+    "decimals": 0
+   },
+   "source_file": "output/study2c/decision.json",
+   "key": "count of H5.worlds[*].passes == true",
+   "compute": {
+    "count_true": {
+     "pluck": [
+      {
+       "get": [
+        "hypotheses",
+        "H5",
+        "worlds"
+       ]
+      },
+      "passes"
+     ]
+    }
+   },
+   "script": "scripts/study2c_decide.py",
+   "source_sha256": "c6ad4fefdeb97d467de2faeb5ede7ae1dc2bef38ea1fa4c1a5c79e77767f434a",
+   "script_sha256": "45421ec69a867c36c3a3eae4a061d7b0ff1957a9c0df3e6484a843c587ecf685"
+  },
+  {
+   "id": "t2.H5.total",
+   "where": "Sec. 4.3, Table 2",
+   "printed": "6",
+   "value": 6.0,
+   "rounding": {
+    "decimals": 0
+   },
+   "source_file": "output/study2c/decision.json",
+   "key": "len(H5.worlds)",
+   "compute": {
+    "len": {
+     "get": [
+      "hypotheses",
+      "H5",
+      "worlds"
+     ]
+    }
+   },
+   "script": "scripts/study2c_decide.py",
+   "source_sha256": "c6ad4fefdeb97d467de2faeb5ede7ae1dc2bef38ea1fa4c1a5c79e77767f434a",
+   "script_sha256": "45421ec69a867c36c3a3eae4a061d7b0ff1957a9c0df3e6484a843c587ecf685"
+  },
+  {
+   "id": "4.4.images",
+   "where": "Sec. 4.4",
+   "printed": "29,000",
+   "value": 29000.0,
+   "rounding": {
+    "decimals": 0
+   },
+   "source_file": "output/study3/results.json",
+   "key": "n_images_used",
+   "compute": {
+    "get": [
+     "n_images_used"
+    ]
+   },
+   "script": "scripts/study3_run.py",
+   "source_sha256": "131e4dd94a8c2e1647b6b2e17910122b18a150003d60d6f8ed4595b81269f3e3",
+   "script_sha256": "bf07aab3aa9fd3c800e564154064d2d9bd4c1aa6f41ad1909d84ba21c41698f4"
+  },
+  {
+   "id": "4.4.captions_per_image",
+   "where": "Sec. 4.4",
+   "printed": "5",
+   "value": 5.0,
+   "rounding": {
+    "decimals": 0
+   },
+   "source_file": "output/study3/results.json",
+   "key": "captions_per_image",
+   "compute": {
+    "get": [
+     "captions_per_image"
+    ]
+   },
+   "script": "scripts/study3_run.py",
+   "source_sha256": "131e4dd94a8c2e1647b6b2e17910122b18a150003d60d6f8ed4595b81269f3e3",
+   "script_sha256": "bf07aab3aa9fd3c800e564154064d2d9bd4c1aa6f41ad1909d84ba21c41698f4"
+  },
+  {
+   "id": "4.4.captions",
+   "where": "Sec. 4.4",
+   "printed": "145,000",
+   "value": 145000.0,
+   "rounding": {
+    "decimals": 0
+   },
+   "source_file": "output/study3/results.json",
+   "key": "n_captions",
+   "compute": {
+    "get": [
+     "n_captions"
+    ]
+   },
+   "script": "scripts/study3_run.py",
+   "source_sha256": "131e4dd94a8c2e1647b6b2e17910122b18a150003d60d6f8ed4595b81269f3e3",
+   "script_sha256": "bf07aab3aa9fd3c800e564154064d2d9bd4c1aa6f41ad1909d84ba21c41698f4"
+  },
+  {
+   "id": "4.4.tau_low",
+   "where": "Sec. 4.4",
+   "printed": ".6",
+   "value": 0.6,
+   "rounding": {
+    "decimals": 1
+   },
+   "source_file": "output/study3/results.json",
+   "key": "taus[0]",
+   "compute": {
+    "get": [
+     "taus",
+     0
+    ]
+   },
+   "script": "scripts/study3_run.py",
+   "source_sha256": "131e4dd94a8c2e1647b6b2e17910122b18a150003d60d6f8ed4595b81269f3e3",
+   "script_sha256": "bf07aab3aa9fd3c800e564154064d2d9bd4c1aa6f41ad1909d84ba21c41698f4"
+  },
+  {
+   "id": "4.4.eigengap_k32",
+   "where": "Sec. 4.4",
+   "printed": "3.1e-5",
+   "value": 3.1e-05,
+   "rounding": {
+    "sig": 2
+   },
+   "source_file": "output/study3/results.json",
+   "key": "per_tau['0.6'].literal.relative_eigengap['32']",
+   "compute": {
+    "get": [
+     "per_tau",
+     "0.6",
+     "literal",
+     "relative_eigengap",
+     "32"
+    ]
+   },
+   "script": "scripts/study3_run.py",
+   "source_sha256": "131e4dd94a8c2e1647b6b2e17910122b18a150003d60d6f8ed4595b81269f3e3",
+   "script_sha256": "bf07aab3aa9fd3c800e564154064d2d9bd4c1aa6f41ad1909d84ba21c41698f4"
+  },
+  {
+   "id": "4.4.tau_split_from",
+   "where": "Sec. 4.4",
+   "printed": ".7",
+   "value": 0.7,
+   "rounding": {
+    "decimals": 1
+   },
+   "source_file": "output/study3/results.json",
+   "key": "taus[1]",
+   "compute": {
+    "get": [
+     "taus",
+     1
+    ]
+   },
+   "script": "scripts/study3_run.py",
+   "source_sha256": "131e4dd94a8c2e1647b6b2e17910122b18a150003d60d6f8ed4595b81269f3e3",
+   "script_sha256": "bf07aab3aa9fd3c800e564154064d2d9bd4c1aa6f41ad1909d84ba21c41698f4"
+  },
+  {
+   "id": "4.4.tau_split_to",
+   "where": "Sec. 4.4",
+   "printed": ".9",
+   "value": 0.9,
+   "rounding": {
+    "decimals": 1
+   },
+   "source_file": "output/study3/results.json",
+   "key": "taus[3]",
+   "compute": {
+    "get": [
+     "taus",
+     3
+    ]
+   },
+   "script": "scripts/study3_run.py",
+   "source_sha256": "131e4dd94a8c2e1647b6b2e17910122b18a150003d60d6f8ed4595b81269f3e3",
+   "script_sha256": "bf07aab3aa9fd3c800e564154064d2d9bd4c1aa6f41ad1909d84ba21c41698f4"
+  },
+  {
+   "id": "4.4.split_half_R_k32",
+   "where": "Sec. 4.4",
+   "printed": ".04",
+   "value": 0.04,
+   "rounding": {
+    "decimals": 2
+   },
+   "source_file": "output/study7/results.json",
+   "key": "mean over the three maps of median(maps.<map>.split_half_R['32'])",
+   "compute": {
+    "mean": {
+     "list": [
+      {
+       "median": {
+        "get": [
+         "maps",
+         "tfidf_svd",
+         "split_half_R",
+         "32"
+        ]
+       }
+      },
+      {
+       "median": {
+        "get": [
+         "maps",
+         "bert_mean",
+         "split_half_R",
+         "32"
+        ]
+       }
+      },
+      {
+       "median": {
+        "get": [
+         "maps",
+         "jepa_cls",
+         "split_half_R",
+         "32"
+        ]
+       }
+      }
+     ]
+    }
+   },
+   "script": "scripts/study7_run.py",
+   "note": "Article: 'around .04' (medians .040, .045, .044).",
+   "source_sha256": "ca1c29e240c24abae7d38bf86f3c54514f58f1e97cd70453447778f28eff31d4",
+   "script_sha256": "41b6686ec6bd786c90c73f1a98b9d04dad57cf25ef1b3365834b5cc96ebf0618"
+  },
+  {
+   "id": "4.4.null_R_k32",
+   "where": "Sec. 4.4",
+   "printed": ".71",
+   "value": 0.71,
+   "rounding": {
+    "abs": 0.01
+   },
+   "source_file": "output/study7/results.json",
+   "key": "mean over the three maps of median(maps.<map>.split_half_R_null['32'])",
+   "compute": {
+    "mean": {
+     "list": [
+      {
+       "median": {
+        "get": [
+         "maps",
+         "tfidf_svd",
+         "split_half_R_null",
+         "32"
+        ]
+       }
+      },
+      {
+       "median": {
+        "get": [
+         "maps",
+         "bert_mean",
+         "split_half_R_null",
+         "32"
+        ]
+       }
+      },
+      {
+       "median": {
+        "get": [
+         "maps",
+         "jepa_cls",
+         "split_half_R_null",
+         "32"
+        ]
+       }
+      }
+     ]
+    }
+   },
+   "script": "scripts/study7_run.py",
+   "note": "Article: 'about .71' (medians .717, .709, .725; mean .717).",
+   "source_sha256": "ca1c29e240c24abae7d38bf86f3c54514f58f1e97cd70453447778f28eff31d4",
+   "script_sha256": "41b6686ec6bd786c90c73f1a98b9d04dad57cf25ef1b3365834b5cc96ebf0618"
+  },
+  {
+   "id": "4.4.cross_R.TF-IDF-BERT",
+   "where": "Sec. 4.4, Table 3",
+   "printed": ".437",
+   "value": 0.437,
+   "rounding": {
+    "decimals": 3
+   },
+   "source_file": "output/study7/results.json",
+   "key": "cross_map['32'].R.tfidf_svd.bert_mean",
+   "compute": {
+    "get": [
+     "cross_map",
+     "32",
+     "R",
+     "tfidf_svd",
+     "bert_mean"
+    ]
+   },
+   "script": "scripts/study7_run.py",
+   "source_sha256": "ca1c29e240c24abae7d38bf86f3c54514f58f1e97cd70453447778f28eff31d4",
+   "script_sha256": "41b6686ec6bd786c90c73f1a98b9d04dad57cf25ef1b3365834b5cc96ebf0618"
+  },
+  {
+   "id": "4.4.chance.TF-IDF-BERT",
+   "where": "Sec. 4.4, Table 3",
+   "printed": ".972",
+   "value": 0.972,
+   "rounding": {
+    "decimals": 3
+   },
+   "source_file": "output/study7/results.json",
+   "key": "mean of cross_map['32'].chance_permuted_images.tfidf_svd and .bert_mean",
+   "compute": {
+    "mean": {
+     "list": [
+      {
+       "get": [
+        "cross_map",
+        "32",
+        "chance_permuted_images",
+        "tfidf_svd"
+       ]
+      },
+      {
+       "get": [
+        "cross_map",
+        "32",
+        "chance_permuted_images",
+        "bert_mean"
+       ]
+      }
+     ]
+    }
+   },
+   "script": "scripts/study7_run.py",
+   "source_sha256": "ca1c29e240c24abae7d38bf86f3c54514f58f1e97cd70453447778f28eff31d4",
+   "script_sha256": "41b6686ec6bd786c90c73f1a98b9d04dad57cf25ef1b3365834b5cc96ebf0618"
+  },
+  {
+   "id": "4.4.cross_R.TF-IDF-JEPA",
+   "where": "Sec. 4.4, Table 3",
+   "printed": ".376",
+   "value": 0.376,
+   "rounding": {
+    "decimals": 3
+   },
+   "source_file": "output/study7/results.json",
+   "key": "cross_map['32'].R.tfidf_svd.jepa_cls",
+   "compute": {
+    "get": [
+     "cross_map",
+     "32",
+     "R",
+     "tfidf_svd",
+     "jepa_cls"
+    ]
+   },
+   "script": "scripts/study7_run.py",
+   "source_sha256": "ca1c29e240c24abae7d38bf86f3c54514f58f1e97cd70453447778f28eff31d4",
+   "script_sha256": "41b6686ec6bd786c90c73f1a98b9d04dad57cf25ef1b3365834b5cc96ebf0618"
+  },
+  {
+   "id": "4.4.chance.TF-IDF-JEPA",
+   "where": "Sec. 4.4, Table 3",
+   "printed": ".972",
+   "value": 0.972,
+   "rounding": {
+    "decimals": 3
+   },
+   "source_file": "output/study7/results.json",
+   "key": "mean of cross_map['32'].chance_permuted_images.tfidf_svd and .jepa_cls",
+   "compute": {
+    "mean": {
+     "list": [
+      {
+       "get": [
+        "cross_map",
+        "32",
+        "chance_permuted_images",
+        "tfidf_svd"
+       ]
+      },
+      {
+       "get": [
+        "cross_map",
+        "32",
+        "chance_permuted_images",
+        "jepa_cls"
+       ]
+      }
+     ]
+    }
+   },
+   "script": "scripts/study7_run.py",
+   "source_sha256": "ca1c29e240c24abae7d38bf86f3c54514f58f1e97cd70453447778f28eff31d4",
+   "script_sha256": "41b6686ec6bd786c90c73f1a98b9d04dad57cf25ef1b3365834b5cc96ebf0618"
+  },
+  {
+   "id": "4.4.cross_R.BERT-JEPA",
+   "where": "Sec. 4.4, Table 3",
+   "printed": ".224",
+   "value": 0.224,
+   "rounding": {
+    "decimals": 3
+   },
+   "source_file": "output/study7/results.json",
+   "key": "cross_map['32'].R.bert_mean.jepa_cls",
+   "compute": {
+    "get": [
+     "cross_map",
+     "32",
+     "R",
+     "bert_mean",
+     "jepa_cls"
+    ]
+   },
+   "script": "scripts/study7_run.py",
+   "source_sha256": "ca1c29e240c24abae7d38bf86f3c54514f58f1e97cd70453447778f28eff31d4",
+   "script_sha256": "41b6686ec6bd786c90c73f1a98b9d04dad57cf25ef1b3365834b5cc96ebf0618"
+  },
+  {
+   "id": "4.4.chance.BERT-JEPA",
+   "where": "Sec. 4.4, Table 3",
+   "printed": ".972",
+   "value": 0.972,
+   "rounding": {
+    "decimals": 3
+   },
+   "source_file": "output/study7/results.json",
+   "key": "mean of cross_map['32'].chance_permuted_images.bert_mean and .jepa_cls",
+   "compute": {
+    "mean": {
+     "list": [
+      {
+       "get": [
+        "cross_map",
+        "32",
+        "chance_permuted_images",
+        "bert_mean"
+       ]
+      },
+      {
+       "get": [
+        "cross_map",
+        "32",
+        "chance_permuted_images",
+        "jepa_cls"
+       ]
+      }
+     ]
+    }
+   },
+   "script": "scripts/study7_run.py",
+   "source_sha256": "ca1c29e240c24abae7d38bf86f3c54514f58f1e97cd70453447778f28eff31d4",
+   "script_sha256": "41b6686ec6bd786c90c73f1a98b9d04dad57cf25ef1b3365834b5cc96ebf0618"
+  },
+  {
+   "id": "4.4.R_range_low",
+   "where": "Sec. 4.4",
+   "printed": ".224",
+   "value": 0.224,
+   "rounding": {
+    "decimals": 3
+   },
+   "source_file": "output/study7/results.json",
+   "key": "min of cross_map['32'].R over the three pairs",
+   "compute": {
+    "min": {
+     "list": [
+      {
+       "get": [
+        "cross_map",
+        "32",
+        "R",
+        "tfidf_svd",
+        "bert_mean"
+       ]
+      },
+      {
+       "get": [
+        "cross_map",
+        "32",
+        "R",
+        "tfidf_svd",
+        "jepa_cls"
+       ]
+      },
+      {
+       "get": [
+        "cross_map",
+        "32",
+        "R",
+        "bert_mean",
+        "jepa_cls"
+       ]
+      }
+     ]
+    }
+   },
+   "script": "scripts/study7_run.py",
+   "source_sha256": "ca1c29e240c24abae7d38bf86f3c54514f58f1e97cd70453447778f28eff31d4",
+   "script_sha256": "41b6686ec6bd786c90c73f1a98b9d04dad57cf25ef1b3365834b5cc96ebf0618"
+  },
+  {
+   "id": "4.4.R_range_high",
+   "where": "Sec. 4.4",
+   "printed": ".437",
+   "value": 0.437,
+   "rounding": {
+    "decimals": 3
+   },
+   "source_file": "output/study7/results.json",
+   "key": "max of cross_map['32'].R over the three pairs",
+   "compute": {
+    "max": {
+     "list": [
+      {
+       "get": [
+        "cross_map",
+        "32",
+        "R",
+        "tfidf_svd",
+        "bert_mean"
+       ]
+      },
+      {
+       "get": [
+        "cross_map",
+        "32",
+        "R",
+        "tfidf_svd",
+        "jepa_cls"
+       ]
+      },
+      {
+       "get": [
+        "cross_map",
+        "32",
+        "R",
+        "bert_mean",
+        "jepa_cls"
+       ]
+      }
+     ]
+    }
+   },
+   "script": "scripts/study7_run.py",
+   "source_sha256": "ca1c29e240c24abae7d38bf86f3c54514f58f1e97cd70453447778f28eff31d4",
+   "script_sha256": "41b6686ec6bd786c90c73f1a98b9d04dad57cf25ef1b3365834b5cc96ebf0618"
+  },
+  {
+   "id": "4.4.chance",
+   "where": "Sec. 4.4",
+   "printed": ".972",
+   "value": 0.972,
+   "rounding": {
+    "decimals": 3
+   },
+   "source_file": "output/study7/results.json",
+   "key": "mean of cross_map['32'].chance_permuted_images",
+   "compute": {
+    "mean": {
+     "list": [
+      {
+       "get": [
+        "cross_map",
+        "32",
+        "chance_permuted_images",
+        "tfidf_svd"
+       ]
+      },
+      {
+       "get": [
+        "cross_map",
+        "32",
+        "chance_permuted_images",
+        "bert_mean"
+       ]
+      },
+      {
+       "get": [
+        "cross_map",
+        "32",
+        "chance_permuted_images",
+        "jepa_cls"
+       ]
+      }
+     ]
+    }
+   },
+   "script": "scripts/study7_run.py",
+   "source_sha256": "ca1c29e240c24abae7d38bf86f3c54514f58f1e97cd70453447778f28eff31d4",
+   "script_sha256": "41b6686ec6bd786c90c73f1a98b9d04dad57cf25ef1b3365834b5cc96ebf0618"
+  },
+  {
+   "id": "4.4.pairs_dependent_k32",
+   "where": "Sec. 4.4",
+   "printed": "3",
+   "value": 3.0,
+   "rounding": {
+    "decimals": 0
+   },
+   "source_file": "output/study7/results.json",
+   "key": "count of cross_map['32'].C4.pairs labelled encoder-dependent",
+   "compute": {
+    "count_eq": [
+     {
+      "values": {
+       "get": [
+        "cross_map",
+        "32",
+        "C4",
+        "pairs"
+       ]
+      }
+     },
+     "encoder-dependent"
+    ]
+   },
+   "script": "scripts/study7_run.py",
+   "source_sha256": "ca1c29e240c24abae7d38bf86f3c54514f58f1e97cd70453447778f28eff31d4",
+   "script_sha256": "41b6686ec6bd786c90c73f1a98b9d04dad57cf25ef1b3365834b5cc96ebf0618"
+  },
+  {
+   "id": "4.4.pairs_dependent_k128",
+   "where": "Sec. 4.4",
+   "printed": "3",
+   "value": 3.0,
+   "rounding": {
+    "decimals": 0
+   },
+   "source_file": "output/study7/results.json",
+   "key": "count of cross_map['128'].C4.pairs labelled encoder-dependent",
+   "compute": {
+    "count_eq": [
+     {
+      "values": {
+       "get": [
+        "cross_map",
+        "128",
+        "C4",
+        "pairs"
+       ]
+      }
+     },
+     "encoder-dependent"
+    ]
+   },
+   "script": "scripts/study7_run.py",
+   "source_sha256": "ca1c29e240c24abae7d38bf86f3c54514f58f1e97cd70453447778f28eff31d4",
+   "script_sha256": "41b6686ec6bd786c90c73f1a98b9d04dad57cf25ef1b3365834b5cc96ebf0618"
+  },
+  {
+   "id": "4.2.images_50M",
+   "where": "Sec. 4.4 (evaluated paper)",
+   "printed": "50,000,000",
+   "value": 50000000.0,
+   "rounding": {
+    "decimals": 0
+   },
+   "source_file": "data/study5_paper_numbers.json",
+   "key": "inputs.images_50M.printed",
+   "compute": {
+    "suffix_num": {
+     "get": [
+      "inputs",
+      "images_50M",
+      "printed"
+     ]
+    }
+   },
+   "script": null,
+   "source_sha256": "f4d641ad06de0b6f85eac0fb920eacd2a38bd5a1aa8b2c8897db7576319b462b",
+   "script_sha256": null
+  },
+  {
+   "id": "t4.JEPA.s0.R1",
+   "where": "Sec. 4.5, Table 4",
+   "printed": "25.4",
+   "value": 25.4,
+   "rounding": {
+    "decimals": 1
+   },
+   "source_file": "output/study4/decision.json",
+   "key": "100 x runs[0].primary_R@1",
+   "compute": {
+    "mul": [
+     {
+      "get": [
+       "runs",
+       0,
+       "primary_R@1"
+      ]
+     },
+     100
+    ]
+   },
+   "script": "scripts/study4_decide.py",
+   "source_sha256": "5bea2b629201178b0aff93c1195a4640c8a474ea0c2ba59cb20422c7ca0b5611",
+   "script_sha256": "6e72b733fe48e744c88e8dcfb08dc4709269fba6e4d96e71641bb75fe5ea6214"
+  },
+  {
+   "id": "t4.JEPA.s0.mknn",
+   "where": "Sec. 4.5, Table 4",
+   "printed": ".229",
+   "value": 0.229,
+   "rounding": {
+    "decimals": 3
+   },
+   "source_file": "output/study4/decision.json",
+   "key": "runs[0].primary_mknn",
+   "compute": {
+    "get": [
+     "runs",
+     0,
+     "primary_mknn"
+    ]
+   },
+   "script": "scripts/study4_decide.py",
+   "source_sha256": "5bea2b629201178b0aff93c1195a4640c8a474ea0c2ba59cb20422c7ca0b5611",
+   "script_sha256": "6e72b733fe48e744c88e8dcfb08dc4709269fba6e4d96e71641bb75fe5ea6214"
+  },
+  {
+   "id": "t4.JEPA.s1.R1",
+   "where": "Sec. 4.5, Table 4",
+   "printed": "24.6",
+   "value": 24.6,
+   "rounding": {
+    "decimals": 1
+   },
+   "source_file": "output/study4/decision.json",
+   "key": "100 x runs[1].primary_R@1",
+   "compute": {
+    "mul": [
+     {
+      "get": [
+       "runs",
+       1,
+       "primary_R@1"
+      ]
+     },
+     100
+    ]
+   },
+   "script": "scripts/study4_decide.py",
+   "source_sha256": "5bea2b629201178b0aff93c1195a4640c8a474ea0c2ba59cb20422c7ca0b5611",
+   "script_sha256": "6e72b733fe48e744c88e8dcfb08dc4709269fba6e4d96e71641bb75fe5ea6214"
+  },
+  {
+   "id": "t4.JEPA.s1.mknn",
+   "where": "Sec. 4.5, Table 4",
+   "printed": ".234",
+   "value": 0.234,
+   "rounding": {
+    "decimals": 3
+   },
+   "source_file": "output/study4/decision.json",
+   "key": "runs[1].primary_mknn",
+   "compute": {
+    "get": [
+     "runs",
+     1,
+     "primary_mknn"
+    ]
+   },
+   "script": "scripts/study4_decide.py",
+   "source_sha256": "5bea2b629201178b0aff93c1195a4640c8a474ea0c2ba59cb20422c7ca0b5611",
+   "script_sha256": "6e72b733fe48e744c88e8dcfb08dc4709269fba6e4d96e71641bb75fe5ea6214"
+  },
+  {
+   "id": "t4.JEPA.s2.R1",
+   "where": "Sec. 4.5, Table 4",
+   "printed": "25.5",
+   "value": 25.5,
+   "rounding": {
+    "decimals": 1
+   },
+   "source_file": "output/study4/decision.json",
+   "key": "100 x runs[2].primary_R@1",
+   "compute": {
+    "mul": [
+     {
+      "get": [
+       "runs",
+       2,
+       "primary_R@1"
+      ]
+     },
+     100
+    ]
+   },
+   "script": "scripts/study4_decide.py",
+   "source_sha256": "5bea2b629201178b0aff93c1195a4640c8a474ea0c2ba59cb20422c7ca0b5611",
+   "script_sha256": "6e72b733fe48e744c88e8dcfb08dc4709269fba6e4d96e71641bb75fe5ea6214"
+  },
+  {
+   "id": "t4.JEPA.s2.mknn",
+   "where": "Sec. 4.5, Table 4",
+   "printed": ".231",
+   "value": 0.231,
+   "rounding": {
+    "decimals": 3
+   },
+   "source_file": "output/study4/decision.json",
+   "key": "runs[2].primary_mknn",
+   "compute": {
+    "get": [
+     "runs",
+     2,
+     "primary_mknn"
+    ]
+   },
+   "script": "scripts/study4_decide.py",
+   "source_sha256": "5bea2b629201178b0aff93c1195a4640c8a474ea0c2ba59cb20422c7ca0b5611",
+   "script_sha256": "6e72b733fe48e744c88e8dcfb08dc4709269fba6e4d96e71641bb75fe5ea6214"
+  },
+  {
+   "id": "t4.SEP.s0.R1",
+   "where": "Sec. 4.5, Table 4",
+   "printed": "22.4",
+   "value": 22.4,
+   "rounding": {
+    "decimals": 1
+   },
+   "source_file": "output/study4/decision.json",
+   "key": "100 x runs[3].primary_R@1",
+   "compute": {
+    "mul": [
+     {
+      "get": [
+       "runs",
+       3,
+       "primary_R@1"
+      ]
+     },
+     100
+    ]
+   },
+   "script": "scripts/study4_decide.py",
+   "source_sha256": "5bea2b629201178b0aff93c1195a4640c8a474ea0c2ba59cb20422c7ca0b5611",
+   "script_sha256": "6e72b733fe48e744c88e8dcfb08dc4709269fba6e4d96e71641bb75fe5ea6214"
+  },
+  {
+   "id": "t4.SEP.s0.mknn",
+   "where": "Sec. 4.5, Table 4",
+   "printed": ".186",
+   "value": 0.186,
+   "rounding": {
+    "decimals": 3
+   },
+   "source_file": "output/study4/decision.json",
+   "key": "runs[3].primary_mknn",
+   "compute": {
+    "get": [
+     "runs",
+     3,
+     "primary_mknn"
+    ]
+   },
+   "script": "scripts/study4_decide.py",
+   "source_sha256": "5bea2b629201178b0aff93c1195a4640c8a474ea0c2ba59cb20422c7ca0b5611",
+   "script_sha256": "6e72b733fe48e744c88e8dcfb08dc4709269fba6e4d96e71641bb75fe5ea6214"
+  },
+  {
+   "id": "t4.SEP.s1.R1",
+   "where": "Sec. 4.5, Table 4",
+   "printed": "20.9",
+   "value": 20.9,
+   "rounding": {
+    "decimals": 1
+   },
+   "source_file": "output/study4/decision.json",
+   "key": "100 x runs[4].primary_R@1",
+   "compute": {
+    "mul": [
+     {
+      "get": [
+       "runs",
+       4,
+       "primary_R@1"
+      ]
+     },
+     100
+    ]
+   },
+   "script": "scripts/study4_decide.py",
+   "source_sha256": "5bea2b629201178b0aff93c1195a4640c8a474ea0c2ba59cb20422c7ca0b5611",
+   "script_sha256": "6e72b733fe48e744c88e8dcfb08dc4709269fba6e4d96e71641bb75fe5ea6214"
+  },
+  {
+   "id": "t4.SEP.s1.mknn",
+   "where": "Sec. 4.5, Table 4",
+   "printed": ".167",
+   "value": 0.167,
+   "rounding": {
+    "decimals": 3
+   },
+   "source_file": "output/study4/decision.json",
+   "key": "runs[4].primary_mknn",
+   "compute": {
+    "get": [
+     "runs",
+     4,
+     "primary_mknn"
+    ]
+   },
+   "script": "scripts/study4_decide.py",
+   "source_sha256": "5bea2b629201178b0aff93c1195a4640c8a474ea0c2ba59cb20422c7ca0b5611",
+   "script_sha256": "6e72b733fe48e744c88e8dcfb08dc4709269fba6e4d96e71641bb75fe5ea6214"
+  },
+  {
+   "id": "t4.SEP.s2.R1",
+   "where": "Sec. 4.5, Table 4",
+   "printed": "22.8",
+   "value": 22.8,
+   "rounding": {
+    "decimals": 1
+   },
+   "source_file": "output/study4/decision.json",
+   "key": "100 x runs[5].primary_R@1",
+   "compute": {
+    "mul": [
+     {
+      "get": [
+       "runs",
+       5,
+       "primary_R@1"
+      ]
+     },
+     100
+    ]
+   },
+   "script": "scripts/study4_decide.py",
+   "source_sha256": "5bea2b629201178b0aff93c1195a4640c8a474ea0c2ba59cb20422c7ca0b5611",
+   "script_sha256": "6e72b733fe48e744c88e8dcfb08dc4709269fba6e4d96e71641bb75fe5ea6214"
+  },
+  {
+   "id": "t4.SEP.s2.mknn",
+   "where": "Sec. 4.5, Table 4",
+   "printed": ".174",
+   "value": 0.174,
+   "rounding": {
+    "decimals": 3
+   },
+   "source_file": "output/study4/decision.json",
+   "key": "runs[5].primary_mknn",
+   "compute": {
+    "get": [
+     "runs",
+     5,
+     "primary_mknn"
+    ]
+   },
+   "script": "scripts/study4_decide.py",
+   "source_sha256": "5bea2b629201178b0aff93c1195a4640c8a474ea0c2ba59cb20422c7ca0b5611",
+   "script_sha256": "6e72b733fe48e744c88e8dcfb08dc4709269fba6e4d96e71641bb75fe5ea6214"
+  },
+  {
+   "id": "t4.pooled.s0.R1",
+   "where": "Sec. 4.5, Table 4",
+   "printed": "14.9",
+   "value": 14.9,
+   "rounding": {
+    "decimals": 1
+   },
+   "source_file": "output/study4/decision.json",
+   "key": "100 x runs[3].pooled_R@1",
+   "compute": {
+    "mul": [
+     {
+      "get": [
+       "runs",
+       3,
+       "pooled_R@1"
+      ]
+     },
+     100
+    ]
+   },
+   "script": "scripts/study4_decide.py",
+   "source_sha256": "5bea2b629201178b0aff93c1195a4640c8a474ea0c2ba59cb20422c7ca0b5611",
+   "script_sha256": "6e72b733fe48e744c88e8dcfb08dc4709269fba6e4d96e71641bb75fe5ea6214"
+  },
+  {
+   "id": "t4.pooled.s1.R1",
+   "where": "Sec. 4.5, Table 4",
+   "printed": "13.0",
+   "value": 13.0,
+   "rounding": {
+    "decimals": 1
+   },
+   "source_file": "output/study4/decision.json",
+   "key": "100 x runs[4].pooled_R@1",
+   "compute": {
+    "mul": [
+     {
+      "get": [
+       "runs",
+       4,
+       "pooled_R@1"
+      ]
+     },
+     100
+    ]
+   },
+   "script": "scripts/study4_decide.py",
+   "source_sha256": "5bea2b629201178b0aff93c1195a4640c8a474ea0c2ba59cb20422c7ca0b5611",
+   "script_sha256": "6e72b733fe48e744c88e8dcfb08dc4709269fba6e4d96e71641bb75fe5ea6214"
+  },
+  {
+   "id": "t4.pooled.s2.R1",
+   "where": "Sec. 4.5, Table 4",
+   "printed": "13.9",
+   "value": 13.9,
+   "rounding": {
+    "decimals": 1
+   },
+   "source_file": "output/study4/decision.json",
+   "key": "100 x runs[5].pooled_R@1",
+   "compute": {
+    "mul": [
+     {
+      "get": [
+       "runs",
+       5,
+       "pooled_R@1"
+      ]
+     },
+     100
+    ]
+   },
+   "script": "scripts/study4_decide.py",
+   "source_sha256": "5bea2b629201178b0aff93c1195a4640c8a474ea0c2ba59cb20422c7ca0b5611",
+   "script_sha256": "6e72b733fe48e744c88e8dcfb08dc4709269fba6e4d96e71641bb75fe5ea6214"
+  },
+  {
+   "id": "t4.pooled.s0.mknn",
+   "where": "Sec. 4.5, Table 4",
+   "printed": ".133",
+   "value": 0.133,
+   "rounding": {
+    "decimals": 3
+   },
+   "source_file": "output/study4/decision.json",
+   "key": "runs[3].pooled_mknn",
+   "compute": {
+    "get": [
+     "runs",
+     3,
+     "pooled_mknn"
+    ]
+   },
+   "script": "scripts/study4_decide.py",
+   "source_sha256": "5bea2b629201178b0aff93c1195a4640c8a474ea0c2ba59cb20422c7ca0b5611",
+   "script_sha256": "6e72b733fe48e744c88e8dcfb08dc4709269fba6e4d96e71641bb75fe5ea6214"
+  },
+  {
+   "id": "t4.pooled.s1.mknn",
+   "where": "Sec. 4.5, Table 4",
+   "printed": ".133",
+   "value": 0.133,
+   "rounding": {
+    "decimals": 3
+   },
+   "source_file": "output/study4/decision.json",
+   "key": "runs[4].pooled_mknn",
+   "compute": {
+    "get": [
+     "runs",
+     4,
+     "pooled_mknn"
+    ]
+   },
+   "script": "scripts/study4_decide.py",
+   "source_sha256": "5bea2b629201178b0aff93c1195a4640c8a474ea0c2ba59cb20422c7ca0b5611",
+   "script_sha256": "6e72b733fe48e744c88e8dcfb08dc4709269fba6e4d96e71641bb75fe5ea6214"
+  },
+  {
+   "id": "t4.pooled.s2.mknn",
+   "where": "Sec. 4.5, Table 4",
+   "printed": ".135",
+   "value": 0.135,
+   "rounding": {
+    "decimals": 3
+   },
+   "source_file": "output/study4/decision.json",
+   "key": "runs[5].pooled_mknn",
+   "compute": {
+    "get": [
+     "runs",
+     5,
+     "pooled_mknn"
+    ]
+   },
+   "script": "scripts/study4_decide.py",
+   "source_sha256": "5bea2b629201178b0aff93c1195a4640c8a474ea0c2ba59cb20422c7ca0b5611",
+   "script_sha256": "6e72b733fe48e744c88e8dcfb08dc4709269fba6e4d96e71641bb75fe5ea6214"
+  },
+  {
+   "id": "t4.note.validation_pairs",
+   "where": "Sec. 4.5, Table 4",
+   "printed": "1,014",
+   "value": 1014.0,
+   "rounding": {
+    "decimals": 0
+   },
+   "source_file": "output/study4/decision.json",
+   "key": "choices text: rotation fitted on the 1,014 validation pairs",
+   "compute": {
+    "regex": [
+     "fitted on the ([\\d,]+) validation pairs",
+     1
+    ]
+   },
+   "script": "scripts/study4_decide.py",
+   "source_sha256": "5bea2b629201178b0aff93c1195a4640c8a474ea0c2ba59cb20422c7ca0b5611",
+   "script_sha256": "6e72b733fe48e744c88e8dcfb08dc4709269fba6e4d96e71641bb75fe5ea6214"
+  },
+  {
+   "id": "4.5.pooled_mean",
+   "where": "Sec. 4.5",
+   "printed": "13.9",
+   "value": 13.9,
+   "rounding": {
+    "decimals": 1
+   },
+   "source_file": "output/study4/decision.json",
+   "key": "100 x mean(runs[ntp].pooled_R@1)",
+   "compute": {
+    "mul": [
+     {
+      "mean": {
+       "pluck": [
+        {
+         "where": [
+          {
+           "get": [
+            "runs"
+           ]
+          },
+          "arm",
+          "ntp"
+         ]
+        },
+        "pooled_R@1"
+       ]
+      }
+     },
+     100
+    ]
+   },
+   "script": "scripts/study4_decide.py",
+   "source_sha256": "5bea2b629201178b0aff93c1195a4640c8a474ea0c2ba59cb20422c7ca0b5611",
+   "script_sha256": "6e72b733fe48e744c88e8dcfb08dc4709269fba6e4d96e71641bb75fe5ea6214"
+  },
+  {
+   "id": "4.5.sep_mean",
+   "where": "Sec. 4.5",
+   "printed": "22.0",
+   "value": 22.0,
+   "rounding": {
+    "decimals": 1
+   },
+   "source_file": "output/study4/decision.json",
+   "key": "100 x mean(runs[ntp].primary_R@1)",
+   "compute": {
+    "mul": [
+     {
+      "mean": {
+       "pluck": [
+        {
+         "where": [
+          {
+           "get": [
+            "runs"
+           ]
+          },
+          "arm",
+          "ntp"
+         ]
+        },
+        "primary_R@1"
+       ]
+      }
+     },
+     100
+    ]
+   },
+   "script": "scripts/study4_decide.py",
+   "source_sha256": "5bea2b629201178b0aff93c1195a4640c8a474ea0c2ba59cb20422c7ca0b5611",
+   "script_sha256": "6e72b733fe48e744c88e8dcfb08dc4709269fba6e4d96e71641bb75fe5ea6214"
+  },
+  {
+   "id": "4.5.jepa_mean",
+   "where": "Sec. 4.5",
+   "printed": "25.2",
+   "value": 25.2,
+   "rounding": {
+    "decimals": 1
+   },
+   "source_file": "output/study4/decision.json",
+   "key": "100 x mean(runs[jepa].primary_R@1)",
+   "compute": {
+    "mul": [
+     {
+      "mean": {
+       "pluck": [
+        {
+         "where": [
+          {
+           "get": [
+            "runs"
+           ]
+          },
+          "arm",
+          "jepa"
+         ]
+        },
+        "primary_R@1"
+       ]
+      }
+     },
+     100
+    ]
+   },
+   "script": "scripts/study4_decide.py",
+   "source_sha256": "5bea2b629201178b0aff93c1195a4640c8a474ea0c2ba59cb20422c7ca0b5611",
+   "script_sha256": "6e72b733fe48e744c88e8dcfb08dc4709269fba6e4d96e71641bb75fe5ea6214"
+  },
+  {
+   "id": "4.5.D",
+   "where": "Sec. 4.5",
+   "printed": "3.13",
+   "value": 3.13,
+   "rounding": {
+    "decimals": 2
+   },
+   "source_file": "output/study4/decision.json",
+   "key": "D_points",
+   "compute": {
+    "get": [
+     "D_points"
+    ]
+   },
+   "script": "scripts/study4_decide.py",
+   "source_sha256": "5bea2b629201178b0aff93c1195a4640c8a474ea0c2ba59cb20422c7ca0b5611",
+   "script_sha256": "6e72b733fe48e744c88e8dcfb08dc4709269fba6e4d96e71641bb75fe5ea6214"
+  },
+  {
+   "id": "4.5.worst_vs_best",
+   "where": "Sec. 4.5",
+   "printed": "1.8",
+   "value": 1.8,
+   "rounding": {
+    "decimals": 1
+   },
+   "source_file": "output/study4/decision.json",
+   "key": "100 x (min JEPA R@1 - max next-token [SEP] R@1)",
+   "compute": {
+    "mul": [
+     {
+      "sub": [
+       {
+        "min": {
+         "pluck": [
+          {
+           "where": [
+            {
+             "get": [
+              "runs"
+             ]
+            },
+            "arm",
+            "jepa"
+           ]
+          },
+          "primary_R@1"
+         ]
+        }
+       },
+       {
+        "max": {
+         "pluck": [
+          {
+           "where": [
+            {
+             "get": [
+              "runs"
+             ]
+            },
+            "arm",
+            "ntp"
+           ]
+          },
+          "primary_R@1"
+         ]
+        }
+       }
+      ]
+     },
+     100
+    ]
+   },
+   "script": "scripts/study4_decide.py",
+   "source_sha256": "5bea2b629201178b0aff93c1195a4640c8a474ea0c2ba59cb20422c7ca0b5611",
+   "script_sha256": "6e72b733fe48e744c88e8dcfb08dc4709269fba6e4d96e71641bb75fe5ea6214"
+  },
+  {
+   "id": "4.5.Gs_low",
+   "where": "Sec. 4.5",
+   "printed": "65",
+   "value": 65.0,
+   "rounding": {
+    "decimals": 0
+   },
+   "source_file": "output/study4/decision.json",
+   "key": "100 x min(G_s)",
+   "compute": {
+    "mul": [
+     {
+      "min": {
+       "get": [
+        "G_s"
+       ]
+      }
+     },
+     100
+    ]
+   },
+   "script": "scripts/study4_decide.py",
+   "source_sha256": "5bea2b629201178b0aff93c1195a4640c8a474ea0c2ba59cb20422c7ca0b5611",
+   "script_sha256": "6e72b733fe48e744c88e8dcfb08dc4709269fba6e4d96e71641bb75fe5ea6214"
+  },
+  {
+   "id": "4.5.Gs_high",
+   "where": "Sec. 4.5",
+   "printed": "79",
+   "value": 79.0,
+   "rounding": {
+    "decimals": 0
+   },
+   "source_file": "output/study4/decision.json",
+   "key": "100 x max(G_s)",
+   "compute": {
+    "mul": [
+     {
+      "max": {
+       "get": [
+        "G_s"
+       ]
+      }
+     },
+     100
+    ]
+   },
+   "script": "scripts/study4_decide.py",
+   "source_sha256": "5bea2b629201178b0aff93c1195a4640c8a474ea0c2ba59cb20422c7ca0b5611",
+   "script_sha256": "6e72b733fe48e744c88e8dcfb08dc4709269fba6e4d96e71641bb75fe5ea6214"
+  },
+  {
+   "id": "4.5.lead_sep_low",
+   "where": "Sec. 4.5",
+   "printed": ".046",
+   "value": 0.046,
+   "rounding": {
+    "decimals": 3
+   },
+   "source_file": "output/study4/decision.json",
+   "key": "min of mknn_slots[*].lead_over_sep",
+   "compute": {
+    "min": {
+     "pluck": [
+      {
+       "get": [
+        "mknn_slots"
+       ]
+      },
+      "lead_over_sep"
+     ]
+    }
+   },
+   "script": "scripts/study4_decide.py",
+   "source_sha256": "5bea2b629201178b0aff93c1195a4640c8a474ea0c2ba59cb20422c7ca0b5611",
+   "script_sha256": "6e72b733fe48e744c88e8dcfb08dc4709269fba6e4d96e71641bb75fe5ea6214"
+  },
+  {
+   "id": "4.5.lead_sep_high",
+   "where": "Sec. 4.5",
+   "printed": ".064",
+   "value": 0.064,
+   "rounding": {
+    "decimals": 3
+   },
+   "source_file": "output/study4/decision.json",
+   "key": "max of mknn_slots[*].lead_over_sep",
+   "compute": {
+    "max": {
+     "pluck": [
+      {
+       "get": [
+        "mknn_slots"
+       ]
+      },
+      "lead_over_sep"
+     ]
+    }
+   },
+   "script": "scripts/study4_decide.py",
+   "source_sha256": "5bea2b629201178b0aff93c1195a4640c8a474ea0c2ba59cb20422c7ca0b5611",
+   "script_sha256": "6e72b733fe48e744c88e8dcfb08dc4709269fba6e4d96e71641bb75fe5ea6214"
+  },
+  {
+   "id": "4.5.lead_pool_low",
+   "where": "Sec. 4.5",
+   "printed": ".096",
+   "value": 0.096,
+   "rounding": {
+    "decimals": 3
+   },
+   "source_file": "output/study4/decision.json",
+   "key": "min of mknn_slots[*].lead_over_pooling",
+   "compute": {
+    "min": {
+     "pluck": [
+      {
+       "get": [
+        "mknn_slots"
+       ]
+      },
+      "lead_over_pooling"
+     ]
+    }
+   },
+   "script": "scripts/study4_decide.py",
+   "source_sha256": "5bea2b629201178b0aff93c1195a4640c8a474ea0c2ba59cb20422c7ca0b5611",
+   "script_sha256": "6e72b733fe48e744c88e8dcfb08dc4709269fba6e4d96e71641bb75fe5ea6214"
+  },
+  {
+   "id": "4.5.lead_pool_high",
+   "where": "Sec. 4.5",
+   "printed": ".098",
+   "value": 0.098,
+   "rounding": {
+    "decimals": 3
+   },
+   "source_file": "output/study4/decision.json",
+   "key": "max of mknn_slots[*].lead_over_pooling",
+   "compute": {
+    "max": {
+     "pluck": [
+      {
+       "get": [
+        "mknn_slots"
+       ]
+      },
+      "lead_over_pooling"
+     ]
+    }
+   },
+   "script": "scripts/study4_decide.py",
+   "source_sha256": "5bea2b629201178b0aff93c1195a4640c8a474ea0c2ba59cb20422c7ca0b5611",
+   "script_sha256": "6e72b733fe48e744c88e8dcfb08dc4709269fba6e4d96e71641bb75fe5ea6214"
+  },
+  {
+   "id": "4.5.lead_floor",
+   "where": "Sec. 4.5",
+   "printed": ".03",
+   "value": 0.03,
+   "rounding": {
+    "decimals": 2
+   },
+   "source_file": "output/study4/decision.json",
+   "key": "min of mknn_slots[*].lead_over_sep (stays above)",
+   "compute": {
+    "min": {
+     "pluck": [
+      {
+       "get": [
+        "mknn_slots"
+       ]
+      },
+      "lead_over_sep"
+     ]
+    }
+   },
+   "script": "scripts/study4_decide.py",
+   "relation": "gt",
+   "source_sha256": "5bea2b629201178b0aff93c1195a4640c8a474ea0c2ba59cb20422c7ca0b5611",
+   "script_sha256": "6e72b733fe48e744c88e8dcfb08dc4709269fba6e4d96e71641bb75fe5ea6214"
+  },
+  {
+   "id": "4.5.gap_about_11",
+   "where": "Sec. 4.5",
+   "printed": "11",
+   "value": 11.0,
+   "rounding": {
+    "abs": 0.5
+   },
+   "source_file": "output/study4/decision.json",
+   "key": "100 x (mean JEPA R@1 - mean next-token pooled R@1)",
+   "compute": {
+    "mul": [
+     {
+      "sub": [
+       {
+        "mean": {
+         "pluck": [
+          {
+           "where": [
+            {
+             "get": [
+              "runs"
+             ]
+            },
+            "arm",
+            "jepa"
+           ]
+          },
+          "primary_R@1"
+         ]
+        }
+       },
+       {
+        "mean": {
+         "pluck": [
+          {
+           "where": [
+            {
+             "get": [
+              "runs"
+             ]
+            },
+            "arm",
+            "ntp"
+           ]
+          },
+          "pooled_R@1"
+         ]
+        }
+       }
+      ]
+     },
+     100
+    ]
+   },
+   "script": "scripts/study4_decide.py",
+   "note": "Article: 'about 11 points'.",
+   "source_sha256": "5bea2b629201178b0aff93c1195a4640c8a474ea0c2ba59cb20422c7ca0b5611",
+   "script_sha256": "6e72b733fe48e744c88e8dcfb08dc4709269fba6e4d96e71641bb75fe5ea6214"
+  },
+  {
+   "id": "4.5.gap_about_3",
+   "where": "Sec. 4.5",
+   "printed": "3",
+   "value": 3.0,
+   "rounding": {
+    "abs": 0.5
+   },
+   "source_file": "output/study4/decision.json",
+   "key": "D_points",
+   "compute": {
+    "get": [
+     "D_points"
+    ]
+   },
+   "script": "scripts/study4_decide.py",
+   "note": "Article: 'about 3 points'.",
+   "source_sha256": "5bea2b629201178b0aff93c1195a4640c8a474ea0c2ba59cb20422c7ca0b5611",
+   "script_sha256": "6e72b733fe48e744c88e8dcfb08dc4709269fba6e4d96e71641bb75fe5ea6214"
+  },
+  {
+   "id": "4.5.units_ceiling",
+   "where": "Sec. 4.5 and Sec. 7",
+   "printed": "150",
+   "value": 150.0,
+   "rounding": {
+    "decimals": 0
+   },
+   "source_file": "data/PREREGISTRATION-AMENDMENT-4.md",
+   "key": "Amendment 4 text: 150 Colab compute units",
+   "compute": {
+    "regex": [
+     "\\((\\d+) Colab compute units\\)",
+     1
+    ]
+   },
+   "script": null,
+   "source_sha256": "9efefc8336f2ea992f1c998da1a310538682b1a2b373357ecf7c60efe24bcee5",
+   "script_sha256": null
+  },
+  {
+   "id": "5.gap_before",
+   "where": "Sec. 5",
+   "printed": "11",
+   "value": 11.0,
+   "rounding": {
+    "abs": 0.5
+   },
+   "source_file": "output/study4/decision.json",
+   "key": "100 x (mean JEPA R@1 - mean next-token pooled R@1)",
+   "compute": {
+    "mul": [
+     {
+      "sub": [
+       {
+        "mean": {
+         "pluck": [
+          {
+           "where": [
+            {
+             "get": [
+              "runs"
+             ]
+            },
+            "arm",
+            "jepa"
+           ]
+          },
+          "primary_R@1"
+         ]
+        }
+       },
+       {
+        "mean": {
+         "pluck": [
+          {
+           "where": [
+            {
+             "get": [
+              "runs"
+             ]
+            },
+            "arm",
+            "ntp"
+           ]
+          },
+          "pooled_R@1"
+         ]
+        }
+       }
+      ]
+     },
+     100
+    ]
+   },
+   "script": "scripts/study4_decide.py",
+   "note": "Article: 'about 11 points'.",
+   "source_sha256": "5bea2b629201178b0aff93c1195a4640c8a474ea0c2ba59cb20422c7ca0b5611",
+   "script_sha256": "6e72b733fe48e744c88e8dcfb08dc4709269fba6e4d96e71641bb75fe5ea6214"
+  },
+  {
+   "id": "5.gap_after",
+   "where": "Sec. 5",
+   "printed": "3",
+   "value": 3.0,
+   "rounding": {
+    "abs": 0.5
+   },
+   "source_file": "output/study4/decision.json",
+   "key": "D_points",
+   "compute": {
+    "get": [
+     "D_points"
+    ]
+   },
+   "script": "scripts/study4_decide.py",
+   "note": "Article: 'about 3 points'.",
+   "source_sha256": "5bea2b629201178b0aff93c1195a4640c8a474ea0c2ba59cb20422c7ca0b5611",
+   "script_sha256": "6e72b733fe48e744c88e8dcfb08dc4709269fba6e4d96e71641bb75fe5ea6214"
+  },
+  {
+   "id": "5.fraction_left",
+   "where": "Sec. 5",
+   "printed": ".25",
+   "value": 0.25,
+   "rounding": {
+    "abs": 0.05
+   },
+   "source_file": "output/study4/decision.json",
+   "key": "D_points / (100 x gap before)",
+   "compute": {
+    "div": [
+     {
+      "get": [
+       "D_points"
+      ]
+     },
+     {
+      "mul": [
+       {
+        "sub": [
+         {
+          "mean": {
+           "pluck": [
+            {
+             "where": [
+              {
+               "get": [
+                "runs"
+               ]
+              },
+              "arm",
+              "jepa"
+             ]
+            },
+            "primary_R@1"
+           ]
+          }
+         },
+         {
+          "mean": {
+           "pluck": [
+            {
+             "where": [
+              {
+               "get": [
+                "runs"
+               ]
+              },
+              "arm",
+              "ntp"
+             ]
+            },
+            "pooled_R@1"
+           ]
+          }
+         }
+        ]
+       },
+       100
+      ]
+     }
+    ]
+   },
+   "script": "scripts/study4_decide.py",
+   "note": "Article: 'a little over a quarter' of the gap remains.",
+   "source_sha256": "5bea2b629201178b0aff93c1195a4640c8a474ea0c2ba59cb20422c7ca0b5611",
+   "script_sha256": "6e72b733fe48e744c88e8dcfb08dc4709269fba6e4d96e71641bb75fe5ea6214"
+  },
+  {
+   "id": "5.ratio_samples",
+   "where": "Sec. 5 (evaluated paper)",
+   "printed": "42",
+   "value": 42.0,
+   "rounding": {
+    "decimals": 0
+   },
+   "source_file": "output/study5/results.json",
+   "key": "items S5-001 reported",
+   "compute": {
+    "float": {
+     "index": [
+      {
+       "pluck": [
+        {
+         "where": [
+          {
+           "get": [
+            "items"
+           ]
+          },
+          "id",
+          "S5-001"
+         ]
+        },
+        "reported"
+       ]
+      },
+      0
+     ]
+    }
+   },
+   "script": "scripts/study5_run.py",
+   "source_sha256": "8846778df086f8b57936f5ee3556c9b87eadd3a7ca6967d775df3fbf51670b44",
+   "script_sha256": "2089835f085cb484444fec8f5536e13bf18c5309990491e2df968ed44ecf9392"
+  },
+  {
+   "id": "5.params_jepa",
+   "where": "Sec. 5 (evaluated paper)",
+   "printed": "109,000,000",
+   "value": 109000000.0,
+   "rounding": {
+    "decimals": 0
+   },
+   "source_file": "data/study5_paper_numbers.json",
+   "key": "inputs.params_jepa.printed",
+   "compute": {
+    "suffix_num": {
+     "get": [
+      "inputs",
+      "params_jepa",
+      "printed"
+     ]
+    }
+   },
+   "script": null,
+   "source_sha256": "f4d641ad06de0b6f85eac0fb920eacd2a38bd5a1aa8b2c8897db7576319b462b",
+   "script_sha256": null
+  },
+  {
+   "id": "5.params_qwen72",
+   "where": "Sec. 5 (evaluated paper)",
+   "printed": "72,000,000,000",
+   "value": 72000000000.0,
+   "rounding": {
+    "decimals": 0
+   },
+   "source_file": "data/study5_paper_numbers.json",
+   "key": "inputs.params_qwen72.printed",
+   "compute": {
+    "suffix_num": {
+     "get": [
+      "inputs",
+      "params_qwen72",
+      "printed"
+     ]
+    }
+   },
+   "script": null,
+   "source_sha256": "f4d641ad06de0b6f85eac0fb920eacd2a38bd5a1aa8b2c8897db7576319b462b",
+   "script_sha256": null
+  },
+  {
+   "id": "t5.match",
+   "where": "Sec. 5, Table 5",
+   "printed": "157",
+   "value": 157.0,
+   "rounding": {
+    "decimals": 0
+   },
+   "source_file": "output/study5/results.json",
+   "key": "summary.match",
+   "compute": {
+    "get": [
+     "summary",
+     "match"
+    ]
+   },
+   "script": "scripts/study5_run.py",
+   "source_sha256": "8846778df086f8b57936f5ee3556c9b87eadd3a7ca6967d775df3fbf51670b44",
+   "script_sha256": "2089835f085cb484444fec8f5536e13bf18c5309990491e2df968ed44ecf9392"
+  },
+  {
+   "id": "t5.recomputable",
+   "where": "Sec. 5, Table 5",
+   "printed": "172",
+   "value": 172.0,
+   "rounding": {
+    "decimals": 0
+   },
+   "source_file": "output/study5/results.json",
+   "key": "summary.recomputable",
+   "compute": {
+    "get": [
+     "summary",
+     "recomputable"
+    ]
+   },
+   "script": "scripts/study5_run.py",
+   "source_sha256": "8846778df086f8b57936f5ee3556c9b87eadd3a7ca6967d775df3fbf51670b44",
+   "script_sha256": "2089835f085cb484444fec8f5536e13bf18c5309990491e2df968ed44ecf9392"
+  },
+  {
+   "id": "t5.inconsistencies",
+   "where": "Sec. 5, Table 5",
+   "printed": "2",
+   "value": 2.0,
+   "rounding": {
+    "decimals": 0
+   },
+   "source_file": "output/study5/results.json",
+   "key": "summary.divergence_not_explained",
+   "compute": {
+    "get": [
+     "summary",
+     "divergence_not_explained"
+    ]
+   },
+   "script": "scripts/study5_run.py",
+   "source_sha256": "8846778df086f8b57936f5ee3556c9b87eadd3a7ca6967d775df3fbf51670b44",
+   "script_sha256": "2089835f085cb484444fec8f5536e13bf18c5309990491e2df968ed44ecf9392"
+  },
+  {
+   "id": "t5.gap_before",
+   "where": "Sec. 5, Table 5",
+   "printed": "11",
+   "value": 11.0,
+   "rounding": {
+    "abs": 0.5
+   },
+   "source_file": "output/study4/decision.json",
+   "key": "100 x (mean JEPA R@1 - mean next-token pooled R@1)",
+   "compute": {
+    "mul": [
+     {
+      "sub": [
+       {
+        "mean": {
+         "pluck": [
+          {
+           "where": [
+            {
+             "get": [
+              "runs"
+             ]
+            },
+            "arm",
+            "jepa"
+           ]
+          },
+          "primary_R@1"
+         ]
+        }
+       },
+       {
+        "mean": {
+         "pluck": [
+          {
+           "where": [
+            {
+             "get": [
+              "runs"
+             ]
+            },
+            "arm",
+            "ntp"
+           ]
+          },
+          "pooled_R@1"
+         ]
+        }
+       }
+      ]
+     },
+     100
+    ]
+   },
+   "script": "scripts/study4_decide.py",
+   "note": "Article: 'about 11'.",
+   "source_sha256": "5bea2b629201178b0aff93c1195a4640c8a474ea0c2ba59cb20422c7ca0b5611",
+   "script_sha256": "6e72b733fe48e744c88e8dcfb08dc4709269fba6e4d96e71641bb75fe5ea6214"
+  },
+  {
+   "id": "t5.gap_after",
+   "where": "Sec. 5, Table 5",
+   "printed": "3",
+   "value": 3.0,
+   "rounding": {
+    "abs": 0.5
+   },
+   "source_file": "output/study4/decision.json",
+   "key": "D_points",
+   "compute": {
+    "get": [
+     "D_points"
+    ]
+   },
+   "script": "scripts/study4_decide.py",
+   "note": "Article: 'about 3'.",
+   "source_sha256": "5bea2b629201178b0aff93c1195a4640c8a474ea0c2ba59cb20422c7ca0b5611",
+   "script_sha256": "6e72b733fe48e744c88e8dcfb08dc4709269fba6e4d96e71641bb75fe5ea6214"
+  },
+  {
+   "id": "t5.ratio_samples",
+   "where": "Sec. 5, Table 5 (evaluated paper)",
+   "printed": "42",
+   "value": 42.0,
+   "rounding": {
+    "decimals": 0
+   },
+   "source_file": "output/study5/results.json",
+   "key": "items S5-001 reported",
+   "compute": {
+    "float": {
+     "index": [
+      {
+       "pluck": [
+        {
+         "where": [
+          {
+           "get": [
+            "items"
+           ]
+          },
+          "id",
+          "S5-001"
+         ]
+        },
+        "reported"
+       ]
+      },
+      0
+     ]
+    }
+   },
+   "script": "scripts/study5_run.py",
+   "source_sha256": "8846778df086f8b57936f5ee3556c9b87eadd3a7ca6967d775df3fbf51670b44",
+   "script_sha256": "2089835f085cb484444fec8f5536e13bf18c5309990491e2df968ed44ecf9392"
+  },
+  {
+   "id": "t5.params_jepa",
+   "where": "Sec. 5, Table 5 (evaluated paper)",
+   "printed": "109,000,000",
+   "value": 109000000.0,
+   "rounding": {
+    "decimals": 0
+   },
+   "source_file": "data/study5_paper_numbers.json",
+   "key": "inputs.params_jepa.printed",
+   "compute": {
+    "suffix_num": {
+     "get": [
+      "inputs",
+      "params_jepa",
+      "printed"
+     ]
+    }
+   },
+   "script": null,
+   "source_sha256": "f4d641ad06de0b6f85eac0fb920eacd2a38bd5a1aa8b2c8897db7576319b462b",
+   "script_sha256": null
+  },
+  {
+   "id": "t5.params_qwen72",
+   "where": "Sec. 5, Table 5 (evaluated paper)",
+   "printed": "72,000,000,000",
+   "value": 72000000000.0,
+   "rounding": {
+    "decimals": 0
+   },
+   "source_file": "data/study5_paper_numbers.json",
+   "key": "inputs.params_qwen72.printed",
+   "compute": {
+    "suffix_num": {
+     "get": [
+      "inputs",
+      "params_qwen72",
+      "printed"
+     ]
+    }
+   },
+   "script": null,
+   "source_sha256": "f4d641ad06de0b6f85eac0fb920eacd2a38bd5a1aa8b2c8897db7576319b462b",
+   "script_sha256": null
+  },
+  {
+   "id": "7.amendments",
+   "where": "Sec. 7",
+   "printed": "4",
+   "value": 4.0,
+   "rounding": {
+    "decimals": 0
+   },
+   "source_file": "data/PREREGISTRATION-AMENDMENT*.md",
+   "key": "number of amendment files (Amendment 1 is in PREREGISTRATION-AMENDMENTS.md; 2 to 4 have their own file)",
+   "compute": {
+    "glob_count": true
+   },
+   "script": null,
+   "source_sha256": "b5cf8e33ca6b9d214eb0ce52b3f886ca60a3e8f108370fd5246acf430fdcbf46",
+   "script_sha256": null
+  },
+  {
+   "id": "7.spent",
+   "where": "Sec. 7",
+   "printed": "123.73",
+   "value": 123.73,
+   "rounding": {
+    "decimals": 2
+   },
+   "source_file": "data/PREREGISTRATION-AMENDMENT-4.md",
+   "key": "Amendment 4 table: total",
+   "compute": {
+    "regex": [
+     "\\*\\*Total\\*\\* \\| \\*\\*([\\d.]+)\\*\\*",
+     1
+    ]
+   },
+   "script": null,
+   "source_sha256": "9efefc8336f2ea992f1c998da1a310538682b1a2b373357ecf7c60efe24bcee5",
+   "script_sha256": null
+  },
+  {
+   "id": "7.lost",
+   "where": "Sec. 7",
+   "printed": "12.13",
+   "value": 12.13,
+   "rounding": {
+    "decimals": 2
+   },
+   "source_file": "data/PREREGISTRATION-AMENDMENT-4.md",
+   "key": "Amendment 4 table: first pilot attempt",
+   "compute": {
+    "regex": [
+     "runtime recycle before it ran \\| ([\\d.]+) \\|",
+     1
+    ]
+   },
+   "script": null,
+   "source_sha256": "9efefc8336f2ea992f1c998da1a310538682b1a2b373357ecf7c60efe24bcee5",
+   "script_sha256": null
+  },
+  {
+   "id": "7.ceiling",
+   "where": "Sec. 7",
+   "printed": "150",
+   "value": 150.0,
+   "rounding": {
+    "decimals": 0
+   },
+   "source_file": "data/PREREGISTRATION-AMENDMENT-4.md",
+   "key": "Amendment 4 text: 150 Colab compute units",
+   "compute": {
+    "regex": [
+     "\\((\\d+) Colab compute units\\)",
+     1
+    ]
+   },
+   "script": null,
+   "source_sha256": "9efefc8336f2ea992f1c998da1a310538682b1a2b373357ecf7c60efe24bcee5",
+   "script_sha256": null
+  },
+  {
+   "id": "7.left",
+   "where": "Sec. 7",
+   "printed": "26.27",
+   "value": 26.27,
+   "rounding": {
+    "decimals": 2
+   },
+   "source_file": "data/PREREGISTRATION-AMENDMENT-4.md",
+   "key": "Amendment 4 text: units left",
+   "compute": {
+    "regex": [
+     "That leaves ([\\d.]+) units",
+     1
+    ]
+   },
+   "script": null,
+   "source_sha256": "9efefc8336f2ea992f1c998da1a310538682b1a2b373357ecf7c60efe24bcee5",
+   "script_sha256": null
+  },
+  {
+   "id": "7.errata_entries",
+   "where": "Sec. 7",
+   "printed": "4",
+   "value": 4.0,
+   "rounding": {
+    "decimals": 0
+   },
+   "source_file": "data/ERRATA.md",
+   "key": "number of level-2 headings in the errata file",
+   "compute": {
+    "regex_count": "^## "
+   },
+   "script": null,
+   "source_sha256": "05576f7aea5ecdf79154e73d56c54c552ee094df1011788d7028c0264c92c68e",
+   "script_sha256": null
+  },
+  {
+   "id": "b1.tests_passed",
+   "where": "App. B, Table B1",
+   "printed": "37",
+   "value": 37.0,
+   "rounding": {
+    "decimals": 0
+   },
+   "source_file": "output/study1/upstream.json",
+   "key": "passed",
+   "compute": {
+    "get": [
+     "passed"
+    ]
+   },
+   "script": "scripts/study1_upstream.py",
+   "source_sha256": "4b1ce8f46d12185686d379d5ffa5028268bb168b59802844282f9eb2f6ecf423",
+   "script_sha256": "b4015ebe4a8454f1b9824530020dfb53a5b794b7ae26e60f5614a79b99832e7e"
+  },
+  {
+   "id": "b1.tests_total",
+   "where": "App. B, Table B1",
+   "printed": "37",
+   "value": 37.0,
+   "rounding": {
+    "decimals": 0
+   },
+   "source_file": "output/study1/upstream.json",
+   "key": "cases",
+   "compute": {
+    "get": [
+     "cases"
+    ]
+   },
+   "script": "scripts/study1_upstream.py",
+   "source_sha256": "4b1ce8f46d12185686d379d5ffa5028268bb168b59802844282f9eb2f6ecf423",
+   "script_sha256": "b4015ebe4a8454f1b9824530020dfb53a5b794b7ae26e60f5614a79b99832e7e"
+  },
+  {
+   "id": "b1.diff_high",
+   "where": "App. B, Table B1",
+   "printed": "5e-8",
+   "value": 5e-08,
+   "rounding": {
+    "sig": 1
+   },
+   "source_file": "output/study1/crosscheck.json",
+   "key": "max of max_abs_diff",
+   "compute": {
+    "max": {
+     "values": {
+      "get": [
+       "max_abs_diff"
+      ]
+     }
+    }
+   },
+   "script": "scripts/study1_crosscheck.py",
+   "source_sha256": "90db029b4abd05fe12627129b8b332d16a322ef4cb52161c663fbb8cadaa1939",
+   "script_sha256": "1a5a6ee17cfad86dd0a6c96a588ddbb0973424181c8880ac34777499476c2386"
+  },
+  {
+   "id": "b1.text_inconsistencies",
+   "where": "App. B, Table B1",
+   "printed": "2",
+   "value": 2.0,
+   "rounding": {
+    "decimals": 0
+   },
+   "source_file": "output/study5/results.json",
+   "key": "summary.divergence_not_explained",
+   "compute": {
+    "get": [
+     "summary",
+     "divergence_not_explained"
+    ]
+   },
+   "script": "scripts/study5_run.py",
+   "source_sha256": "8846778df086f8b57936f5ee3556c9b87eadd3a7ca6967d775df3fbf51670b44",
+   "script_sha256": "2089835f085cb484444fec8f5536e13bf18c5309990491e2df968ed44ecf9392"
+  }
+ ]
+}

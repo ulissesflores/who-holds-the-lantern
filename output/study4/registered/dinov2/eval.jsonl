@@ -1,0 +1,1 @@
+{"utc": "2026-12-19T10:27:37+00:00", "command": ["/usr/bin/python3", "evaluate.py", "embed", "dinov2", "/content/drive/MyDrive/prh-study4/registered/dinov2", "--pairs", "flickr"], "seconds": 37.75322250499448, "return_code": 0}

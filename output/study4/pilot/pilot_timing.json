@@ -1,0 +1,52 @@
+{
+  "utc": "2026-12-19T00:45:56+00:00",
+  "seed": 100,
+  "gpu": {
+    "utc": "2026-12-19T00:38:39+00:00",
+    "gpus": [
+      {
+        "name": "NVIDIA A100-SXM4-40GB",
+        "memory_total": "40960 MiB",
+        "driver_version": "580.82.07"
+      }
+    ],
+    "cuda_runtime": "13.0",
+    "torch": "2.14.1+cu130",
+    "bf16_supported": true,
+    "python": "3.13.18"
+  },
+  "rows": [
+    {
+      "arm": "ntp",
+      "steps": 50,
+      "seconds": 59.39024950700002,
+      "ckpt": "/content/prh-work/pilot/ntp-50/runs/20261219/004100/9039efff83ea/checkpoints/last.ckpt",
+      "ckpt_step": 50,
+      "ckpt_epoch": 0
+    },
+    {
+      "arm": "ntp",
+      "steps": 300,
+      "seconds": 87.06742828000006,
+      "ckpt": "/content/prh-work/pilot/ntp-300/runs/20261219/004147/612803a46dd3/checkpoints/last.ckpt",
+      "ckpt_step": 300,
+      "ckpt_epoch": 2
+    },
+    {
+      "arm": "jepa",
+      "steps": 50,
+      "seconds": 53.018769582999994,
+      "ckpt": "/content/prh-work/pilot/jepa-50/runs/20261219/004315/9d41c3ea80b8/checkpoints/last.ckpt",
+      "ckpt_step": 50,
+      "ckpt_epoch": 0
+    },
+    {
+      "arm": "jepa",
+      "steps": 300,
+      "seconds": 130.159468521,
+      "ckpt": "/content/prh-work/pilot/jepa-300/runs/20261219/004408/acfd2557a9ce/checkpoints/last.ckpt",
+      "ckpt_step": 300,
+      "ckpt_epoch": 2
+    }
+  ]
+}

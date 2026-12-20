@@ -1,0 +1,11 @@
+{
+  "utc": "2026-12-19T00:46:06+00:00",
+  "checkpoint_step": 300,
+  "n_validation_captions": 1014,
+  "n_index_is_sep": 1014,
+  "n_exactly_one_sep": 1014,
+  "n_starts_with_cls": 1014,
+  "n_index_equals_sep_position": 1014,
+  "max_abs_diff_embedding_vs_sep_state": 0.0,
+  "passed": true
+}

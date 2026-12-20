@@ -1,0 +1,3 @@
+# Keep every file byte for byte on checkout: the seal and output/SHA256SUMS.txt hash exact bytes,
+# so no line-ending conversion is allowed on any platform.
+* -text

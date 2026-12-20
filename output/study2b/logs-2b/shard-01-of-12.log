@@ -1,0 +1,14 @@
+w3101_n45_k8_same_independent_linear_s0.5: median R(A-B)=0.6330 converged=20/20 955.4s
+w3101_n45_k8_class0.5_independent_linear_s0.5: median R(A-B)=0.0180 converged=20/20 952.2s
+w3101_n45_k8_same_twin_linear_s0.5: median R(A-B)=0.0009 converged=20/20 939.8s
+w3101_n45_k8_same_shared_linear_s0.1: median R(A-B)=0.0933 converged=20/20 941.0s
+w3101_n45_k8_class0.5_shared_linear_s0.5: median R(A-B)=0.0963 converged=20/20 951.4s
+w3102_n45_k8_class0.2_independent_linear_s0.5: median R(A-B)=0.0725 converged=20/20 960.7s
+w3102_n45_k8_dirichlet_shared_linear_s0.5: median R(A-B)=0.0768 converged=20/20 965.9s
+w3102_n45_k8_same_independent_linear_s0.1: median R(A-B)=0.6365 converged=20/20 997.6s
+w3102_n45_k8_class0.2_shared_linear_s0.5: median R(A-B)=0.1608 converged=20/20 945.4s
+w3103_n45_k8_dirichlet_independent_linear_s0.5: median R(A-B)=0.1899 converged=20/20 924.0s
+w3103_n45_k8_same_shared_linear_s0.5: median R(A-B)=0.0862 converged=20/20 936.0s
+w3103_n45_k8_class0.2_twin_linear_s0.5: median R(A-B)=0.0013 converged=20/20 935.9s
+w3103_n45_k8_class0.2_independent_linear_s0.0: median R(A-B)=0.0000 converged=20/20 65.5s
+w3101_n45_k8_same_independent_mlp_s0.5: median R(A-B)=0.6415 converged=n/a/20 1017.8s

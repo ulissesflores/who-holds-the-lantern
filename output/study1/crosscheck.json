@@ -1,0 +1,20 @@
+{
+  "upstream": "https://github.com/galilai-group/prh-proof",
+  "source": "local-mirror",
+  "commit": "5f660895d370083eeecb6a8da86407835cf50ceb",
+  "worlds": 60,
+  "max_abs_diff": {
+    "spectrum_mu0_minus_1": 1.1102230246251565e-15,
+    "spectrum_centred": 1.1102230246251565e-15,
+    "prop1_minimum_value": 7.105427357601002e-15,
+    "prop1_loss_of_our_minimizer": 0.0,
+    "prop1_minimizer_rotation_distance": 1.87048275121156e-14,
+    "thm2_operator_norm": 3.3612002070526614e-14,
+    "thm2_frobenius_norm": 3.7414515929867775e-14,
+    "thm2_bound_rhs": 1.2640555269172182e-11,
+    "thm2_lhs": 6.137872328448868e-13,
+    "thm3_bound": 5.297699789963417e-08,
+    "thm3_cross_modal_error": 8.881784197001252e-16
+  },
+  "numpy": "2.5.5"
+}

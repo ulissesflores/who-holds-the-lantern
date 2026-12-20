@@ -1,0 +1,39 @@
+Who Holds the Lantern? Companion repository of an evaluation of Balestriero and LeCun (arXiv:2610.39302):
+pre-registrations, code, frozen outputs, tests and time-stamp proofs.
+Copyright 2026 Carlos Ulisses Flores (Codex Hash Ltda.)
+
+Licenses (see LICENSES/):
+- Code (every .py and .ipynb file, the GitHub workflow and the Dependabot file, pyproject.toml, requirements.txt,
+  requirements.lock, and the archives of code in bundles/): Apache-2.0 (LICENSES/Apache-2.0.txt; copy in LICENSE).
+- Documents, data, figures, pictures and frozen outputs (README files, docs/, assets/ except the lockup and make_brand.py, the pre-registrations and amendments in data/, the JSON,
+  CSV, log and tensor files under output/ and data/, the research-trail projection in docs/research-trail/):
+  CC-BY-4.0 (LICENSES/CC-BY-4.0.txt).
+- The Codex Hash name and mark are outside both licenses. The one logo file distributed is the lockup in assets/brand/
+  (lab-lockup-light.png, the laboratory's original file, and lab-lockup-dark.png, derived from it by
+  assets/brand/make_brand.py): it is the laboratory's mark, all rights reserved, and is outside both licences above.
+
+Third-party material and terms that apply to what this repository uses or refers to:
+- Upstream code: https://github.com/galilai-group/prh-proof at commit 5f660895d370083eeecb6a8da86407835cf50ceb, and
+  stable-pretraining at commit ab836bf699a2be712dfcf980a5eb70d36391e876. Neither is redistributed here. Study 1 and Study 4
+  fetch them at those commits and use them under their own licences, which govern that code.
+- Dataset: Flickr30k, as distributed on Hugging Face (nlphuji/flickr30k, revision 2b239befc81b6e3f035ce6bd52f5f4d60f5625f7).
+  Its images and captions are not redistributed here; the captions are never written to any output. The dataset page
+  (https://shannon.cs.illinois.edu/DenotationGraph/) states that the images come from Flickr, that their use must abide by
+  the Flickr Terms of Use, that the dataset authors do not own their copyright, and that they are provided for
+  non-commercial research and educational purposes. The Hugging Face copy declares no licence. Read those terms before
+  downloading.
+- Image encoder: DINOv2 ViT-B/14 (Meta AI), loaded by the upstream code as the timm model
+  vit_base_patch14_dinov2.lvd142m, downloaded at run time and not redistributed. Its model card declared the Apache-2.0
+  licence when checked on 2026-12-19.
+- Sentence encoder: sentence-transformers/all-MiniLM-L6-v2 (Apache-2.0), downloaded at run time and not redistributed.
+- BERT: google-bert/bert-base-uncased, and the text JEPA folder of galilai-group/platonic-captioner-photo, downloaded at
+  run time and not redistributed. Both model cards declared the Apache-2.0 licence when checked on 2026-12-19, as did the
+  card of all-MiniLM-L6-v2.
+- Study 4 outputs (output/study4/) contain embeddings of Flickr30k validation and test captions and images as tensors;
+  they contain no caption text and no image.
+- FreeTSA public certificates (timestamps/freetsa-cacert.pem and timestamps/freetsa-tsa.crt), reproduced unmodified to
+  verify the RFC 3161 time-stamps: not authored by this project (LicenseRef-FreeTSA-public-certificate).
+- OpenTimestamps proofs (timestamps/*.ots) are public proofs of the SHA-256 of the stamped file; they carry no
+  third-party material.
+
+The same policy, file by file and machine-readable, is in REUSE.toml (https://reuse.software); `reuse lint` checks it.

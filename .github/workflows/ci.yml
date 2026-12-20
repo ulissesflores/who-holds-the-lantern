@@ -1,0 +1,94 @@
+# SPDX-License-Identifier: Apache-2.0
+# Copyright 2026 Carlos Ulisses Flores (Codex Hash Ltda.)
+#
+# Continuous verification of the companion repository.
+#
+# Job "verify": recompute the integrity seal, verify the public projection of the research
+# trail, recompute every number of the article, then run the single entry point (re-derivation
+# from frozen outputs, tests, article numbers, trail and seal) on Python 3.11 and 3.12. Job
+# "lint": ruff, interrogate and REUSE. Job "attest": only on a push to main and only after the
+# other two pass, a signed SLSA build-provenance attestation (Sigstore) of the four seal files;
+# check it with `gh attestation verify output/SHA256SUMS.txt -R ulissesflores/who-holds-the-lantern`.
+# Nothing here trains a model or downloads data. Every action is pinned to a full commit SHA and
+# every Python package to a version and SHA-256 (.github/requirements/, installed with
+# --require-hashes); the token is read-only except where the attest job needs to sign.
+#
+# Author: Carlos Ulisses Flores (Codex Hash Ltda.), ORCID 0000-0002-6034-7765.
+
+name: ci
+
+on:
+  push:
+  pull_request:
+
+permissions:
+  contents: read
+
+jobs:
+  verify:
+    runs-on: ubuntu-latest
+    strategy:
+      fail-fast: false
+      matrix:
+        python-version: ["3.11", "3.12"]
+    steps:
+      - uses: actions/checkout@3d3c42e5aac5ba805825da76410c181273ba90b1 # v7.0.1
+        with:
+          persist-credentials: false
+      - uses: actions/setup-python@6d4fd22b20465ccc0f7354476588e8df7c9ca0e0 # v7.1.0
+        with:
+          python-version: ${{ matrix.python-version }}
+      - name: Install the runtime (hash-pinned; CPU build of torch)
+        run: python -m pip install --require-hashes -r .github/requirements/verify-py${{ matrix.python-version }}.txt
+      - name: Verify the integrity seal
+        run: python make_provenance.py --verify
+      - name: Verify the shasum file
+        run: shasum -a 256 -c output/SHA256SUMS.txt
+      - name: Verify the research trail
+        run: python verify_trail.py
+      - name: Recompute every number of the article
+        run: python verify_paper_numbers.py
+      - name: Re-derive, test and verify (single entry point)
+        run: python run_all.py
+
+  lint:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@3d3c42e5aac5ba805825da76410c181273ba90b1 # v7.0.1
+        with:
+          persist-credentials: false
+      - uses: actions/setup-python@6d4fd22b20465ccc0f7354476588e8df7c9ca0e0 # v7.1.0
+        with:
+          python-version: "3.12"
+      - name: Install the linters (hash-pinned)
+        run: python -m pip install --require-hashes -r .github/requirements/lint.txt
+      - name: Ruff check
+        run: ruff check .
+      - name: Ruff format check
+        run: ruff format --check .
+      - name: Docstring coverage
+        run: interrogate -f 100 code scripts tests assets run_all.py make_provenance.py verify_trail.py verify_paper_numbers.py
+      - name: REUSE
+        run: reuse lint
+
+  attest:
+    # signed provenance of the seal, only on main and only after verify and lint pass
+    # (attesting a seal that does not verify would be worse than attesting nothing)
+    if: github.event_name == 'push' && github.ref == 'refs/heads/main'
+    needs: [verify, lint]
+    runs-on: ubuntu-latest
+    permissions:
+      contents: read
+      id-token: write
+      attestations: write
+    steps:
+      - uses: actions/checkout@3d3c42e5aac5ba805825da76410c181273ba90b1 # v7.0.1
+        with:
+          persist-credentials: false
+      - uses: actions/attest-build-provenance@4d101475d8b20a2381f78447822ac1eab6504dd8 # v4.2.2
+        with:
+          subject-path: |
+            output/hash-chain.md
+            output/provenance.json
+            output/provenance.intoto.json
+            output/SHA256SUMS.txt

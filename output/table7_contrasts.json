@@ -1,0 +1,84 @@
+{
+ "status": "post hoc arithmetic on the printed Table 7 values",
+ "source": "data/paper_table7.json",
+ "contrasts": {
+  "V1": {
+   "high": "50M-recap3-good",
+   "low": "50M-recap3-bad",
+   "factor": "views",
+   "note": "alt-text and two LLaVA recaptions",
+   "wit": {
+    "difference": "0.062",
+    "separated": true
+   },
+   "flickr_r1": {
+    "difference": "0.086",
+    "separated": true
+   }
+  },
+  "V2": {
+   "high": "50M-llava2-good",
+   "low": "50M-llava2-bad",
+   "factor": "views",
+   "note": "two LLaVA recaptions",
+   "wit": {
+    "difference": "0.004",
+    "separated": false
+   },
+   "flickr_r1": {
+    "difference": "0.061",
+    "separated": true
+   }
+  },
+  "T1": {
+   "high": "50M-llava2-bad",
+   "low": "50M-alt-bad",
+   "factor": "texts",
+   "note": "two LLaVA recaptions vs alt-text",
+   "wit": {
+    "difference": "0.036",
+    "separated": true
+   },
+   "flickr_r1": {
+    "difference": "0.126",
+    "separated": true
+   }
+  },
+  "T2": {
+   "high": "50M-recap3-bad",
+   "low": "50M-alt-bad",
+   "factor": "texts",
+   "note": "alt-text and LLaVA vs alt-text",
+   "wit": {
+    "difference": "0.007",
+    "separated": true
+   },
+   "flickr_r1": {
+    "difference": "0.091",
+    "separated": true
+   }
+  },
+  "N1": {
+   "high": "2M-alt-para-good",
+   "low": "2M-alt-bad",
+   "factor": "confounded",
+   "note": "paraphrase and good views",
+   "wit": {
+    "difference": "0.005",
+    "separated": true
+   },
+   "flickr_r1": {
+    "difference": "0.053",
+    "separated": true
+   }
+  }
+ },
+ "ratios": {
+  "T1/V1:wit": "0.58",
+  "T1/V1:flickr_r1": "1.47",
+  "T1/V2:wit": "9.00",
+  "T1/V2:flickr_r1": "2.07",
+  "T1/N1:wit": "7.20",
+  "T1/N1:flickr_r1": "2.38"
+ }
+}
