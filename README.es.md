@@ -98,7 +98,7 @@ hashes: 0 problem(s) in the source files and scripts
   ...
 research trail verified
 == verify seal
-seal holds: chain_hash 362ffcdff9ff882466fb8fe83786dafa5a5010167bc2a04f13ad74e585f92dc9
+seal holds: chain_hash d7d962fc49cadab476013aa67bc1220525bfb13ad3f672ca8c2476408e475336
 provenance verified
 ```
 
@@ -180,7 +180,7 @@ Las figuras se dibujan a partir de los archivos congelados con [`scripts/make_fi
 Un `chain_hash` SHA-256 sella el código, las pruebas, la evidencia congelada y los resultados congelados. El `chain_hash` de abajo es el de esta versión (leído de [`output/provenance.json`](output/provenance.json)); cambia siempre que cambia un archivo sellado.
 
 ```text
-362ffcdff9ff882466fb8fe83786dafa5a5010167bc2a04f13ad74e585f92dc9
+d7d962fc49cadab476013aa67bc1220525bfb13ad3f672ca8c2476408e475336
 ```
 
 ```bash

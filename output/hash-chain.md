@@ -1,6 +1,6 @@
 # Hash chain
 
-- **chain_hash** (SHA-256 over code, tests, frozen evidence and frozen results): `362ffcdff9ff882466fb8fe83786dafa5a5010167bc2a04f13ad74e585f92dc9`
+- **chain_hash** (SHA-256 over code, tests, frozen evidence and frozen results): `d7d962fc49cadab476013aa67bc1220525bfb13ad3f672ca8c2476408e475336`
 - Recompute with `python make_provenance.py --verify`; cross-check with `shasum -a 256 -c output/SHA256SUMS.txt` from the repository root.
 - The chain depends on file bytes only. `python run_all.py` re-derives what can be re-derived and must end with the seal verified.
 
@@ -17,7 +17,7 @@
 - `79ea0c8c2681514c8d83121349649e153e2c28be96d13da6bb7c1ac9c890d7f2`  code/lantern/study7.py
 - `743f025bfa23374f21de6e382a9123152c71ded15b2290db8e8defb0a52f7b54`  code/lantern/theory.py
 - `a4029058d08315bf54bc504bf91a93ea3c49dec74990872c0b98ee3d88890c8f`  make_provenance.py
-- `086a75de088271d526e080c3e9ae30e57a9993e74a83af12d2960fe06b35e953`  pyproject.toml
+- `d32b4411e0dc2a86822a73ad98c6aabfcfd8091d69a193f7313de745e9771126`  pyproject.toml
 - `c895e24f1feefc14dcaaec6677a3e052622919ee50505c2d9af406ef5b366441`  run_all.py
 - `3685537b753c064e2966f116bfca4573ad3304164f76bfcbdedf3a670615f7dc`  scripts/figure_labels.json
 - `9aae795d7a15b01dd4d63fc057034dc1fd13f877261e06d9f1d6dcfe3046ae51`  scripts/lantern_census.py
@@ -891,10 +891,10 @@
 ## Informational (NOT hashed)
 
 - Recorded, not hashed: these values vary by machine or toolchain, or are upgraded after the seal (OpenTimestamps proofs), so folding them into chain_hash would break the guarantee.
-- platform: `macOS-26.7.4-arm64-arm-64bit-Mach-O`
+- platform: `macOS-26.7.5-arm64-arm-64bit-Mach-O`
 - python: `3.15.3`
-- git_commit: `n/a`
-- `d53cc8a84347af5bc5e0abf05209ee261f442c23749f70edffdf720a1f558d67`  docs/research-trail/trail.public.jsonl
+- git_commit: `3bb06b999217fc595608d1cf575f11fde87f8d71`
+- `a85f1b96c07b0fdad4fba81bea6bf9c56a8b5c438fc9d500fd02623cfad82cfa`  docs/research-trail/trail.public.jsonl
 - `b4b08e341e297bcb0e15bd6de023869207b9aeeca790e04595405a7e5b334a88`  output/figures/fig1-prediction-vs-measurement-en.png
 - `c8567ceb456124ebabab975b0bf97a2c12875fd047dff62325716bf436424ef9`  output/figures/fig1-prediction-vs-measurement-en.svg
 - `5fa2ac052a6f8259be16647d52bf45bd30808b5e8318664e4ca83770d2b6a813`  output/figures/fig1-prediction-vs-measurement-es.png
@@ -936,7 +936,7 @@
 - `531243ed161d445ae8abbcd4603915892c10610818c2797bc10dfb678bd88d6d`  output/figures/fig4-readout-pt-BR.png
 - `406344f6a7614d0c9e95d448086489c92b0e51e5688fbfa25fc29c905211251f`  output/figures/fig4-readout-pt-BR.svg
 - `535aa66c1e7c325ea1ea53bdcba3d1238e6594321597a162996cf2c4f113b77c`  requirements.lock
-- `5c05e0989e40c1ec6d6a6280320bfe7016a7ddcfeb94e4e972fc02aeda1ff9ba`  requirements.txt
+- `154e57fd450719aefc66d9c9bb72e5e0f8fa25c94bb054135bee6dbaad1e6ea2`  requirements.txt
 - `42933353141afefbbbbe54beed9053c3318e3f898784ad8926b5fd523f513b4a`  timestamps/amendment-1.sha256.ots
 - `53a69799603756358c4c1e69d6eecdfba4e89008c10238b0e709fa259aaf63bd`  timestamps/amendment-2.sha256.ots
 - `be699b4d618210d50ce2087b5259c6144db40d1dd39d54927f82e196fe863c26`  timestamps/amendment-3.sha256.ots
@@ -954,4 +954,4 @@
 - `6fb6e91adedbb7fd065647fb65b8fc88b8448e428ff1f51478fab0e295d2a7d5`  timestamps/study2b-preregistration.sha256.ots
 - `67d075dea80f631dfaae8e0f9a837d7a9e97d46b8c320eff4a669b79d42fc19d`  timestamps/study2c-preregistration.sha256.ots
 - `055cb2b734254769f574e3be3ce65d48835c0b3cb055dc371d61d8c85ce24d62`  timestamps/study7-preregistration.sha256.ots
-- `361a38480e0b6621c8c0675173b237d09d3990a1bb48737cf91855de306fb385`  uv.lock
+- `aad6ed5fa4448390c64cd0b895450c5fae1c8466db3711b196dc1dbcfd2c8197`  uv.lock

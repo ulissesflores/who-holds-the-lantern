@@ -116,7 +116,7 @@ hashes: 0 problem(s) in the source files and scripts
   ...
 research trail verified
 == verify seal
-seal holds: chain_hash 362ffcdff9ff882466fb8fe83786dafa5a5010167bc2a04f13ad74e585f92dc9
+seal holds: chain_hash d7d962fc49cadab476013aa67bc1220525bfb13ad3f672ca8c2476408e475336
 provenance verified
 ```
 
@@ -226,7 +226,7 @@ provenance verified
 <div dir="ltr">
 
 ```text
-362ffcdff9ff882466fb8fe83786dafa5a5010167bc2a04f13ad74e585f92dc9
+d7d962fc49cadab476013aa67bc1220525bfb13ad3f672ca8c2476408e475336
 ```
 
 </div>

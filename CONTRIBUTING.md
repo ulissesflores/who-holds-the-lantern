@@ -28,5 +28,9 @@ Any change under `code/`, `scripts/`, `tests/`, `data/`, `colab/`, `timestamps/`
 `chain_hash`; it is recomputed by the maintainer with `python make_provenance.py` in the version that accepts it. New
 Python files carry the SPDX header and a numpy-style module docstring, and every function a numpy-style docstring.
 
+**Test policy.** Major new functionality must come with tests in the same pull request: a new module, script or
+published number gets a `tests/test_*.py` file (or new cases in the existing one) that the automated suite runs, and the
+CI blocks the merge when it fails. Tests for a published number assert the value recorded in `data/paper_numbers.json`.
+
 Reproduction reports are as useful as patches: if `run_all.py` fails on your machine, say what platform, Python and
 library versions you used and paste the failing line.
