@@ -44,15 +44,15 @@ Este repositório acompanha uma avaliação de Balestriero e LeCun, "Proving and
 
 ## O artigo
 
-O artigo, *Codex Hash Research Report 2026-11*, tem edições em português (Brasil), inglês, espanhol, italiano e hebraico. Os PDFs são publicados com o DOI.
+O artigo, *Codex Hash Research Report 2026-11*, tem edições em português (Brasil), inglês, espanhol, italiano e hebraico. Os PDFs são publicados no registro próprio do artigo, com o DOI do artigo.
 
 | Edição | Título | PDF |
 | --- | --- | --- |
-| **Português (Brasil)** | Quem segura a lanterna? O que o teorema platônico de Balestriero e LeCun prova, e o que as sombras não mostram | com o DOI |
-| Inglês | Who Holds the Lantern? What Balestriero and LeCun's Platonic Theorem Proves, and What the Shadows Do Not Show | com o DOI |
-| Espanhol | ¿Quién sostiene la linterna? Lo que demuestra el teorema platónico de Balestriero y LeCun, y lo que las sombras no muestran | com o DOI |
-| Italiano | Chi regge la lanterna? Che cosa dimostra il teorema platonico di Balestriero e LeCun, e che cosa le ombre non mostrano | com o DOI |
-| Hebraico | מי מחזיק בפנס? מה שהמשפט האפלטוני של Balestriero ושל LeCun מוכיח, ומה שהצללים אינם מראים | com o DOI |
+| **Português (Brasil)** | Quem segura a lanterna? O que o teorema platônico de Balestriero e LeCun prova, e o que as sombras não mostram | com o DOI do artigo |
+| Inglês | Who Holds the Lantern? What Balestriero and LeCun's Platonic Theorem Proves, and What the Shadows Do Not Show | com o DOI do artigo |
+| Espanhol | ¿Quién sostiene la linterna? Lo que demuestra el teorema platónico de Balestriero y LeCun, y lo que las sombras no muestran | com o DOI do artigo |
+| Italiano | Chi regge la lanterna? Che cosa dimostra il teorema platonico di Balestriero e LeCun, e che cosa le ombre non mostrano | com o DOI do artigo |
+| Hebraico | מי מחזיק בפנס? מה שהמשפט האפלטוני של Balestriero ושל LeCun מוכיח, ומה שהצללים אינם מראים | com o DOI do artigo |
 
 ## O que isto contribui
 
@@ -71,7 +71,7 @@ O artigo, *Codex Hash Research Report 2026-11*, tem edições em português (Bra
 | Testes | 668 testes travam as regras de decisão e todo número que o artigo cita |
 | Reproduzir | Trilha 1: minutos em CPU, sem rede. Trilha 2: horas, e uma GPU para o Estudo 4 ([`REPRODUCIBILITY.md`](REPRODUCIBILITY.md)) |
 | Ambiente | Python 3.11 ou 3.12; o ambiente exato das execuções congeladas está em [`requirements.lock`](requirements.lock) |
-| Não distribuído | Imagens e legendas do Flickr30k, pesos dos codificadores e o código de origem (baixados em revisões fixadas, ver [`NOTICE`](NOTICE)); os PDFs do artigo, publicados com o DOI |
+| Não distribuído | Imagens e legendas do Flickr30k, pesos dos codificadores e o código de origem (baixados em revisões fixadas, ver [`NOTICE`](NOTICE)); os PDFs do artigo, publicados com o DOI do artigo |
 
 ## Início rápido
 

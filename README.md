@@ -44,15 +44,15 @@ This repository is the companion of an evaluation of Balestriero and LeCun, "Pro
 
 ## The article
 
-The article, *Codex Hash Research Report 2026-11*, has editions in Portuguese (Brazil), English, Spanish, Italian and Hebrew. The PDFs are published with the DOI.
+The article, *Codex Hash Research Report 2026-11*, has editions in Portuguese (Brazil), English, Spanish, Italian and Hebrew. The PDFs are published in the article's own record, with the article's DOI.
 
 | Edition | Title | PDF |
 | --- | --- | --- |
-| **English** | Who Holds the Lantern? What Balestriero and LeCun's Platonic Theorem Proves, and What the Shadows Do Not Show | with the DOI |
-| Portuguese (Brazil) | Quem segura a lanterna? O que o teorema platônico de Balestriero e LeCun prova, e o que as sombras não mostram | with the DOI |
-| Spanish | ¿Quién sostiene la linterna? Lo que demuestra el teorema platónico de Balestriero y LeCun, y lo que las sombras no muestran | with the DOI |
-| Italian | Chi regge la lanterna? Che cosa dimostra il teorema platonico di Balestriero e LeCun, e che cosa le ombre non mostrano | with the DOI |
-| Hebrew | מי מחזיק בפנס? מה שהמשפט האפלטוני של Balestriero ושל LeCun מוכיח, ומה שהצללים אינם מראים | with the DOI |
+| **English** | Who Holds the Lantern? What Balestriero and LeCun's Platonic Theorem Proves, and What the Shadows Do Not Show | with the article's DOI |
+| Portuguese (Brazil) | Quem segura a lanterna? O que o teorema platônico de Balestriero e LeCun prova, e o que as sombras não mostram | with the article's DOI |
+| Spanish | ¿Quién sostiene la linterna? Lo que demuestra el teorema platónico de Balestriero y LeCun, y lo que las sombras no muestran | with the article's DOI |
+| Italian | Chi regge la lanterna? Che cosa dimostra il teorema platonico di Balestriero e LeCun, e che cosa le ombre non mostrano | with the article's DOI |
+| Hebrew | מי מחזיק בפנס? מה שהמשפט האפלטוני של Balestriero ושל LeCun מוכיח, ומה שהצללים אינם מראים | with the article's DOI |
 
 ## What this contributes
 
@@ -71,7 +71,7 @@ The article, *Codex Hash Research Report 2026-11*, has editions in Portuguese (B
 | Tests | 668 tests lock the decision rules and every number the article cites |
 | Reproduce | Track 1: minutes on a CPU, no network. Track 2: hours, and a GPU for Study 4 ([`REPRODUCIBILITY.md`](REPRODUCIBILITY.md)) |
 | Environment | Python 3.11 or 3.12; the exact environment of the frozen runs is in [`requirements.lock`](requirements.lock) |
-| Not distributed | Flickr30k images and captions, encoder weights and the upstream code (fetched at pinned revisions, see [`NOTICE`](NOTICE)); the article PDFs, which are published with the DOI |
+| Not distributed | Flickr30k images and captions, encoder weights and the upstream code (fetched at pinned revisions, see [`NOTICE`](NOTICE)); the article PDFs, which are published with the article's DOI |
 
 ## Quick start
 
