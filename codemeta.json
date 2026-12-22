@@ -40,6 +40,46 @@
       "@type": "ScholarlyArticle",
       "name": "Same-State Pairs Make One JEPA Proof of the Platonic Representation Hypothesis Vacuous: A Correction and a Gauge Ledger",
       "url": "https://arxiv.org/abs/2611.16182"
+    },
+    {
+      "@type": "ScholarlyArticle",
+      "@id": "https://doi.org/10.5281/zenodo.25534796",
+      "identifier": "https://doi.org/10.5281/zenodo.25534796",
+      "name": "Who Holds the Lantern? What Balestriero and LeCun's Platonic Theorem Proves, and What the Shadows Do Not Show",
+      "inLanguage": "en",
+      "url": "https://doi.org/10.5281/zenodo.25534796"
+    },
+    {
+      "@type": "ScholarlyArticle",
+      "@id": "https://doi.org/10.5281/zenodo.25534798",
+      "identifier": "https://doi.org/10.5281/zenodo.25534798",
+      "name": "Who Holds the Lantern? What Balestriero and LeCun's Platonic Theorem Proves, and What the Shadows Do Not Show",
+      "inLanguage": "pt-BR",
+      "url": "https://doi.org/10.5281/zenodo.25534798"
+    },
+    {
+      "@type": "ScholarlyArticle",
+      "@id": "https://doi.org/10.5281/zenodo.25534800",
+      "identifier": "https://doi.org/10.5281/zenodo.25534800",
+      "name": "Who Holds the Lantern? What Balestriero and LeCun's Platonic Theorem Proves, and What the Shadows Do Not Show",
+      "inLanguage": "es",
+      "url": "https://doi.org/10.5281/zenodo.25534800"
+    },
+    {
+      "@type": "ScholarlyArticle",
+      "@id": "https://doi.org/10.5281/zenodo.25534802",
+      "identifier": "https://doi.org/10.5281/zenodo.25534802",
+      "name": "Who Holds the Lantern? What Balestriero and LeCun's Platonic Theorem Proves, and What the Shadows Do Not Show",
+      "inLanguage": "it",
+      "url": "https://doi.org/10.5281/zenodo.25534802"
+    },
+    {
+      "@type": "ScholarlyArticle",
+      "@id": "https://doi.org/10.5281/zenodo.25534804",
+      "identifier": "https://doi.org/10.5281/zenodo.25534804",
+      "name": "Who Holds the Lantern? What Balestriero and LeCun's Platonic Theorem Proves, and What the Shadows Do Not Show",
+      "inLanguage": "he",
+      "url": "https://doi.org/10.5281/zenodo.25534804"
     }
   ],
   "isBasedOn": "https://github.com/galilai-group/prh-proof",
@@ -47,6 +87,9 @@
     "https://arxiv.org/abs/2610.39302",
     "https://arxiv.org/abs/2611.16182",
     "https://github.com/galilai-group/prh-proof",
-    "https://ulissesflores.com"
-  ]
+    "https://ulissesflores.com",
+    "https://doi.org/10.5281/zenodo.25534302"
+  ],
+  "identifier": "https://doi.org/10.5281/zenodo.25534302",
+  "@id": "https://doi.org/10.5281/zenodo.25534302"
 }

@@ -44,15 +44,15 @@ Este repositório acompanha uma avaliação de Balestriero e LeCun, "Proving and
 
 ## O artigo
 
-O artigo, *Codex Hash Research Report 2026-11*, tem edições em português (Brasil), inglês, espanhol, italiano e hebraico. Os PDFs são publicados no registro próprio do artigo, com o DOI do artigo.
+O artigo, *Codex Hash Research Report 2026-11*, tem edições em português (Brasil), inglês, espanhol, italiano e hebraico. O PDF e o DOCX de cada edição estão em [`docs/paper/`](docs/paper/); cada edição tem o seu próprio DOI no Zenodo, e o pacote tem o DOI de conceito [10.5281/zenodo.25534302](https://doi.org/10.5281/zenodo.25534302). A edição deste README: [PDF](docs/paper/paper-final.pdf).
 
 | Edição | Título | PDF |
 | --- | --- | --- |
-| **Português (Brasil)** | Quem segura a lanterna? O que o teorema platônico de Balestriero e LeCun prova, e o que as sombras não mostram | com o DOI do artigo |
-| Inglês | Who Holds the Lantern? What Balestriero and LeCun's Platonic Theorem Proves, and What the Shadows Do Not Show | com o DOI do artigo |
-| Espanhol | ¿Quién sostiene la linterna? Lo que demuestra el teorema platónico de Balestriero y LeCun, y lo que las sombras no muestran | com o DOI do artigo |
-| Italiano | Chi regge la lanterna? Che cosa dimostra il teorema platonico di Balestriero e LeCun, e che cosa le ombre non mostrano | com o DOI do artigo |
-| Hebraico | מי מחזיק בפנס? מה שהמשפט האפלטוני של Balestriero ושל LeCun מוכיח, ומה שהצללים אינם מראים | com o DOI do artigo |
+| **Português (Brasil)** | Quem segura a lanterna? O que o teorema platônico de Balestriero e LeCun prova, e o que as sombras não mostram | [PDF](docs/paper/paper-final.pdf) · [DOCX](docs/paper/paper-final.docx) · DOI [10.5281/zenodo.25534798](https://doi.org/10.5281/zenodo.25534798) |
+| Inglês | Who Holds the Lantern? What Balestriero and LeCun's Platonic Theorem Proves, and What the Shadows Do Not Show | [PDF](docs/paper/paper-final-en.pdf) · [DOCX](docs/paper/paper-final-en.docx) · DOI [10.5281/zenodo.25534796](https://doi.org/10.5281/zenodo.25534796) |
+| Espanhol | ¿Quién sostiene la linterna? Lo que demuestra el teorema platónico de Balestriero y LeCun, y lo que las sombras no muestran | [PDF](docs/paper/paper-final-es.pdf) · [DOCX](docs/paper/paper-final-es.docx) · DOI [10.5281/zenodo.25534800](https://doi.org/10.5281/zenodo.25534800) |
+| Italiano | Chi regge la lanterna? Che cosa dimostra il teorema platonico di Balestriero e LeCun, e che cosa le ombre non mostrano | [PDF](docs/paper/paper-final-it.pdf) · [DOCX](docs/paper/paper-final-it.docx) · DOI [10.5281/zenodo.25534802](https://doi.org/10.5281/zenodo.25534802) |
+| Hebraico | מי מחזיק בפנס? מה שהמשפט האפלטוני של Balestriero ושל LeCun מוכיח, ומה שהצללים אינם מראים | [PDF](docs/paper/paper-final-he.pdf) · [DOCX](docs/paper/paper-final-he.docx) · DOI [10.5281/zenodo.25534804](https://doi.org/10.5281/zenodo.25534804) |
 
 ## O que isto contribui
 
@@ -71,7 +71,7 @@ O artigo, *Codex Hash Research Report 2026-11*, tem edições em português (Bra
 | Testes | 668 testes travam as regras de decisão e todo número que o artigo cita |
 | Reproduzir | Trilha 1: minutos em CPU, sem rede. Trilha 2: horas, e uma GPU para o Estudo 4 ([`REPRODUCIBILITY.md`](REPRODUCIBILITY.md)) |
 | Ambiente | Python 3.11 ou 3.12; o ambiente exato das execuções congeladas está em [`requirements.lock`](requirements.lock) |
-| Não distribuído | Imagens e legendas do Flickr30k, pesos dos codificadores e o código de origem (baixados em revisões fixadas, ver [`NOTICE`](NOTICE)); os PDFs do artigo, publicados com o DOI do artigo |
+| Não distribuído | Imagens e legendas do Flickr30k, pesos dos codificadores e o código de origem (baixados em revisões fixadas, ver [`NOTICE`](NOTICE)) |
 
 ## Início rápido
 
@@ -99,7 +99,7 @@ hashes: 0 problem(s) in the source files and scripts
   ...
 research trail verified
 == verify seal
-seal holds: chain_hash f2d7ac9280a250da463a5e69d335131ea16b0fec76b15126a8a593e5f32c3b26
+seal holds: chain_hash 00c9efe70cdad529bf28aad352fd1167fd7582dbf55161c7562fe1d9198dcaa1
 provenance verified
 ```
 
@@ -181,7 +181,7 @@ As figuras são desenhadas a partir dos arquivos congelados por [`scripts/make_f
 Um `chain_hash` SHA-256 sela o código, os testes, as evidências congeladas e os resultados congelados. O `chain_hash` abaixo é o desta versão (lido de [`output/provenance.json`](output/provenance.json)); ele muda sempre que um arquivo selado muda.
 
 ```text
-f2d7ac9280a250da463a5e69d335131ea16b0fec76b15126a8a593e5f32c3b26
+00c9efe70cdad529bf28aad352fd1167fd7582dbf55161c7562fe1d9198dcaa1
 ```
 
 ```bash
@@ -251,15 +251,26 @@ run_all.py, make_provenance.py, verify_trail.py, verify_paper_numbers.py
 
 ## Citação
 
-Cite o software como abaixo. [`CITATION.cff`](CITATION.cff) traz os metadados de citação em formato que as ferramentas de citação leem.
+Cite o artigo e o pacote separadamente, como abaixo: o artigo pelo DOI da edição em inglês, o pacote pelo DOI de conceito. [`CITATION.cff`](CITATION.cff) traz os metadados de citação em formato que as ferramentas de citação leem.
 
 ```bibtex
+@techreport{flores2026lanternarticle,
+  author      = {Flores, Carlos Ulisses},
+  title       = {Who Holds the Lantern? What Balestriero and LeCun's Platonic Theorem Proves, and What the Shadows Do Not Show},
+  institution = {Codex Hash Research Laboratory},
+  type        = {Codex Hash Research Report 2026-11},
+  year        = {2026},
+  doi         = {10.5281/zenodo.25534796},
+  url         = {https://doi.org/10.5281/zenodo.25534796}
+}
+
 @software{flores2026lantern,
   author  = {Flores, Carlos Ulisses},
-  title   = {Who Holds the Lantern? What Balestriero and LeCun's Platonic Theorem Proves, and What the Shadows Do Not Show},
+  title   = {Who Holds the Lantern? Replication package},
   year    = {2026},
   version = {1.0.0},
-  url     = {https://github.com/ulissesflores/who-holds-the-lantern}
+  doi     = {10.5281/zenodo.25534302},
+  url     = {https://doi.org/10.5281/zenodo.25534302}
 }
 ```
 

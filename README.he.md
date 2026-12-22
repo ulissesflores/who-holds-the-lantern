@@ -50,15 +50,15 @@
 
 ## המאמר
 
-למאמר, *Codex Hash Research Report 2026-11*, יש מהדורות בפורטוגזית (ברזיל), באנגלית, בספרדית, באיטלקית ובעברית. קובצי ה־PDF מתפרסמים ברשומה הנפרדת של המאמר, עם ה־DOI של המאמר.
+למאמר, *Codex Hash Research Report 2026-11*, יש מהדורות בפורטוגזית (ברזיל), באנגלית, בספרדית, באיטלקית ובעברית. ה־PDF וה־DOCX של כל מהדורה נמצאים ב־[`docs/paper/`](docs/paper/); לכל מהדורה יש DOI משלה ב־Zenodo, ולחבילה יש DOI של מושג [10.5281/zenodo.25534302](https://doi.org/10.5281/zenodo.25534302). המהדורה של README זה: [PDF](docs/paper/paper-final-he.pdf).
 
 | מהדורה | כותרת | PDF |
 | --- | --- | --- |
-| **אנגלית** | Who Holds the Lantern? What Balestriero and LeCun's Platonic Theorem Proves, and What the Shadows Do Not Show | עם ה־DOI של המאמר |
-| עברית | מי מחזיק בפנס? מה שהמשפט האפלטוני של Balestriero ושל LeCun מוכיח, ומה שהצללים אינם מראים | עם ה־DOI של המאמר |
-| פורטוגזית (ברזיל) | Quem segura a lanterna? O que o teorema platônico de Balestriero e LeCun prova, e o que as sombras não mostram | עם ה־DOI של המאמר |
-| ספרדית | ¿Quién sostiene la linterna? Lo que demuestra el teorema platónico de Balestriero y LeCun, y lo que las sombras no muestran | עם ה־DOI של המאמר |
-| איטלקית | Chi regge la lanterna? Che cosa dimostra il teorema platonico di Balestriero e LeCun, e che cosa le ombre non mostrano | עם ה־DOI של המאמר |
+| **אנגלית** | Who Holds the Lantern? What Balestriero and LeCun's Platonic Theorem Proves, and What the Shadows Do Not Show | [PDF](docs/paper/paper-final-en.pdf) · [DOCX](docs/paper/paper-final-en.docx) · DOI [10.5281/zenodo.25534796](https://doi.org/10.5281/zenodo.25534796) |
+| עברית | מי מחזיק בפנס? מה שהמשפט האפלטוני של Balestriero ושל LeCun מוכיח, ומה שהצללים אינם מראים | [PDF](docs/paper/paper-final-he.pdf) · [DOCX](docs/paper/paper-final-he.docx) · DOI [10.5281/zenodo.25534804](https://doi.org/10.5281/zenodo.25534804) |
+| פורטוגזית (ברזיל) | Quem segura a lanterna? O que o teorema platônico de Balestriero e LeCun prova, e o que as sombras não mostram | [PDF](docs/paper/paper-final.pdf) · [DOCX](docs/paper/paper-final.docx) · DOI [10.5281/zenodo.25534798](https://doi.org/10.5281/zenodo.25534798) |
+| ספרדית | ¿Quién sostiene la linterna? Lo que demuestra el teorema platónico de Balestriero y LeCun, y lo que las sombras no muestran | [PDF](docs/paper/paper-final-es.pdf) · [DOCX](docs/paper/paper-final-es.docx) · DOI [10.5281/zenodo.25534800](https://doi.org/10.5281/zenodo.25534800) |
+| איטלקית | Chi regge la lanterna? Che cosa dimostra il teorema platonico di Balestriero e LeCun, e che cosa le ombre non mostrano | [PDF](docs/paper/paper-final-it.pdf) · [DOCX](docs/paper/paper-final-it.docx) · DOI [10.5281/zenodo.25534802](https://doi.org/10.5281/zenodo.25534802) |
 
 ## מה זה תורם
 
@@ -77,7 +77,7 @@
 | בדיקות | 668 בדיקות מקבעות את כללי ההחלטה ואת כל מספר שהמאמר מצטט |
 | שחזור | מסלול 1: דקות על מעבד, בלי רשת. מסלול 2: שעות, ו־GPU למחקר 4 ([`REPRODUCIBILITY.md`](REPRODUCIBILITY.md)) |
 | סביבה | Python 3.11 או 3.12; הסביבה המדויקת של ההרצות הקפואות נמצאת ב־[`requirements.lock`](requirements.lock) |
-| לא מופץ | תמונות וכיתובים של Flickr30k, משקלי המקודדים וקוד המקור (יורדים בגרסאות נעולות, ראו [`NOTICE`](NOTICE)); קובצי ה־PDF של המאמר, המתפרסמים עם ה־DOI של המאמר |
+| לא מופץ | תמונות וכיתובים של Flickr30k, משקלי המקודדים וקוד המקור (יורדים בגרסאות נעולות, ראו [`NOTICE`](NOTICE)) |
 
 ## התחלה מהירה
 
@@ -117,7 +117,7 @@ hashes: 0 problem(s) in the source files and scripts
   ...
 research trail verified
 == verify seal
-seal holds: chain_hash f2d7ac9280a250da463a5e69d335131ea16b0fec76b15126a8a593e5f32c3b26
+seal holds: chain_hash 00c9efe70cdad529bf28aad352fd1167fd7582dbf55161c7562fe1d9198dcaa1
 provenance verified
 ```
 
@@ -227,7 +227,7 @@ provenance verified
 <div dir="ltr">
 
 ```text
-f2d7ac9280a250da463a5e69d335131ea16b0fec76b15126a8a593e5f32c3b26
+00c9efe70cdad529bf28aad352fd1167fd7582dbf55161c7562fe1d9198dcaa1
 ```
 
 </div>
@@ -329,19 +329,30 @@ run_all.py, make_provenance.py, verify_trail.py, verify_paper_numbers.py
 
 ## ציטוט
 
-יש לצטט את התוכנה כך. [`CITATION.cff`](CITATION.cff) מכיל את מטא־נתוני הציטוט בפורמט שכלי ציטוט קוראים.
+יש לצטט את המאמר ואת החבילה בנפרד, כך: את המאמר לפי ה־DOI של המהדורה האנגלית, את החבילה לפי ה־DOI של המושג. [`CITATION.cff`](CITATION.cff) מכיל את מטא־נתוני הציטוט בפורמט שכלי ציטוט קוראים.
 
 </div>
 
 <div dir="ltr">
 
 ```bibtex
+@techreport{flores2026lanternarticle,
+  author      = {Flores, Carlos Ulisses},
+  title       = {Who Holds the Lantern? What Balestriero and LeCun's Platonic Theorem Proves, and What the Shadows Do Not Show},
+  institution = {Codex Hash Research Laboratory},
+  type        = {Codex Hash Research Report 2026-11},
+  year        = {2026},
+  doi         = {10.5281/zenodo.25534796},
+  url         = {https://doi.org/10.5281/zenodo.25534796}
+}
+
 @software{flores2026lantern,
   author  = {Flores, Carlos Ulisses},
-  title   = {Who Holds the Lantern? What Balestriero and LeCun's Platonic Theorem Proves, and What the Shadows Do Not Show},
+  title   = {Who Holds the Lantern? Replication package},
   year    = {2026},
   version = {1.0.0},
-  url     = {https://github.com/ulissesflores/who-holds-the-lantern}
+  doi     = {10.5281/zenodo.25534302},
+  url     = {https://doi.org/10.5281/zenodo.25534302}
 }
 ```
 

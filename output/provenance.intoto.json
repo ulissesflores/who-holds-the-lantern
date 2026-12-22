@@ -23,7 +23,7 @@
       "byproducts": [
         {
           "digest": {
-            "sha256": "f2d7ac9280a250da463a5e69d335131ea16b0fec76b15126a8a593e5f32c3b26"
+            "sha256": "00c9efe70cdad529bf28aad352fd1167fd7582dbf55161c7562fe1d9198dcaa1"
           },
           "name": "chain_hash"
         }
@@ -235,13 +235,73 @@
     },
     {
       "digest": {
+        "sha256": "02c6a252cd90a79197c5266e4052f529e7094ca0d3a891d6a8649fc96ab82b51"
+      },
+      "name": "docs/paper/paper-final-en.docx"
+    },
+    {
+      "digest": {
+        "sha256": "dd3ad4425997e806160e77dd8c85c3ce27a24a3eec1f39ee40298a8587f18a7c"
+      },
+      "name": "docs/paper/paper-final-en.pdf"
+    },
+    {
+      "digest": {
+        "sha256": "3bdf34d270953555e5ccafc73a558c017e36a0b88ee2019c9b2806192d08a488"
+      },
+      "name": "docs/paper/paper-final-es.docx"
+    },
+    {
+      "digest": {
+        "sha256": "53d7e9e58c42cee3d36c037c33dcf25a48f3b69e6b8e88da24119a719bad2954"
+      },
+      "name": "docs/paper/paper-final-es.pdf"
+    },
+    {
+      "digest": {
+        "sha256": "0b2ba94bfe57cfaec7a77256cf4db675224ce4a4df01909dacba748a4a22722b"
+      },
+      "name": "docs/paper/paper-final-he.docx"
+    },
+    {
+      "digest": {
+        "sha256": "1ec14da600701bb1c45db5972e82260eab77e87e7503386987a26d1620d53fec"
+      },
+      "name": "docs/paper/paper-final-he.pdf"
+    },
+    {
+      "digest": {
+        "sha256": "70ba56af9173f10f5edccb11dc3954a8814ae6828c002c3519219ef61c664829"
+      },
+      "name": "docs/paper/paper-final-it.docx"
+    },
+    {
+      "digest": {
+        "sha256": "24811171048327ec6e508d0d694e810a94bcddf303de0403b7976f732ba6df8d"
+      },
+      "name": "docs/paper/paper-final-it.pdf"
+    },
+    {
+      "digest": {
+        "sha256": "39d487f635923c0bc8f0bfaa0454c15a46a6fa3d221aa29793d107d4244a6725"
+      },
+      "name": "docs/paper/paper-final.docx"
+    },
+    {
+      "digest": {
+        "sha256": "bdcbfbf54606d9967346a9d524d58d01969ef3257930888590d993591288ad76"
+      },
+      "name": "docs/paper/paper-final.pdf"
+    },
+    {
+      "digest": {
         "sha256": "3723f838075fa27b0e560a131600bd51aafa0b97780e95d890d3aa2687dbc376"
       },
       "name": "docs/research-trail/README.md"
     },
     {
       "digest": {
-        "sha256": "a4029058d08315bf54bc504bf91a93ea3c49dec74990872c0b98ee3d88890c8f"
+        "sha256": "783c83e666d54f22784ccc019cd6be00e239298efd865ae94d7ebcc7087370c1"
       },
       "name": "make_provenance.py"
     },

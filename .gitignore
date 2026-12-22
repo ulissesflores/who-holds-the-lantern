@@ -13,6 +13,3 @@ lantern-run-all-*/
 .idea/
 .vscode/
 *.ots.bak
-
-# Article PDF and DOCX enter only with the DOI
-docs/paper/

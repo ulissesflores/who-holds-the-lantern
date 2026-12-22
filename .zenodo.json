@@ -1,7 +1,7 @@
 {
   "title": "Who Holds the Lantern? What Balestriero and LeCun's Platonic Theorem Proves, and What the Shadows Do Not Show",
   "upload_type": "software",
-  "version": "1.0.0-rc1",
+  "version": "1.0.0",
   "access_right": "open",
   "imprint_publisher": "Codex Hash Research Laboratory",
   "notes": "Licenses: Apache-2.0 (code) and CC BY 4.0 (documents, data and figures).",
@@ -37,6 +37,36 @@
       "identifier": "https://github.com/galilai-group/prh-proof",
       "relation": "references",
       "resource_type": "software"
+    },
+    {
+      "identifier": "10.5281/zenodo.25534796",
+      "relation": "isDocumentedBy",
+      "scheme": "doi",
+      "resource_type": "publication-report"
+    },
+    {
+      "identifier": "10.5281/zenodo.25534798",
+      "relation": "isDocumentedBy",
+      "scheme": "doi",
+      "resource_type": "publication-report"
+    },
+    {
+      "identifier": "10.5281/zenodo.25534800",
+      "relation": "isDocumentedBy",
+      "scheme": "doi",
+      "resource_type": "publication-report"
+    },
+    {
+      "identifier": "10.5281/zenodo.25534802",
+      "relation": "isDocumentedBy",
+      "scheme": "doi",
+      "resource_type": "publication-report"
+    },
+    {
+      "identifier": "10.5281/zenodo.25534804",
+      "relation": "isDocumentedBy",
+      "scheme": "doi",
+      "resource_type": "publication-report"
     }
   ]
 }
