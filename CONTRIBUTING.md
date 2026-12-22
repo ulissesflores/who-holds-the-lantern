@@ -1,5 +1,7 @@
 # Contributing
 
+**English** · [Português (Brasil)](docs/community/CONTRIBUTING.pt-BR.md) · [Español](docs/community/CONTRIBUTING.es.md) · [Italiano](docs/community/CONTRIBUTING.it.md) · [עברית](docs/community/CONTRIBUTING.he.md)
+
 This repository accompanies a finished evaluation. Its pre-registrations, outputs, code that ran, and time-stamps are
 frozen: their hashes were recorded and stamped, so they are not edited, moved or reformatted. What that means in practice:
 
@@ -34,3 +36,5 @@ CI blocks the merge when it fails. Tests for a published number assert the value
 
 Reproduction reports are as useful as patches: if `run_all.py` fails on your machine, say what platform, Python and
 library versions you used and paste the failing line.
+
+Participation is governed by the [Code of Conduct](CODE_OF_CONDUCT.md).

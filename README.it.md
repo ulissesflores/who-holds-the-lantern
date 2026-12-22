@@ -15,6 +15,7 @@
 [![Open in Colab](https://colab.research.google.com/assets/colab-badge.svg)](https://colab.research.google.com/github/ulissesflores/who-holds-the-lantern/blob/main/colab/replication.ipynb)
 [![CI](https://github.com/ulissesflores/who-holds-the-lantern/actions/workflows/ci.yml/badge.svg)](https://github.com/ulissesflores/who-holds-the-lantern/actions/workflows/ci.yml)
 [![OpenSSF Scorecard](https://api.scorecard.dev/projects/github.com/ulissesflores/who-holds-the-lantern/badge)](https://scorecard.dev/viewer/?uri=github.com/ulissesflores/who-holds-the-lantern)
+[![OpenSSF Best Practices](https://www.bestpractices.dev/projects/18452/badge)](https://www.bestpractices.dev/projects/18452)
 
 [English](README.md) · [Português (Brasil)](README.pt-BR.md) · [Español](README.es.md) · **Italiano** · [עברית](README.he.md)
 
@@ -43,15 +44,15 @@ Questo repository accompagna una valutazione di Balestriero e LeCun, "Proving an
 
 ## L'articolo
 
-L'articolo, *Codex Hash Research Report 2026-11*, ha edizioni in portoghese (Brasile), inglese, spagnolo e italiano. I PDF sono pubblicati solo con il DOI, quindi nessuno è ancora in questo repository: ogni edizione arriva con il DOI. Chi legge l'ebraico è servito dall'edizione inglese finché non esisterà un'edizione in ebraico.
+L'articolo, *Codex Hash Research Report 2026-11*, ha edizioni in portoghese (Brasile), inglese, spagnolo, italiano ed ebraico. I PDF sono pubblicati con il DOI.
 
 | Edizione | Titolo | PDF |
 | --- | --- | --- |
-| **Italiano** | Chi regge la lanterna? Che cosa dimostra il teorema platonico di Balestriero e LeCun, e che cosa le ombre non mostrano | arriva con il DOI |
-| Inglese | Who Holds the Lantern? What Balestriero and LeCun's Platonic Theorem Proves, and What the Shadows Do Not Show | arriva con il DOI |
-| Portoghese (Brasile) | Quem segura a lanterna? O que o teorema platônico de Balestriero e LeCun prova, e o que as sombras não mostram | arriva con il DOI |
-| Spagnolo | ¿Quién sostiene la linterna? Lo que demuestra el teorema platónico de Balestriero y LeCun, y lo que las sombras no muestran | arriva con il DOI |
-| Ebraico | - | ancora nessuna edizione; leggi l'edizione inglese |
+| **Italiano** | Chi regge la lanterna? Che cosa dimostra il teorema platonico di Balestriero e LeCun, e che cosa le ombre non mostrano | con il DOI |
+| Inglese | Who Holds the Lantern? What Balestriero and LeCun's Platonic Theorem Proves, and What the Shadows Do Not Show | con il DOI |
+| Portoghese (Brasile) | Quem segura a lanterna? O que o teorema platônico de Balestriero e LeCun prova, e o que as sombras não mostram | con il DOI |
+| Spagnolo | ¿Quién sostiene la linterna? Lo que demuestra el teorema platónico de Balestriero y LeCun, y lo que las sombras no muestran | con il DOI |
+| Ebraico | מי מחזיק בפנס? מה שהמשפט האפלטוני של Balestriero ושל LeCun מוכיח, ומה שהצללים אינם מראים | con il DOI |
 
 ## Che cosa contribuisce
 
@@ -63,14 +64,14 @@ L'articolo, *Codex Hash Research Report 2026-11*, ha edizioni in portoghese (Bra
 
 | | |
 | --- | --- |
-| Che cos'è | Repository di accompagnamento di una valutazione di arXiv:2610.39302, costruita su arXiv:2611.16182; versione 0.1.0, ancora senza DOI |
+| Che cos'è | Repository di accompagnamento di una valutazione di arXiv:2610.39302, costruita su arXiv:2611.16182; versione 1.0.0 |
 | Studi | Otto, registrati prima di essere eseguiti: 1, 2, 2b, 2c, 3, 4, 5 e 7; lo Studio 6 è stato progettato e non eseguito ([`docs/findings.md`](docs/findings.md)) |
 | Marche temporali | 17 prove OpenTimestamps (Bitcoin) e ricevute RFC 3161 (FreeTSA) sulle preregistrazioni e sulle teste della traccia di ricerca ([`timestamps/README.md`](timestamps/README.md)) |
-| Decisioni | 14 registri di decisione architetturale ([`docs/adr/`](docs/adr/README.md)) |
+| Decisioni | 16 registri di decisione architetturale ([`docs/adr/`](docs/adr/README.md)) |
 | Test | 668 test fissano le regole di decisione e ogni numero citato dall'articolo |
 | Riprodurre | Percorso 1: minuti su CPU, senza rete. Percorso 2: ore, e una GPU per lo Studio 4 ([`REPRODUCIBILITY.md`](REPRODUCIBILITY.md)) |
 | Ambiente | Python 3.11 o 3.12; l'ambiente esatto delle esecuzioni congelate è in [`requirements.lock`](requirements.lock) |
-| Non distribuito | Immagini e didascalie di Flickr30k, pesi dei codificatori e il codice di origine (scaricati a revisioni fissate, vedi [`NOTICE`](NOTICE)); i PDF dell'articolo fino al DOI |
+| Non distribuito | Immagini e didascalie di Flickr30k, pesi dei codificatori e il codice di origine (scaricati a revisioni fissate, vedi [`NOTICE`](NOTICE)); i PDF dell'articolo, pubblicati con il DOI |
 
 ## Avvio rapido
 
@@ -98,7 +99,7 @@ hashes: 0 problem(s) in the source files and scripts
   ...
 research trail verified
 == verify seal
-seal holds: chain_hash d7d962fc49cadab476013aa67bc1220525bfb13ad3f672ca8c2476408e475336
+seal holds: chain_hash f2d7ac9280a250da463a5e69d335131ea16b0fec76b15126a8a593e5f32c3b26
 provenance verified
 ```
 
@@ -180,7 +181,7 @@ Le figure sono disegnate dai file congelati con [`scripts/make_figures.py`](scri
 Un `chain_hash` SHA-256 sigilla il codice, i test, le evidenze congelate e i risultati congelati. Il `chain_hash` qui sotto è quello di questa versione (letto da [`output/provenance.json`](output/provenance.json)); cambia ogni volta che cambia un file sigillato.
 
 ```text
-d7d962fc49cadab476013aa67bc1220525bfb13ad3f672ca8c2476408e475336
+f2d7ac9280a250da463a5e69d335131ea16b0fec76b15126a8a593e5f32c3b26
 ```
 
 ```bash
@@ -207,7 +208,7 @@ Ciò che ogni marca sigilla è in [`timestamps/README.md`](timestamps/README.md)
 | Documento | A che cosa risponde |
 | --- | --- |
 | [`docs/findings.md`](docs/findings.md) | Che cosa ha trovato ogni studio, con il file di ogni numero |
-| [`docs/adr/`](docs/adr/README.md) | Perché il repository è costruito così: quattordici registri di decisione |
+| [`docs/adr/`](docs/adr/README.md) | Perché il repository è costruito così: sedici registri di decisione |
 | [`docs/kit.md`](docs/kit.md) | Come eseguire il censimento delle didascalie sui tuoi dati (post hoc) |
 | [`docs/code-reference.md`](docs/code-reference.md) | File per file: scopo, input e output del codice sigillato |
 | [`docs/research-trail/`](docs/research-trail/README.md) | La proiezione pubblica della traccia di ricerca concatenata da hash |
@@ -215,6 +216,7 @@ Ciò che ogni marca sigilla è in [`timestamps/README.md`](timestamps/README.md)
 | [`timestamps/README.md`](timestamps/README.md) | Che cosa sigilla ogni marca temporale e come verificarla |
 | [`CONTRIBUTING.md`](CONTRIBUTING.md) | Come segnalare un errore o proporre una correzione |
 | [`SECURITY.md`](SECURITY.md) | Come segnalare un problema di sicurezza |
+| [`CODE_OF_CONDUCT.md`](CODE_OF_CONDUCT.md) | Le regole di partecipazione, in cinque lingue |
 
 I documenti di `docs/`, le preregistrazioni e gli output congelati sono solo in inglese: un documento datato e un file congelato non si traducono.
 
@@ -249,16 +251,15 @@ run_all.py, make_provenance.py, verify_trail.py, verify_paper_numbers.py
 
 ## Citazione
 
-Questa versione non ha ancora un DOI; il DOI viene aggiunto al rilascio. Cita il software come segue. [`CITATION.cff`](CITATION.cff) contiene i metadati di citazione in un formato che gli strumenti di citazione leggono.
+Cita il software come segue. [`CITATION.cff`](CITATION.cff) contiene i metadati di citazione in un formato che gli strumenti di citazione leggono.
 
 ```bibtex
 @software{flores2026lantern,
   author  = {Flores, Carlos Ulisses},
   title   = {Who Holds the Lantern? What Balestriero and LeCun's Platonic Theorem Proves, and What the Shadows Do Not Show},
   year    = {2026},
-  version = {0.1.0},
-  url     = {https://github.com/ulissesflores/who-holds-the-lantern},
-  note    = {Versione precedente al DOI; il DOI viene aggiunto al rilascio}
+  version = {1.0.0},
+  url     = {https://github.com/ulissesflores/who-holds-the-lantern}
 }
 ```
 

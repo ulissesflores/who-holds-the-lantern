@@ -1,6 +1,6 @@
 # Hash chain
 
-- **chain_hash** (SHA-256 over code, tests, frozen evidence and frozen results): `d7d962fc49cadab476013aa67bc1220525bfb13ad3f672ca8c2476408e475336`
+- **chain_hash** (SHA-256 over code, tests, frozen evidence and frozen results): `f2d7ac9280a250da463a5e69d335131ea16b0fec76b15126a8a593e5f32c3b26`
 - Recompute with `python make_provenance.py --verify`; cross-check with `shasum -a 256 -c output/SHA256SUMS.txt` from the repository root.
 - The chain depends on file bytes only. `python run_all.py` re-derives what can be re-derived and must end with the seal verified.
 
@@ -17,7 +17,7 @@
 - `79ea0c8c2681514c8d83121349649e153e2c28be96d13da6bb7c1ac9c890d7f2`  code/lantern/study7.py
 - `743f025bfa23374f21de6e382a9123152c71ded15b2290db8e8defb0a52f7b54`  code/lantern/theory.py
 - `a4029058d08315bf54bc504bf91a93ea3c49dec74990872c0b98ee3d88890c8f`  make_provenance.py
-- `d32b4411e0dc2a86822a73ad98c6aabfcfd8091d69a193f7313de745e9771126`  pyproject.toml
+- `bedb9e4c31fe63bb52570bd628c1eb2571c6a178355f3c0d3fb8283aebf7a8b1`  pyproject.toml
 - `c895e24f1feefc14dcaaec6677a3e052622919ee50505c2d9af406ef5b366441`  run_all.py
 - `3685537b753c064e2966f116bfca4573ad3304164f76bfcbdedf3a670615f7dc`  scripts/figure_labels.json
 - `9aae795d7a15b01dd4d63fc057034dc1fd13f877261e06d9f1d6dcfe3046ae51`  scripts/lantern_census.py
@@ -70,7 +70,7 @@
 - `aa3be28c88a5f7518825401da1d1bd4e19d17604f604286acdcc1b08e0301717`  bundles/lantern-study2-aa3be28c88a5.tar.gz
 - `ca06a7dce3ed59bf10992f94f762ddbee3f8e5ec635e5e9b846ff491c9ed01cf`  bundles/lantern-study2-ca06a7dce3ed.tar.gz
 - `fc5b5f3134268b096efb3a6b7a6717e4d2122f9b2183c2671c10346b8d145bdd`  bundles/lantern-study2-fc5b5f313426.tar.gz
-- `0e4b592461154c37eca149e3895e736a56285cd8e9692bda1ed7c950e85ad879`  colab/replication.ipynb
+- `1b1b1ecf94fade9ae09f8f7d414d1f59fcad62e74783182affbe8fcae91e5920`  colab/replication.ipynb
 - `44e0c01d9bc8da4c3eb4dd52eedebf88bc28eb0e420290b3225fcbcf7b346e9d`  colab/study2_grid.ipynb
 - `20ef558ced076b92b2f19f14bfef92493abe9bb5f985bca82625a1340b68b681`  colab/study4_replication.ipynb
 - `05576f7aea5ecdf79154e73d56c54c552ee094df1011788d7028c0264c92c68e`  data/ERRATA.md
@@ -891,10 +891,10 @@
 ## Informational (NOT hashed)
 
 - Recorded, not hashed: these values vary by machine or toolchain, or are upgraded after the seal (OpenTimestamps proofs), so folding them into chain_hash would break the guarantee.
-- platform: `macOS-26.7.5-arm64-arm-64bit-Mach-O`
-- python: `3.15.3`
-- git_commit: `3bb06b999217fc595608d1cf575f11fde87f8d71`
-- `a85f1b96c07b0fdad4fba81bea6bf9c56a8b5c438fc9d500fd02623cfad82cfa`  docs/research-trail/trail.public.jsonl
+- platform: `macOS-26.7.5-arm64-arm-64bit`
+- python: `3.12.12`
+- git_commit: `929b8d96d66abe41384dca00c07e571dd46a2a7e`
+- `40947d7222283ab3bbf0500222d5f762f4b730b0eba5a4c34c5fe7debf5bf8ea`  docs/research-trail/trail.public.jsonl
 - `b4b08e341e297bcb0e15bd6de023869207b9aeeca790e04595405a7e5b334a88`  output/figures/fig1-prediction-vs-measurement-en.png
 - `c8567ceb456124ebabab975b0bf97a2c12875fd047dff62325716bf436424ef9`  output/figures/fig1-prediction-vs-measurement-en.svg
 - `5fa2ac052a6f8259be16647d52bf45bd30808b5e8318664e4ca83770d2b6a813`  output/figures/fig1-prediction-vs-measurement-es.png
@@ -954,4 +954,4 @@
 - `6fb6e91adedbb7fd065647fb65b8fc88b8448e428ff1f51478fab0e295d2a7d5`  timestamps/study2b-preregistration.sha256.ots
 - `67d075dea80f631dfaae8e0f9a837d7a9e97d46b8c320eff4a669b79d42fc19d`  timestamps/study2c-preregistration.sha256.ots
 - `055cb2b734254769f574e3be3ce65d48835c0b3cb055dc371d61d8c85ce24d62`  timestamps/study7-preregistration.sha256.ots
-- `aad6ed5fa4448390c64cd0b895450c5fae1c8466db3711b196dc1dbcfd2c8197`  uv.lock
+- `73e878dee9eaf6f48006c574dd526997f217924a168aebdf5639f27b029190e4`  uv.lock

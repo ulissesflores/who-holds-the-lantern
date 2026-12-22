@@ -2,8 +2,8 @@
   "@context": "https://doi.org/10.5063/schema/codemeta-2.0",
   "@type": "SoftwareSourceCode",
   "name": "Who Holds the Lantern? What Balestriero and LeCun's Platonic Theorem Proves, and What the Shadows Do Not Show",
-  "description": "Companion repository of an evaluation of Balestriero and LeCun, \"Proving and Improving the Platonic Representation Hypothesis with JEPAs\" (arXiv:2610.39302). It holds the dated pre-registrations and amendments (hashed, time-stamped with OpenTimestamps and RFC 3161), the code that ran, the frozen outputs of every study, the tests that lock the decision rules and the numbers, and the verification tools. Study 1 reproduces the theory of the evaluated paper at a pinned upstream commit and cross-checks it with independent re-derivations. Study 2 trains linear and two-layer encoders on synthetic worlds with same-state and class positive-pair kernels and measures how far two encoders of different modalities agree; its registered verdict is that every combination is faulty and one rule is undecidable. Study 2b tests a closed-form optimum for linear encoders on new worlds, and Study 2c tests a confusion-operator account for nonlinear encoders; both are registered with frozen predictions. Study 3 describes the spectrum of the caption-pair kernel on Flickr30k. Study 4 replicates the read-out audit of next-token prediction against a joint-embedding text model with three seeds. Study 5 recomputes the arithmetic of the paper's quoted numbers. Study 7 is a census of the caption-pair operator on three frozen text encoders. A post hoc kit and a post hoc table of contrasts are included and labelled as such. Reproduction is in two tracks: a light one that re-derives the decision files from the frozen outputs on a CPU in minutes, and a full one that lists the runs that cannot be repeated bit for bit. The version is pre-DOI; no DOI has been issued.",
-  "version": "0.1.0",
+  "description": "Companion repository of an evaluation of Balestriero and LeCun, \"Proving and Improving the Platonic Representation Hypothesis with JEPAs\" (arXiv:2610.39302). It holds the dated pre-registrations and amendments (hashed, time-stamped with OpenTimestamps and RFC 3161), the code that ran, the frozen outputs of every executed study, the tests that lock the decision rules and the numbers, and the verification tools. Study 1 reproduces the theory of the evaluated paper at a pinned upstream commit and cross-checks it with independent re-derivations. Study 2 trains linear and two-layer encoders on synthetic worlds with same-state and class positive-pair kernels and measures how far two encoders of different modalities agree; its registered verdict is that every combination is faulty and one rule is undecidable. Study 2b tests a closed-form optimum for linear encoders on new worlds, and Study 2c tests a confusion-operator account for nonlinear encoders; both are registered with frozen predictions. Study 3 describes the spectrum of the caption-pair kernel on Flickr30k. Study 4 replicates the read-out audit of next-token prediction against a joint-embedding text model with three seeds. Study 5 recomputes the arithmetic of the paper's quoted numbers. Study 7 is a census of the caption-pair operator on three frozen text encoders. A post hoc kit and a post hoc table of contrasts are included and labelled as such. Reproduction is in two tracks: a light one that re-derives the decision files from the frozen outputs on a CPU in minutes, and a full one that lists the runs that cannot be repeated bit for bit.",
+  "version": "1.0.0",
   "codeRepository": "https://github.com/ulissesflores/who-holds-the-lantern",
   "license": [
     "https://spdx.org/licenses/Apache-2.0",
@@ -17,7 +17,7 @@
       "familyName": "Flores",
       "affiliation": {
         "@type": "Organization",
-        "name": "Codex Hash Ltda."
+        "name": "Codex Hash Research Laboratory, Codex Hash Ltda., Brazil"
       }
     }
   ],

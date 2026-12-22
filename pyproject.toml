@@ -4,7 +4,7 @@ build-backend = "setuptools.build_meta"
 
 [project]
 name = "who-holds-the-lantern"
-version = "0.1.0"
+version = "1.0.0"
 description = "Companion code for an evaluation of Balestriero & LeCun (arXiv:2610.39302): reproduction, boundary simulations and arithmetic checks"
 requires-python = ">=3.11"
 dependencies = [

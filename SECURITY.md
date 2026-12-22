@@ -30,4 +30,4 @@ and, where code must change, by a new version, never by editing a stamped file.
 
 ## Supported versions
 
-Only the current version (0.1.0) is maintained, and only for the issues above.
+Only the current version (1.0.0) is maintained, and only for the issues above.
