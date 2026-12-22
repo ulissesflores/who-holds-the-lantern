@@ -44,15 +44,15 @@ Questo repository accompagna una valutazione di Balestriero e LeCun, "Proving an
 
 ## L'articolo
 
-L'articolo, *Codex Hash Research Report 2026-11*, ha edizioni in portoghese (Brasile), inglese, spagnolo, italiano ed ebraico. I PDF sono pubblicati con il DOI.
+L'articolo, *Codex Hash Research Report 2026-11*, ha edizioni in portoghese (Brasile), inglese, spagnolo, italiano ed ebraico. I PDF sono pubblicati nel record proprio dell'articolo, con il DOI dell'articolo.
 
 | Edizione | Titolo | PDF |
 | --- | --- | --- |
-| **Italiano** | Chi regge la lanterna? Che cosa dimostra il teorema platonico di Balestriero e LeCun, e che cosa le ombre non mostrano | con il DOI |
-| Inglese | Who Holds the Lantern? What Balestriero and LeCun's Platonic Theorem Proves, and What the Shadows Do Not Show | con il DOI |
-| Portoghese (Brasile) | Quem segura a lanterna? O que o teorema platônico de Balestriero e LeCun prova, e o que as sombras não mostram | con il DOI |
-| Spagnolo | ¿Quién sostiene la linterna? Lo que demuestra el teorema platónico de Balestriero y LeCun, y lo que las sombras no muestran | con il DOI |
-| Ebraico | מי מחזיק בפנס? מה שהמשפט האפלטוני של Balestriero ושל LeCun מוכיח, ומה שהצללים אינם מראים | con il DOI |
+| **Italiano** | Chi regge la lanterna? Che cosa dimostra il teorema platonico di Balestriero e LeCun, e che cosa le ombre non mostrano | con il DOI dell'articolo |
+| Inglese | Who Holds the Lantern? What Balestriero and LeCun's Platonic Theorem Proves, and What the Shadows Do Not Show | con il DOI dell'articolo |
+| Portoghese (Brasile) | Quem segura a lanterna? O que o teorema platônico de Balestriero e LeCun prova, e o que as sombras não mostram | con il DOI dell'articolo |
+| Spagnolo | ¿Quién sostiene la linterna? Lo que demuestra el teorema platónico de Balestriero y LeCun, y lo que las sombras no muestran | con il DOI dell'articolo |
+| Ebraico | מי מחזיק בפנס? מה שהמשפט האפלטוני של Balestriero ושל LeCun מוכיח, ומה שהצללים אינם מראים | con il DOI dell'articolo |
 
 ## Che cosa contribuisce
 
@@ -71,7 +71,7 @@ L'articolo, *Codex Hash Research Report 2026-11*, ha edizioni in portoghese (Bra
 | Test | 668 test fissano le regole di decisione e ogni numero citato dall'articolo |
 | Riprodurre | Percorso 1: minuti su CPU, senza rete. Percorso 2: ore, e una GPU per lo Studio 4 ([`REPRODUCIBILITY.md`](REPRODUCIBILITY.md)) |
 | Ambiente | Python 3.11 o 3.12; l'ambiente esatto delle esecuzioni congelate è in [`requirements.lock`](requirements.lock) |
-| Non distribuito | Immagini e didascalie di Flickr30k, pesi dei codificatori e il codice di origine (scaricati a revisioni fissate, vedi [`NOTICE`](NOTICE)); i PDF dell'articolo, pubblicati con il DOI |
+| Non distribuito | Immagini e didascalie di Flickr30k, pesi dei codificatori e il codice di origine (scaricati a revisioni fissate, vedi [`NOTICE`](NOTICE)); i PDF dell'articolo, pubblicati con il DOI dell'articolo |
 
 ## Avvio rapido
 

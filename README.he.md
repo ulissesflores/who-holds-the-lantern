@@ -50,15 +50,15 @@
 
 ## המאמר
 
-למאמר, *Codex Hash Research Report 2026-11*, יש מהדורות בפורטוגזית (ברזיל), באנגלית, בספרדית, באיטלקית ובעברית. קובצי ה־PDF מתפרסמים עם ה־DOI.
+למאמר, *Codex Hash Research Report 2026-11*, יש מהדורות בפורטוגזית (ברזיל), באנגלית, בספרדית, באיטלקית ובעברית. קובצי ה־PDF מתפרסמים ברשומה הנפרדת של המאמר, עם ה־DOI של המאמר.
 
 | מהדורה | כותרת | PDF |
 | --- | --- | --- |
-| **אנגלית** | Who Holds the Lantern? What Balestriero and LeCun's Platonic Theorem Proves, and What the Shadows Do Not Show | עם ה־DOI |
-| עברית | מי מחזיק בפנס? מה שהמשפט האפלטוני של Balestriero ושל LeCun מוכיח, ומה שהצללים אינם מראים | עם ה־DOI |
-| פורטוגזית (ברזיל) | Quem segura a lanterna? O que o teorema platônico de Balestriero e LeCun prova, e o que as sombras não mostram | עם ה־DOI |
-| ספרדית | ¿Quién sostiene la linterna? Lo que demuestra el teorema platónico de Balestriero y LeCun, y lo que las sombras no muestran | עם ה־DOI |
-| איטלקית | Chi regge la lanterna? Che cosa dimostra il teorema platonico di Balestriero e LeCun, e che cosa le ombre non mostrano | עם ה־DOI |
+| **אנגלית** | Who Holds the Lantern? What Balestriero and LeCun's Platonic Theorem Proves, and What the Shadows Do Not Show | עם ה־DOI של המאמר |
+| עברית | מי מחזיק בפנס? מה שהמשפט האפלטוני של Balestriero ושל LeCun מוכיח, ומה שהצללים אינם מראים | עם ה־DOI של המאמר |
+| פורטוגזית (ברזיל) | Quem segura a lanterna? O que o teorema platônico de Balestriero e LeCun prova, e o que as sombras não mostram | עם ה־DOI של המאמר |
+| ספרדית | ¿Quién sostiene la linterna? Lo que demuestra el teorema platónico de Balestriero y LeCun, y lo que las sombras no muestran | עם ה־DOI של המאמר |
+| איטלקית | Chi regge la lanterna? Che cosa dimostra il teorema platonico di Balestriero e LeCun, e che cosa le ombre non mostrano | עם ה־DOI של המאמר |
 
 ## מה זה תורם
 
@@ -77,7 +77,7 @@
 | בדיקות | 668 בדיקות מקבעות את כללי ההחלטה ואת כל מספר שהמאמר מצטט |
 | שחזור | מסלול 1: דקות על מעבד, בלי רשת. מסלול 2: שעות, ו־GPU למחקר 4 ([`REPRODUCIBILITY.md`](REPRODUCIBILITY.md)) |
 | סביבה | Python 3.11 או 3.12; הסביבה המדויקת של ההרצות הקפואות נמצאת ב־[`requirements.lock`](requirements.lock) |
-| לא מופץ | תמונות וכיתובים של Flickr30k, משקלי המקודדים וקוד המקור (יורדים בגרסאות נעולות, ראו [`NOTICE`](NOTICE)); קובצי ה־PDF של המאמר, המתפרסמים עם ה־DOI |
+| לא מופץ | תמונות וכיתובים של Flickr30k, משקלי המקודדים וקוד המקור (יורדים בגרסאות נעולות, ראו [`NOTICE`](NOTICE)); קובצי ה־PDF של המאמר, המתפרסמים עם ה־DOI של המאמר |
 
 ## התחלה מהירה
 
