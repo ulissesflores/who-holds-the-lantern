@@ -10,7 +10,7 @@
 [![code license: Apache-2.0](https://img.shields.io/badge/code-Apache--2.0-blue.svg)](LICENSE)
 [![documents: CC BY 4.0](https://img.shields.io/badge/documents-CC%20BY%204.0-lightgrey.svg)](LICENSES/CC-BY-4.0.txt)
 [![python](https://img.shields.io/badge/python-3.11%20%7C%203.12-blue.svg)](pyproject.toml)
-[![tests](https://img.shields.io/badge/tests-668_passing-brightgreen.svg)](tests/)
+[![tests](https://img.shields.io/badge/tests-664_passed,_4_skipped-brightgreen.svg)](tests/)
 [![reproducible](https://img.shields.io/badge/reproducible-SHA--256_chain-blueviolet.svg)](output/hash-chain.md)
 [![Open in Colab](https://colab.research.google.com/assets/colab-badge.svg)](https://colab.research.google.com/github/ulissesflores/who-holds-the-lantern/blob/main/colab/replication.ipynb)
 [![CI](https://github.com/ulissesflores/who-holds-the-lantern/actions/workflows/ci.yml/badge.svg)](https://github.com/ulissesflores/who-holds-the-lantern/actions/workflows/ci.yml)
@@ -44,15 +44,15 @@ Este repositorio acompaña una evaluación de Balestriero y LeCun, "Proving and 
 
 ## El artículo
 
-El artículo, *Codex Hash Research Report 2026-11*, tiene ediciones en portugués (Brasil), inglés, español, italiano y hebreo. Los PDF se publican en el registro propio del artículo, con el DOI del artículo.
+El artículo, *Codex Hash Research Report 2026-11*, tiene ediciones en portugués (Brasil), inglés, español, italiano y hebreo. El PDF y el DOCX de cada edición están en [`docs/paper/`](docs/paper/); cada edición tiene su propio DOI en Zenodo, y el paquete tiene el DOI de concepto [10.5281/zenodo.25534302](https://doi.org/10.5281/zenodo.25534302). La edición de este README: [PDF](docs/paper/paper-final-es.pdf).
 
 | Edición | Título | PDF |
 | --- | --- | --- |
-| **Español** | ¿Quién sostiene la linterna? Lo que demuestra el teorema platónico de Balestriero y LeCun, y lo que las sombras no muestran | con el DOI del artículo |
-| Inglés | Who Holds the Lantern? What Balestriero and LeCun's Platonic Theorem Proves, and What the Shadows Do Not Show | con el DOI del artículo |
-| Portugués (Brasil) | Quem segura a lanterna? O que o teorema platônico de Balestriero e LeCun prova, e o que as sombras não mostram | con el DOI del artículo |
-| Italiano | Chi regge la lanterna? Che cosa dimostra il teorema platonico di Balestriero e LeCun, e che cosa le ombre non mostrano | con el DOI del artículo |
-| Hebreo | מי מחזיק בפנס? מה שהמשפט האפלטוני של Balestriero ושל LeCun מוכיח, ומה שהצללים אינם מראים | con el DOI del artículo |
+| **Español** | ¿Quién sostiene la linterna? Lo que demuestra el teorema platónico de Balestriero y LeCun, y lo que las sombras no muestran | [PDF](docs/paper/paper-final-es.pdf) · [DOCX](docs/paper/paper-final-es.docx) · DOI [10.5281/zenodo.25534800](https://doi.org/10.5281/zenodo.25534800) |
+| Inglés | Who Holds the Lantern? What Balestriero and LeCun's Platonic Theorem Proves, and What the Shadows Do Not Show | [PDF](docs/paper/paper-final-en.pdf) · [DOCX](docs/paper/paper-final-en.docx) · DOI [10.5281/zenodo.25534796](https://doi.org/10.5281/zenodo.25534796) |
+| Portugués (Brasil) | Quem segura a lanterna? O que o teorema platônico de Balestriero e LeCun prova, e o que as sombras não mostram | [PDF](docs/paper/paper-final.pdf) · [DOCX](docs/paper/paper-final.docx) · DOI [10.5281/zenodo.25534798](https://doi.org/10.5281/zenodo.25534798) |
+| Italiano | Chi regge la lanterna? Che cosa dimostra il teorema platonico di Balestriero e LeCun, e che cosa le ombre non mostrano | [PDF](docs/paper/paper-final-it.pdf) · [DOCX](docs/paper/paper-final-it.docx) · DOI [10.5281/zenodo.25534802](https://doi.org/10.5281/zenodo.25534802) |
+| Hebreo | מי מחזיק בפנס? מה שהמשפט האפלטוני של Balestriero ושל LeCun מוכיח, ומה שהצללים אינם מראים | [PDF](docs/paper/paper-final-he.pdf) · [DOCX](docs/paper/paper-final-he.docx) · DOI [10.5281/zenodo.25534804](https://doi.org/10.5281/zenodo.25534804) |
 
 ## Qué aporta
 
@@ -71,7 +71,7 @@ El artículo, *Codex Hash Research Report 2026-11*, tiene ediciones en portugué
 | Pruebas | 668 pruebas fijan las reglas de decisión y cada número que cita el artículo |
 | Reproducir | Vía 1: minutos en CPU, sin red. Vía 2: horas, y una GPU para el Estudio 4 ([`REPRODUCIBILITY.md`](REPRODUCIBILITY.md)) |
 | Entorno | Python 3.11 o 3.12; el entorno exacto de las ejecuciones congeladas está en [`requirements.lock`](requirements.lock) |
-| No se distribuye | Imágenes y subtítulos de Flickr30k, pesos de los codificadores y el código de origen (se descargan en revisiones fijadas, véase [`NOTICE`](NOTICE)); los PDF del artículo, que se publican con el DOI del artículo |
+| No se distribuye | Imágenes y subtítulos de Flickr30k, pesos de los codificadores y el código de origen (se descargan en revisiones fijadas, véase [`NOTICE`](NOTICE)) |
 
 ## Inicio rápido
 
@@ -99,7 +99,7 @@ hashes: 0 problem(s) in the source files and scripts
   ...
 research trail verified
 == verify seal
-seal holds: chain_hash f2d7ac9280a250da463a5e69d335131ea16b0fec76b15126a8a593e5f32c3b26
+seal holds: chain_hash 2d8848de7fcf9ad18a64629afb559538b5497f89a09bd51c7c9bd2ade83c74c6
 provenance verified
 ```
 
@@ -181,7 +181,7 @@ Las figuras se dibujan a partir de los archivos congelados con [`scripts/make_fi
 Un `chain_hash` SHA-256 sella el código, las pruebas, la evidencia congelada y los resultados congelados. El `chain_hash` de abajo es el de esta versión (leído de [`output/provenance.json`](output/provenance.json)); cambia siempre que cambia un archivo sellado.
 
 ```text
-f2d7ac9280a250da463a5e69d335131ea16b0fec76b15126a8a593e5f32c3b26
+2d8848de7fcf9ad18a64629afb559538b5497f89a09bd51c7c9bd2ade83c74c6
 ```
 
 ```bash
@@ -251,15 +251,26 @@ run_all.py, make_provenance.py, verify_trail.py, verify_paper_numbers.py
 
 ## Cita
 
-Cita el software como sigue. [`CITATION.cff`](CITATION.cff) trae los metadatos de cita en un formato que leen las herramientas de citación.
+Cita el artículo y el paquete por separado, como sigue: el artículo por el DOI de su edición en inglés, el paquete por su DOI de concepto. [`CITATION.cff`](CITATION.cff) trae los metadatos de cita en un formato que leen las herramientas de citación.
 
 ```bibtex
+@techreport{flores2026lanternarticle,
+  author      = {Flores, Carlos Ulisses},
+  title       = {Who Holds the Lantern? What Balestriero and LeCun's Platonic Theorem Proves, and What the Shadows Do Not Show},
+  institution = {Codex Hash Research Laboratory},
+  type        = {Codex Hash Research Report 2026-11},
+  year        = {2026},
+  doi         = {10.5281/zenodo.25534796},
+  url         = {https://doi.org/10.5281/zenodo.25534796}
+}
+
 @software{flores2026lantern,
   author  = {Flores, Carlos Ulisses},
-  title   = {Who Holds the Lantern? What Balestriero and LeCun's Platonic Theorem Proves, and What the Shadows Do Not Show},
+  title   = {Who Holds the Lantern? Replication package},
   year    = {2026},
   version = {1.0.0},
-  url     = {https://github.com/ulissesflores/who-holds-the-lantern}
+  doi     = {10.5281/zenodo.25534302},
+  url     = {https://doi.org/10.5281/zenodo.25534302}
 }
 ```
 

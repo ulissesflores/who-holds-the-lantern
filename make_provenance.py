@@ -19,7 +19,8 @@ hashed)" and never enters the chain.
 
 The sealed set is declared in ``SEALED_ROOTS`` and ``SEALED_FILES`` below: ``code/``,
 ``scripts/``, ``tests/``, ``data/``, ``colab/``, ``timestamps/``, ``bundles/``,
-``docs/research-trail/``, ``output/`` (every frozen result), ``pyproject.toml`` and the root
+``docs/research-trail/``, ``docs/paper/`` (the PDF and DOCX of the five editions of the
+article), ``output/`` (every frozen result), ``pyproject.toml`` and the root
 scripts. The four files this program writes, caches, ``.git``, virtual environments and
 ``*.egg-info`` directories are never sealed. The exported research trail,
 ``docs/research-trail/trail.public.jsonl``, is recorded but not sealed: it is rewritten after
@@ -71,7 +72,7 @@ ARTIFACT = "who-holds-the-lantern"
 SEALED_ROOTS: dict[str, list[str]] = {
     "code": ["code", "scripts"],
     "tests": ["tests"],
-    "evidence": ["data", "colab", "timestamps", "bundles", "docs/research-trail"],
+    "evidence": ["data", "colab", "timestamps", "bundles", "docs/research-trail", "docs/paper"],
     "results": ["output"],
 }
 SEALED_FILES: dict[str, list[str]] = {

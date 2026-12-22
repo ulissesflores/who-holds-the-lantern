@@ -10,6 +10,7 @@ authors:
     affiliation: "Codex Hash Research Laboratory, Codex Hash Ltda., Brazil"
 type: software
 version: 1.0.0
+doi: 10.5281/zenodo.25534302
 repository-code: "https://github.com/ulissesflores/who-holds-the-lantern"
 license:
   - Apache-2.0
@@ -20,6 +21,41 @@ keywords:
   - "pre-registration"
   - "reproducibility"
   - "representation learning"
+preferred-citation:
+  type: report
+  title: "Who Holds the Lantern? What Balestriero and LeCun's Platonic Theorem Proves, and What the Shadows Do Not Show"
+  authors:
+    - family-names: Flores
+      given-names: Carlos Ulisses
+      orcid: "https://orcid.org/0000-0002-6034-7765"
+      affiliation: "Codex Hash Research Laboratory, Codex Hash Ltda., Brazil"
+  institution:
+    name: "Codex Hash Research Laboratory"
+  year: 2026
+  doi: 10.5281/zenodo.25534796
+  url: "https://doi.org/10.5281/zenodo.25534796"
+identifiers:
+  - type: doi
+    value: 10.5281/zenodo.25534302
+    description: "Package, concept DOI (always the latest version)"
+  - type: doi
+    value: 10.5281/zenodo.25534303
+    description: "Package, version 1.0.0-rc1"
+  - type: doi
+    value: 10.5281/zenodo.25534796
+    description: "Article, edition en"
+  - type: doi
+    value: 10.5281/zenodo.25534798
+    description: "Article, edition pt-BR"
+  - type: doi
+    value: 10.5281/zenodo.25534800
+    description: "Article, edition es"
+  - type: doi
+    value: 10.5281/zenodo.25534802
+    description: "Article, edition it"
+  - type: doi
+    value: 10.5281/zenodo.25534804
+    description: "Article, edition he"
 references:
   - type: article
     authors:

@@ -1,6 +1,6 @@
 # Hash chain
 
-- **chain_hash** (SHA-256 over code, tests, frozen evidence and frozen results): `f2d7ac9280a250da463a5e69d335131ea16b0fec76b15126a8a593e5f32c3b26`
+- **chain_hash** (SHA-256 over code, tests, frozen evidence and frozen results): `2d8848de7fcf9ad18a64629afb559538b5497f89a09bd51c7c9bd2ade83c74c6`
 - Recompute with `python make_provenance.py --verify`; cross-check with `shasum -a 256 -c output/SHA256SUMS.txt` from the repository root.
 - The chain depends on file bytes only. `python run_all.py` re-derives what can be re-derived and must end with the seal verified.
 
@@ -16,7 +16,7 @@
 - `b8835ea9911951eeae8ce3fe642d83e3c926dccb18ddd795b6e25275a653abf5`  code/lantern/study5.py
 - `79ea0c8c2681514c8d83121349649e153e2c28be96d13da6bb7c1ac9c890d7f2`  code/lantern/study7.py
 - `743f025bfa23374f21de6e382a9123152c71ded15b2290db8e8defb0a52f7b54`  code/lantern/theory.py
-- `a4029058d08315bf54bc504bf91a93ea3c49dec74990872c0b98ee3d88890c8f`  make_provenance.py
+- `783c83e666d54f22784ccc019cd6be00e239298efd865ae94d7ebcc7087370c1`  make_provenance.py
 - `bedb9e4c31fe63bb52570bd628c1eb2571c6a178355f3c0d3fb8283aebf7a8b1`  pyproject.toml
 - `c895e24f1feefc14dcaaec6677a3e052622919ee50505c2d9af406ef5b366441`  run_all.py
 - `3685537b753c064e2966f116bfca4573ad3304164f76bfcbdedf3a670615f7dc`  scripts/figure_labels.json
@@ -88,6 +88,16 @@
 - `f6a78a1ab70a351dd7b7918b583ae2f647bfbeb8eb1216202757f9ac4e627fd0`  data/study2b_predictions.json
 - `fdc85df3936422b58f6bee67501e6bb260f7e51a97d5bd07ef323949129b7ef8`  data/study2c_predictions.json
 - `f4d641ad06de0b6f85eac0fb920eacd2a38bd5a1aa8b2c8897db7576319b462b`  data/study5_paper_numbers.json
+- `d8638b2e181b58e5b1f113bd1f9374d37f7ee72a090babf9c230d56f61ca3254`  docs/paper/paper-final-en.docx
+- `19d02124689cf5d503472a143e02133225fa86f1d0f3e6dd867b860e80e46c0a`  docs/paper/paper-final-en.pdf
+- `d0f13015d9450c28b6b2f05b38a6b2bef7c96458fddd553a936bd54019b4a2bb`  docs/paper/paper-final-es.docx
+- `a642d2fb2807e3197babf901371092afd2f816bbea980c25fb8ccb1835166848`  docs/paper/paper-final-es.pdf
+- `ccad3d822e017d43d287f27fcf4114ff2b15cc96322b0a6c42dfcce70240fdab`  docs/paper/paper-final-he.docx
+- `27a6792bf2a893bb7ad6793772073b24fea9575091009a4c8c57f5ada767e401`  docs/paper/paper-final-he.pdf
+- `3ef412637c59c5d738e652336b8cc0dd673f90f7d4cb0d0f1b0683e14771b615`  docs/paper/paper-final-it.docx
+- `c31d71cf34a142fce80bf72cf16468ddcc1279eabb05bcf7c82a0c586ed2221c`  docs/paper/paper-final-it.pdf
+- `c9629ab39b2583660d824b54c284cd0a7a51981808dba9e519e0109918184ad1`  docs/paper/paper-final.docx
+- `df729b1f7e01147913912d786e4444abd2f77a3b7dd049856a7d4abb9a74e886`  docs/paper/paper-final.pdf
 - `3723f838075fa27b0e560a131600bd51aafa0b97780e95d890d3aa2687dbc376`  docs/research-trail/README.md
 - `9b15c83945b565c53321856fe134c701d302ad8d2645fba5d2db8ceef00c2479`  timestamps/README.md
 - `3deffc13cbbefc5bb75c8061f575c9e0c061c93a2a382aa5626a3ae7e72f43da`  timestamps/amendment-1.sha256
@@ -893,8 +903,8 @@
 - Recorded, not hashed: these values vary by machine or toolchain, or are upgraded after the seal (OpenTimestamps proofs), so folding them into chain_hash would break the guarantee.
 - platform: `macOS-26.7.5-arm64-arm-64bit`
 - python: `3.12.12`
-- git_commit: `929b8d96d66abe41384dca00c07e571dd46a2a7e`
-- `40947d7222283ab3bbf0500222d5f762f4b730b0eba5a4c34c5fe7debf5bf8ea`  docs/research-trail/trail.public.jsonl
+- git_commit: `9f030ceb79ca008a056b440155017e427e0aa2d4`
+- `f80964c219ac49dd58ae44d8f39162aced6967b04ccd83a2d9682ac4260ff985`  docs/research-trail/trail.public.jsonl
 - `b4b08e341e297bcb0e15bd6de023869207b9aeeca790e04595405a7e5b334a88`  output/figures/fig1-prediction-vs-measurement-en.png
 - `c8567ceb456124ebabab975b0bf97a2c12875fd047dff62325716bf436424ef9`  output/figures/fig1-prediction-vs-measurement-en.svg
 - `5fa2ac052a6f8259be16647d52bf45bd30808b5e8318664e4ca83770d2b6a813`  output/figures/fig1-prediction-vs-measurement-es.png
