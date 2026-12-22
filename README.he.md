@@ -15,6 +15,7 @@
 [![Open in Colab](https://colab.research.google.com/assets/colab-badge.svg)](https://colab.research.google.com/github/ulissesflores/who-holds-the-lantern/blob/main/colab/replication.ipynb)
 [![CI](https://github.com/ulissesflores/who-holds-the-lantern/actions/workflows/ci.yml/badge.svg)](https://github.com/ulissesflores/who-holds-the-lantern/actions/workflows/ci.yml)
 [![OpenSSF Scorecard](https://api.scorecard.dev/projects/github.com/ulissesflores/who-holds-the-lantern/badge)](https://scorecard.dev/viewer/?uri=github.com/ulissesflores/who-holds-the-lantern)
+[![OpenSSF Best Practices](https://www.bestpractices.dev/projects/18452/badge)](https://www.bestpractices.dev/projects/18452)
 
 [English](README.md) · [Português (Brasil)](README.pt-BR.md) · [Español](README.es.md) · [Italiano](README.it.md) · **עברית**
 
@@ -49,15 +50,15 @@
 
 ## המאמר
 
-למאמר, *Codex Hash Research Report 2026-11*, יש מהדורות בפורטוגזית (ברזיל), באנגלית, בספרדית ובאיטלקית. קובצי ה־PDF מתפרסמים רק עם ה־DOI, ולכן אף אחד מהם עדיין אינו במאגר הזה: כל מהדורה יוצאת עם ה־DOI. קוראי עברית מקבלים את המהדורה האנגלית עד שתהיה מהדורה בעברית.
+למאמר, *Codex Hash Research Report 2026-11*, יש מהדורות בפורטוגזית (ברזיל), באנגלית, בספרדית, באיטלקית ובעברית. קובצי ה־PDF מתפרסמים עם ה־DOI.
 
 | מהדורה | כותרת | PDF |
 | --- | --- | --- |
-| **אנגלית** | Who Holds the Lantern? What Balestriero and LeCun's Platonic Theorem Proves, and What the Shadows Do Not Show | יוצאת עם ה־DOI |
-| עברית | - | עדיין אין מהדורה; יש לקרוא את המהדורה האנגלית |
-| פורטוגזית (ברזיל) | Quem segura a lanterna? O que o teorema platônico de Balestriero e LeCun prova, e o que as sombras não mostram | יוצאת עם ה־DOI |
-| ספרדית | ¿Quién sostiene la linterna? Lo que demuestra el teorema platónico de Balestriero y LeCun, y lo que las sombras no muestran | יוצאת עם ה־DOI |
-| איטלקית | Chi regge la lanterna? Che cosa dimostra il teorema platonico di Balestriero e LeCun, e che cosa le ombre non mostrano | יוצאת עם ה־DOI |
+| **אנגלית** | Who Holds the Lantern? What Balestriero and LeCun's Platonic Theorem Proves, and What the Shadows Do Not Show | עם ה־DOI |
+| עברית | מי מחזיק בפנס? מה שהמשפט האפלטוני של Balestriero ושל LeCun מוכיח, ומה שהצללים אינם מראים | עם ה־DOI |
+| פורטוגזית (ברזיל) | Quem segura a lanterna? O que o teorema platônico de Balestriero e LeCun prova, e o que as sombras não mostram | עם ה־DOI |
+| ספרדית | ¿Quién sostiene la linterna? Lo que demuestra el teorema platónico de Balestriero y LeCun, y lo que las sombras no muestran | עם ה־DOI |
+| איטלקית | Chi regge la lanterna? Che cosa dimostra il teorema platonico di Balestriero e LeCun, e che cosa le ombre non mostrano | עם ה־DOI |
 
 ## מה זה תורם
 
@@ -69,14 +70,14 @@
 
 | | |
 | --- | --- |
-| מה זה | מאגר מלווה להערכה של arXiv:2610.39302, הבנויה על arXiv:2611.16182; גרסה 0.1.0, עדיין בלי DOI |
+| מה זה | מאגר מלווה להערכה של arXiv:2610.39302, הבנויה על arXiv:2611.16182; גרסה 1.0.0 |
 | מחקרים | שמונה, שנרשמו לפני שהורצו: 1, 2, 2b, 2c, 3, 4, 5 ו־7; מחקר 6 תוכנן ולא הורץ ([`docs/findings.md`](docs/findings.md)) |
 | חותמות זמן | 17 הוכחות של OpenTimestamps (ביטקוין) וקבלות של RFC 3161 (FreeTSA) על הרישומים המוקדמים ועל ראשי שובל המחקר ([`timestamps/README.md`](timestamps/README.md)) |
-| החלטות | 14 רשומות החלטה ארכיטקטונית ([<code dir="ltr">docs/adr/</code>](docs/adr/README.md)) |
+| החלטות | 16 רשומות החלטה ארכיטקטונית ([<code dir="ltr">docs/adr/</code>](docs/adr/README.md)) |
 | בדיקות | 668 בדיקות מקבעות את כללי ההחלטה ואת כל מספר שהמאמר מצטט |
 | שחזור | מסלול 1: דקות על מעבד, בלי רשת. מסלול 2: שעות, ו־GPU למחקר 4 ([`REPRODUCIBILITY.md`](REPRODUCIBILITY.md)) |
 | סביבה | Python 3.11 או 3.12; הסביבה המדויקת של ההרצות הקפואות נמצאת ב־[`requirements.lock`](requirements.lock) |
-| לא מופץ | תמונות וכיתובים של Flickr30k, משקלי המקודדים וקוד המקור (יורדים בגרסאות נעולות, ראו [`NOTICE`](NOTICE)); קובצי ה־PDF של המאמר עד ה־DOI |
+| לא מופץ | תמונות וכיתובים של Flickr30k, משקלי המקודדים וקוד המקור (יורדים בגרסאות נעולות, ראו [`NOTICE`](NOTICE)); קובצי ה־PDF של המאמר, המתפרסמים עם ה־DOI |
 
 ## התחלה מהירה
 
@@ -116,7 +117,7 @@ hashes: 0 problem(s) in the source files and scripts
   ...
 research trail verified
 == verify seal
-seal holds: chain_hash d7d962fc49cadab476013aa67bc1220525bfb13ad3f672ca8c2476408e475336
+seal holds: chain_hash f2d7ac9280a250da463a5e69d335131ea16b0fec76b15126a8a593e5f32c3b26
 provenance verified
 ```
 
@@ -226,7 +227,7 @@ provenance verified
 <div dir="ltr">
 
 ```text
-d7d962fc49cadab476013aa67bc1220525bfb13ad3f672ca8c2476408e475336
+f2d7ac9280a250da463a5e69d335131ea16b0fec76b15126a8a593e5f32c3b26
 ```
 
 </div>
@@ -269,7 +270,7 @@ ots verify preregistration.sha256.ots
 | מסמך | על מה הוא עונה |
 | --- | --- |
 | [`docs/findings.md`](docs/findings.md) | מה מצא כל מחקר, עם הקובץ של כל מספר |
-| [<code dir="ltr">docs/adr/</code>](docs/adr/README.md) | מדוע המאגר בנוי כך: ארבע עשרה רשומות החלטה |
+| [<code dir="ltr">docs/adr/</code>](docs/adr/README.md) | מדוע המאגר בנוי כך: שש עשרה רשומות החלטה |
 | [`docs/kit.md`](docs/kit.md) | איך להריץ את מפקד הכיתובים על הנתונים שלך (פוסט־הוק) |
 | [`docs/code-reference.md`](docs/code-reference.md) | קובץ אחר קובץ: מטרה, קלטים ופלטים של הקוד החתום |
 | [<code dir="ltr">docs/research-trail/</code>](docs/research-trail/README.md) | ההיטל הציבורי של שובל המחקר המשורשר בגיבוב |
@@ -277,6 +278,7 @@ ots verify preregistration.sha256.ots
 | [`timestamps/README.md`](timestamps/README.md) | מה כל חותמת זמן חותמת ואיך לאמת אותה |
 | [`CONTRIBUTING.md`](CONTRIBUTING.md) | איך לדווח על שגיאה או להציע תיקון |
 | [`SECURITY.md`](SECURITY.md) | איך לדווח על בעיית אבטחה |
+| [`CODE_OF_CONDUCT.md`](CODE_OF_CONDUCT.md) | כללי ההשתתפות, בחמש שפות |
 
 המסמכים שב־<code dir="ltr">docs/</code>, הרישומים המוקדמים והפלטים הקפואים באנגלית בלבד: מסמך מתוארך וקובץ קפוא אינם מתורגמים.
 
@@ -327,7 +329,7 @@ run_all.py, make_provenance.py, verify_trail.py, verify_paper_numbers.py
 
 ## ציטוט
 
-לגרסה הזאת אין עדיין DOI; ה־DOI יתווסף בעת השחרור. יש לצטט את התוכנה כך. [`CITATION.cff`](CITATION.cff) מכיל את מטא־נתוני הציטוט בפורמט שכלי ציטוט קוראים.
+יש לצטט את התוכנה כך. [`CITATION.cff`](CITATION.cff) מכיל את מטא־נתוני הציטוט בפורמט שכלי ציטוט קוראים.
 
 </div>
 
@@ -338,9 +340,8 @@ run_all.py, make_provenance.py, verify_trail.py, verify_paper_numbers.py
   author  = {Flores, Carlos Ulisses},
   title   = {Who Holds the Lantern? What Balestriero and LeCun's Platonic Theorem Proves, and What the Shadows Do Not Show},
   year    = {2026},
-  version = {0.1.0},
-  url     = {https://github.com/ulissesflores/who-holds-the-lantern},
-  note    = {Pre-DOI version; the DOI is added on release}
+  version = {1.0.0},
+  url     = {https://github.com/ulissesflores/who-holds-the-lantern}
 }
 ```
 
