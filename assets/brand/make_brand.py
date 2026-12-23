@@ -10,25 +10,24 @@ number in a picture is read from a frozen file of this repository and none is ty
 
 Claim map (no picture without a claim)
 --------------------------------------
-- ``banner-<lang>-{light,dark}.svg``: the thesis of the article, "the theorem is correct and
-  conditional: the convergence it promises measures, in part, who defines the pairs, who
-  describes the scene and where the representation is read". The three rays name the three
-  conditions and the studies that probe them: the pairs (Studies 2, 2b, 2c), the scene
-  description (Study 7), the read-out (Study 4). The footer count of studies is the number of
-  ``output/study<N>[b|c]`` folders.
-- ``findings-<lang>-{light,dark}.svg``: four headline results, each read from its frozen file and
-  locked by ``tests/test_brand.py``. Study 2b: a closed-form formula, with predictions frozen
-  before training, matches the cross-modal disagreement in 94 of 96 informative cells
-  (``output/study2b/decision.json``: ``informative_cells[*].confirms``, ``verdict``). Study 7:
-  three frozen text encoders single out different subspaces of the same caption pairing,
-  R .224 to .437 against about .972 at chance, k = 32 (``output/study7/results.json``:
-  ``cross_map.32.R``, ``cross_map.32.chance_permuted_images``, ``C4_summary_k32``). Study 4:
-  reading the next-token model at [SEP] instead of pooling raises R@1 from 13.9 to 22.0, against
-  25.2 for the good-view JEPA, D = 3.13 points, inconclusive under the registered rule
-  (``output/study4/decision.json``: ``runs[*].primary_R@1``, ``runs[*].pooled_R@1``,
-  ``D_points``, ``verdict_D``). Study 5: 157 of 172 recomputable numbers of the evaluated paper
-  match (``output/study5/results.json``: ``summary``). Nothing exploratory or post hoc is a
-  headline.
+- ``banner-<lang>-{light,dark}.svg``: the question of the registered studies and no result. The
+  three rays name what each group of studies varies: how the pairs are made (Studies 2, 2b, 2c),
+  which encoder reads the captions (Study 7), where the representation is read (Study 4). The
+  footer count of studies is the number of ``output/study<N>[b|c]`` folders.
+- ``findings-<lang>-{light,dark}.svg``: four results, each read from its frozen file. Study 2b:
+  94 of 96 informative cells pass the registered rule, which joins the cross-modal R and the R
+  between encoders of one modality; the cross-modal part alone holds in 95
+  (``output/study2b/decision.json``: ``informative_cells[*].{confirms, error_AB, R_pred_AB}``,
+  ``verdict``). Study 7: three frozen text encoders single out different subspaces of the same
+  caption pairing, R .224 to .437 against about .972 at chance, k = 32
+  (``output/study7/results.json``: ``cross_map.32.R``, ``cross_map.32.chance_permuted_images``,
+  ``C4_summary_k32``). Study 4: reading the next-token model at [SEP] instead of pooling raises
+  R@1 from 13.9 to 22.0, against 25.2 for the good-view JEPA, D = 3.13 points, inconclusive under
+  the registered rule (``output/study4/decision.json``: ``runs[*].primary_R@1``,
+  ``runs[*].pooled_R@1``, ``D_points``, ``verdict_D``). Study 5: 157 of 172 recomputable items of
+  the evaluated paper match, four with inputs it does not print (``output/study5/results.json``:
+  ``summary``). ``tests/test_brand.py`` locks these numbers except the 95 and the four, which are
+  computed here from the files. Nothing exploratory or post hoc is a headline.
 - ``assets/figures/<figure>-<lang>-dark.svg``: the four figures of the article drawn for a dark
   page, by the sealed ``scripts/make_figures.py`` (imported unchanged; every number is read there
   from the frozen files) with the ink and accent colours swapped. The light pages use the files
@@ -118,7 +117,7 @@ VERDICTS = {"formula_verified": "v_formula", "the encoder decides": "v_encoder"}
 LANGS = {
     "en": {
         "bar_names": ("pooled", "[SEP]", "JEPA"),
-        "legend5": ("match", "differ by rounding", "differ, not explained"),
+        "legend5": ("match", "differ, rounding can explain", "differ, not explained"),
         "legend7": ("measured", "chance"),
         "dec": ".",
         "zero": False,
@@ -132,13 +131,13 @@ LANGS = {
             "and What the Shadows Do Not Show",
         ),
         "thesis": (
-            "The theorem is correct and conditional: the convergence it promises",
-            "measures, in part, who defines the pairs, who describes the scene",
-            "and where the representation is read.",
+            "Eight registered studies ask what the convergence promised by",
+            "the theorem depends on: how the pairs are made, which encoder",
+            "reads the captions and where the representation is read.",
         ),
         "rays": (
-            ("who defines the pairs", "Studies 2, 2b, 2c"),
-            ("who describes the scene", "Study 7"),
+            ("how the pairs are made", "Studies 2, 2b, 2c"),
+            ("which encoder reads", "Study 7"),
             ("where the representation is read", "Study 4"),
         ),
         "footer": "{n} studies registered before they ran  ·  OpenTimestamps and RFC 3161  ·  "
@@ -146,16 +145,14 @@ LANGS = {
         "study": "STUDY",
         "cards": (
             (
-                "A closed-form formula, frozen",
-                "before training, predicted the",
-                "cross-modal disagreement in the",
-                "informative cells.",
+                "Informative cells passing the joint",
+                "rule, predicted before training.",
+                "Cross-modal part alone: {ab}.",
             ),
             (
                 "Three frozen text encoders pick",
-                "different subspaces of the same",
-                "caption pairing (k = 32).",
-                "Chance: {chance}.",
+                "different subspaces of one caption",
+                "pairing (k = 32). Chance: {chance}.",
             ),
             (
                 "Next-token model read at [SEP]",
@@ -163,10 +160,9 @@ LANGS = {
                 "seeds). Good-view JEPA: {jepa}.",
             ),
             (
-                "Recomputable numbers of the",
-                "evaluated paper that match when",
-                "recomputed from its own",
-                "quantities.",
+                "Recomputable items of the",
+                "evaluated paper that match; {un} of",
+                "them use inputs it does not print.",
             ),
         ),
         "v_formula": "formula verified",
@@ -176,7 +172,7 @@ LANGS = {
     },
     "pt-BR": {
         "bar_names": ("pela média", "[SEP]", "JEPA"),
-        "legend5": ("conferem", "diferem por arredondamento", "diferem, sem explicação"),
+        "legend5": ("conferem", "diferem, cabe no arredondamento", "diferem, sem explicação"),
         "legend7": ("medido", "acaso"),
         "dec": ",",
         "zero": False,
@@ -190,13 +186,13 @@ LANGS = {
             "e o que as sombras não mostram",
         ),
         "thesis": (
-            "O teorema está correto e é condicional: a convergência que ele",
-            "promete mede, em parte, quem define os pares, quem descreve a cena",
-            "e onde a representação é lida.",
+            "Oito estudos registrados perguntam de que depende a convergência",
+            "que o teorema promete: como os pares são feitos, qual codificador",
+            "lê as legendas e onde a representação é lida.",
         ),
         "rays": (
-            ("quem define os pares", "Estudos 2, 2b, 2c"),
-            ("quem descreve a cena", "Estudo 7"),
+            ("como os pares são feitos", "Estudos 2, 2b, 2c"),
+            ("qual codificador lê", "Estudo 7"),
             ("onde a representação é lida", "Estudo 4"),
         ),
         "footer": "{n} estudos registrados antes de rodar  ·  OpenTimestamps e RFC 3161  ·  "
@@ -204,28 +200,24 @@ LANGS = {
         "study": "ESTUDO",
         "cards": (
             (
-                "Uma fórmula fechada, congelada",
-                "antes do treino, previu a",
-                "discordância entre modalidades",
-                "nas células informativas.",
+                "Células informativas que passam na",
+                "regra conjunta, previstas antes do",
+                "treino. Só entre modalidades: {ab}.",
             ),
             (
-                "Três codificadores de texto",
-                "congelados escolhem subespaços",
-                "diferentes do mesmo pareamento",
-                "(k = 32). Acaso: {chance}.",
+                "Três codificadores congelados",
+                "escolhem subespaços diferentes do",
+                "pareamento (k = 32). Acaso: {chance}.",
             ),
             (
-                "Modelo de próximo token lido em",
-                "[SEP], não pela média (média de",
-                "três sementes). JEPA boas vistas:",
-                "{jepa}.",
+                "Próximo token lido em [SEP], não pela",
+                "média (três sementes). JEPA de",
+                "boas vistas: {jepa}.",
             ),
             (
-                "Números recalculáveis do artigo",
-                "avaliado que conferem quando",
-                "recalculados com as próprias",
-                "quantidades dele.",
+                "Itens recalculáveis do artigo",
+                "avaliado que conferem; {un} deles",
+                "usam entradas que ele não imprime.",
             ),
         ),
         "v_formula": "fórmula verificada",
@@ -235,7 +227,7 @@ LANGS = {
     },
     "es": {
         "bar_names": ("por la media", "[SEP]", "JEPA"),
-        "legend5": ("coinciden", "difieren por redondeo", "difieren, sin explicación"),
+        "legend5": ("coinciden", "difieren, cabe en el redondeo", "difieren, sin explicación"),
         "legend7": ("medido", "azar"),
         "dec": ",",
         "zero": False,
@@ -249,13 +241,13 @@ LANGS = {
             "y lo que las sombras no muestran",
         ),
         "thesis": (
-            "El teorema es correcto y condicional: la convergencia que promete",
-            "mide, en parte, quién define los pares, quién describe la escena",
-            "y dónde se lee la representación.",
+            "Ocho estudios registrados preguntan de qué depende la convergencia",
+            "que promete el teorema: cómo se forman los pares, qué codificador",
+            "lee las descripciones y dónde se lee la representación.",
         ),
         "rays": (
-            ("quién define los pares", "Estudios 2, 2b, 2c"),
-            ("quién describe la escena", "Estudio 7"),
+            ("cómo se forman los pares", "Estudios 2, 2b, 2c"),
+            ("qué codificador lee", "Estudio 7"),
             ("dónde se lee la representación", "Estudio 4"),
         ),
         "footer": "{n} estudios registrados antes de ejecutarse  ·  OpenTimestamps y RFC 3161  ·  "
@@ -263,28 +255,24 @@ LANGS = {
         "study": "ESTUDIO",
         "cards": (
             (
-                "Una fórmula cerrada, congelada",
-                "antes del entrenamiento, predijo",
-                "la discordancia entre modalidades",
-                "en las celdas informativas.",
+                "Celdas informativas que cumplen la",
+                "regla conjunta, predichas antes de",
+                "entrenar. Solo entre modalidades: {ab}.",
             ),
             (
-                "Tres codificadores de texto",
-                "congelados eligen subespacios",
-                "distintos del mismo emparejamiento",
-                "(k = 32). Azar: {chance}.",
+                "Tres codificadores congelados eligen",
+                "subespacios distintos del mismo",
+                "emparejamiento (k = 32). Azar: {chance}.",
             ),
             (
-                "Modelo de siguiente token leído en",
-                "[SEP], no por la media (media de",
-                "tres semillas). JEPA buenas vistas:",
-                "{jepa}.",
+                "Siguiente token leído en [SEP], no por",
+                "la media (tres semillas). JEPA de",
+                "buenas vistas: {jepa}.",
             ),
             (
-                "Números recalculables del artículo",
-                "evaluado que coinciden al",
-                "recalcularlos con sus propias",
-                "cantidades.",
+                "Elementos recalculables del artículo",
+                "evaluado que coinciden; {un} de ellos",
+                "usan entradas que no imprime.",
             ),
         ),
         "v_formula": "fórmula verificada",
@@ -296,7 +284,7 @@ LANGS = {
         "bar_names": ("per media", "[SEP]", "JEPA"),
         "legend5": (
             "coincidono",
-            "differiscono per arrotondamento",
+            "differiscono, entro l'arrotondamento",
             "differiscono, senza spiegazione",
         ),
         "legend7": ("misurato", "caso"),
@@ -312,13 +300,13 @@ LANGS = {
             "e che cosa le ombre non mostrano",
         ),
         "thesis": (
-            "Il teorema è corretto e condizionale: la convergenza che promette",
-            "misura, in parte, chi definisce le coppie, chi descrive la scena",
-            "e dove si legge la rappresentazione.",
+            "Otto studi registrati chiedono da che cosa dipende la convergenza",
+            "promessa dal teorema: come si formano le coppie, quale codificatore",
+            "legge le didascalie e dove si legge la rappresentazione.",
         ),
         "rays": (
-            ("chi definisce le coppie", "Studi 2, 2b, 2c"),
-            ("chi descrive la scena", "Studio 7"),
+            ("come si formano le coppie", "Studi 2, 2b, 2c"),
+            ("quale codificatore legge", "Studio 7"),
             ("dove si legge la rappresentazione", "Studio 4"),
         ),
         "footer": "{n} studi registrati prima di essere eseguiti  ·  OpenTimestamps e RFC 3161  ·  "
@@ -326,16 +314,14 @@ LANGS = {
         "study": "STUDIO",
         "cards": (
             (
-                "Una formula chiusa, congelata",
-                "prima dell'addestramento, ha",
-                "previsto il disaccordo tra modalità",
-                "nelle celle informative.",
+                "Celle informative che superano la",
+                "regola congiunta, previste prima di",
+                "addestrare. Solo tra modalità: {ab}.",
             ),
             (
-                "Tre codificatori di testo congelati",
-                "scelgono sottospazi diversi dello",
-                "stesso abbinamento di didascalie",
-                "(k = 32). Caso: {chance}.",
+                "Tre codificatori congelati scelgono",
+                "sottospazi diversi dello stesso",
+                "abbinamento (k = 32). Caso: {chance}.",
             ),
             (
                 "Modello del token successivo letto",
@@ -343,10 +329,9 @@ LANGS = {
                 "tre semi). JEPA buone viste: {jepa}.",
             ),
             (
-                "Numeri ricalcolabili dell'articolo",
-                "valutato che coincidono se",
-                "ricalcolati con le sue stesse",
-                "grandezze.",
+                "Voci ricalcolabili dell'articolo",
+                "valutato che coincidono; {un} di esse",
+                "usano dati che non stampa.",
             ),
         ),
         "v_formula": "formula verificata",
@@ -356,7 +341,7 @@ LANGS = {
     },
     "he": {
         "bar_names": ("צבירה", "[SEP]", "JEPA"),
-        "legend5": ("מתאימים", "נבדלים בגלל עיגול", "נבדלים, ללא הסבר"),
+        "legend5": ("מתאימים", "נבדלים, העיגול יכול להסביר", "נבדלים, ללא הסבר"),
         "legend7": ("נמדד", "מקרה"),
         "dec": ".",
         "zero": True,
@@ -370,13 +355,13 @@ LANGS = {
             "ומה שהצללים אינם מראים",
         ),
         "thesis": (
-            "המשפט נכון ומותנה: ההתכנסות שהוא מבטיח מודדת, בחלקה,",
-            "מי מגדיר את הזוגות, מי מתאר את הסצנה",
+            "שמונה מחקרים רשומים שואלים במה תלויה ההתכנסות שהמשפט",
+            "מבטיח: איך נוצרים הזוגות, איזה מקודד קורא את הכיתובים",
             "והיכן נקרא הייצוג.",
         ),
         "rays": (
-            ("מי מגדיר את הזוגות", f"מחקרים {LRI}2, 2b, 2c{PDI}"),
-            ("מי מתאר את הסצנה", "מחקר 7"),
+            ("איך נוצרים הזוגות", f"מחקרים {LRI}2, 2b, 2c{PDI}"),
+            ("איזה מקודד קורא", "מחקר 7"),
             ("היכן נקרא הייצוג", "מחקר 4"),
         ),
         "footer": "{n} מחקרים נרשמו לפני שהורצו  ·  OpenTimestamps ו-RFC 3161  ·  "
@@ -384,9 +369,9 @@ LANGS = {
         "study": "מחקר",
         "cards": (
             (
-                "נוסחה סגורה, שהוקפאה לפני האימון,",
-                "חזתה את אי-ההסכמה בין אופנויות",
-                "בתאים האינפורמטיביים.",
+                "תאים אינפורמטיביים שעומדים בכלל",
+                "הרשום, עם תחזיות שהוקפאו לפני",
+                "האימון. רק החלק שבין אופנויות: {ab}.",
             ),
             (
                 "שלושה מקודדי טקסט קפואים בוחרים",
@@ -399,9 +384,9 @@ LANGS = {
                 "JEPA מבטים טובים: {jepa}.",
             ),
             (
-                "מספרים ברי-חישוב בעבודה שנבחנה",
-                "המתאימים כשמחשבים אותם מחדש",
-                "מהכמויות שלה עצמה.",
+                "פריטים ברי-חישוב במאמר שנבחן",
+                "המתאימים; {un} מהם משתמשים",
+                "בקלטים שהוא אינו מדפיס.",
             ),
         ),
         "v_formula": "הנוסחה אומתה",
@@ -451,10 +436,12 @@ def facts():
     -------
     dict
         ``cells``: confirmation flag of each informative Study 2b cell, in file order;
-        ``verdict_2b``; ``rows7``: (measured R, chance) of the three map pairs at k = 32;
+        ``ab``: cells whose cross-modal part alone is within the registered tolerance,
+        max(0.003, 0.05 times the prediction); ``verdict_2b``; ``rows7``:
+        (measured R, chance) of the three map pairs at k = 32;
         ``c4``; ``r1``: mean R@1 in points of the pooled read-out, the [SEP] read-out and the
-        JEPA; ``D``; ``verdict_D``; ``match``, ``recomputable``, ``unexplained``: Study 5
-        counts; ``studies``: number of study folders under ``output/``.
+        JEPA; ``D``; ``verdict_D``; ``match``, ``recomputable``, ``unexplained``,
+        ``unprinted``: Study 5 counts; ``studies``: number of study folders under ``output/``.
 
     Raises
     ------
@@ -477,6 +464,9 @@ def facts():
     studies = [p for p in (ROOT / "output").iterdir() if STUDY_DIR.match(p.name)]
     return {
         "cells": [bool(c["confirms"]) for c in d2b["informative_cells"]],
+        "ab": sum(
+            c["error_AB"] <= max(0.003, 0.05 * c["R_pred_AB"]) for c in d2b["informative_cells"]
+        ),
         "verdict_2b": d2b["verdict"],
         "rows7": rows7,
         "c4": d7["C4_summary_k32"],
@@ -490,6 +480,7 @@ def facts():
         "match": d5["match"],
         "recomputable": d5["recomputable"],
         "unexplained": d5["divergence_not_explained"],
+        "unprinted": d5["match_using_unprinted_inputs"],
         "studies": len(studies),
     }
 
@@ -787,7 +778,12 @@ def findings(lang, theme, out, data):
         ),
     )
     captions = [
-        "\n".join(s).format(chance=num(chance, lang, 3, True), jepa=num(r1["jepa"], lang, 1))
+        "\n".join(s).format(
+            chance=num(chance, lang, 3, True),
+            jepa=num(r1["jepa"], lang, 1),
+            ab=num(data["ab"], lang),
+            un=num(data["unprinted"], lang),
+        )
         for s in spec["cards"]
     ]
     top = 390

@@ -22,10 +22,11 @@ uv run --project . --python 3.12 --extra dev python run_all.py          # under 
 python run_all.py --skip-slow                                # leaves out the Study 2c predictions regeneration
 ```
 
-Without `uv`, install `requirements.txt` (the CPU build of PyTorch is enough) and run `python run_all.py`. The exact
-environment of the frozen runs is pinned in `requirements.lock` and `uv.lock`.
+Without `uv`, install `requirements.txt` (the CPU build of PyTorch is enough) and run `python run_all.py`. The local
+environment is pinned in `requirements.lock` and `uv.lock`; Study 4 ran on a hosted one, recorded in each `DONE.json`
+under `output/study4/registered/`.
 
-The figures of the article are drawn from the frozen outputs by `scripts/make_figures.py`, which needs `matplotlib` 3.11 or newer
+The figures are drawn from the frozen outputs by `scripts/make_figures.py`, which needs `matplotlib` 3.11 or newer
 (not part of the frozen environment, so that the environment of the registered runs stays unchanged; the Hebrew
 figures need the bidirectional text layout of that version):
 
@@ -41,7 +42,7 @@ uv run --project . --python 3.12 --with matplotlib python scripts/make_figures.p
    The Study 2c predictions are compared the way the registered decision rule reads them (see "Study 2, 2b, 2c and 4
    across machines" below and ADR 0014).
 2. Runs the test suite (`python -m pytest -q`).
-3. Runs `verify_paper_numbers.py`: recomputes each of the numbers of the article listed in `data/paper_numbers.json`
+3. Runs `verify_paper_numbers.py`: recomputes each of the 169 numbers listed in `data/paper_numbers.json`
    from its frozen source file, after checking the SHA-256 of that file and of the script that produced it.
 4. Runs `verify_trail.py`: recomputes every link of the public research trail and matches the stamped heads.
 5. Runs `make_provenance.py --verify`.

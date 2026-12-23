@@ -20,3 +20,4 @@ One record per real decision, in MADR form (context, considered options, outcome
 | [0014](0014-cross-platform-re-derivation-reads-the-predictions-as-the-rule-does.md) | Cross-platform re-derivation reads the Study 2c predictions as the decision rule does | accepted | 2026-12-19 |
 | [0015](0015-hash-pinned-ci-installs-and-a-protected-main-branch.md) | Hash-pinned CI installs and a protected main branch | accepted | 2026-12-20 |
 | [0016](0016-release-1-0-0-changes-no-result-and-accepts-two-disclosed-residues.md) | Release 1.0.0 changes no result, and two residues are disclosed | accepted | 2026-12-22 |
+| [0017](0017-public-page-says-what-the-checks-show.md) | The public page says what the checks show, and the metadata name the archived version | accepted | 2026-12-23 |

@@ -2,15 +2,15 @@
 
 <picture>
   <source media="(prefers-color-scheme: dark)" srcset="assets/brand/banner-en-dark.svg">
-  <img src="assets/brand/banner-en-light.svg" width="100%" alt="Who Holds the Lantern? What Balestriero and LeCun's Platonic Theorem Proves, and What the Shadows Do Not Show. The theorem is correct and conditional: the convergence it promises measures, in part, who defines the pairs, who describes the scene and where the representation is read.">
+  <img src="assets/brand/banner-en-light.svg" width="100%" alt="Who Holds the Lantern? What Balestriero and LeCun's Platonic Theorem Proves, and What the Shadows Do Not Show. Eight registered studies ask what the convergence promised by the theorem depends on: how the pairs are made, which encoder reads the captions and where the representation is read.">
 </picture>
 
-<h3>The theorem is correct and conditional: the convergence it promises measures, in part, who defines the pairs, who describes the scene and where the representation is read.</h3>
+<h3>Eight registered studies ask what the convergence promised by the theorem depends on: how the pairs are made, which encoder reads the captions and where the representation is read.</h3>
 
 [![code license: Apache-2.0](https://img.shields.io/badge/code-Apache--2.0-blue.svg)](LICENSE)
 [![documents: CC BY 4.0](https://img.shields.io/badge/documents-CC%20BY%204.0-lightgrey.svg)](LICENSES/CC-BY-4.0.txt)
 [![python](https://img.shields.io/badge/python-3.11%20%7C%203.12-blue.svg)](pyproject.toml)
-[![tests](https://img.shields.io/badge/tests-668_passing-brightgreen.svg)](tests/)
+[![tests](https://img.shields.io/badge/tests-664_passed%2C_4_skipped-brightgreen.svg)](tests/)
 [![reproducible](https://img.shields.io/badge/reproducible-SHA--256_chain-blueviolet.svg)](output/hash-chain.md)
 [![Open in Colab](https://colab.research.google.com/assets/colab-badge.svg)](https://colab.research.google.com/github/ulissesflores/who-holds-the-lantern/blob/main/colab/replication.ipynb)
 [![CI](https://github.com/ulissesflores/who-holds-the-lantern/actions/workflows/ci.yml/badge.svg)](https://github.com/ulissesflores/who-holds-the-lantern/actions/workflows/ci.yml)
@@ -23,59 +23,49 @@
 
 <picture>
   <source media="(prefers-color-scheme: dark)" srcset="assets/brand/findings-en-dark.svg">
-  <img src="assets/brand/findings-en-light.svg" width="100%" alt="Four findings. Study 2b: a closed-form formula, frozen before training, predicted the cross-modal disagreement in 94 of 96 informative cells. Study 7: three frozen text encoders single out different subspaces of the same caption pairing, R .224 to .437 against .972 at chance, k = 32. Study 4: reading the next-token model at [SEP] instead of pooling raises R@1 from 13.9 to 22.0, against 25.2 for the good-view JEPA, D = 3.13 points, inconclusive. Study 5: 157 of 172 recomputable numbers of the evaluated paper match.">
+  <img src="assets/brand/findings-en-light.svg" width="100%" alt="Four results. Study 2b: predictions frozen before training pass the registered rule in 94 of 96 informative cells; the cross-modal part alone holds in 95. Study 7: three frozen text encoders single out different subspaces of the same caption pairing, R .224 to .437 against .972 at chance, k = 32. Study 4: reading the next-token model at [SEP] instead of pooling raises R@1 from 13.9 to 22.0, against 25.2 for the good-view JEPA, D = 3.13 points, inconclusive. Study 5: 157 of 172 recomputable items of the evaluated paper match, four of them with inputs it does not print.">
 </picture>
 
-This repository is the companion of an evaluation of Balestriero and LeCun, "Proving and Improving the Platonic Representation Hypothesis with JEPAs" ([arXiv:2610.39302](https://arxiv.org/abs/2610.39302)), built on the correction by Li ([arXiv:2611.16182](https://arxiv.org/abs/2611.16182)). Eight studies were registered before they ran (Studies 1, 2, 2b, 2c, 3, 4, 5 and 7; Study 6 was designed and not run), time-stamped with OpenTimestamps and RFC 3161, and every step sits in a public hash-chained research trail. A post hoc diagnostic kit ([`code/lantern/kit.py`](code/lantern/kit.py), [`docs/kit.md`](docs/kit.md)) runs the same census on your own paired data.
+This repository is the companion of an evaluation of Balestriero and LeCun, "Proving and Improving the Platonic Representation Hypothesis with JEPAs" ([arXiv:2610.39302](https://arxiv.org/abs/2610.39302)), built on the correction by Li ([arXiv:2611.16182](https://arxiv.org/abs/2611.16182)). Eight studies were registered before they ran (Studies 1, 2, 2b, 2c, 3, 4, 5 and 7; Study 6 was designed and not run), time-stamped with OpenTimestamps and RFC 3161, and the research trail is published as a hash-chained projection, in which some entries show only their hash. A post hoc diagnostic kit ([`code/lantern/kit.py`](code/lantern/kit.py), [`docs/kit.md`](docs/kit.md)) runs the same census on your own paired data.
 
 <picture>
   <source media="(prefers-color-scheme: dark)" srcset="assets/demo/verify-dark.gif">
-  <img src="assets/demo/verify-light.gif" width="100%" alt="Terminal recording: make_provenance.py --verify prints the chain hash of the sealed version, verify_trail.py ends with research trail verified, and verify_paper_numbers.py ends with every number of the article matching its frozen file.">
+  <img src="assets/demo/verify-light.gif" width="100%" alt="Terminal recording: make_provenance.py --verify prints the chain hash of the sealed version, verify_trail.py ends with research trail verified, and verify_paper_numbers.py ends with 169 of 169 listed numbers matching their frozen files.">
 </picture>
 
-<p align="center"><sub>Replay of the checks that need no download: the seal, the research trail and the numbers of the article. Scripted with <a href="https://github.com/charmbracelet/vhs">vhs</a> in <a href="assets/demo/">assets/demo/</a>; recorded after the final seal, and re-recorded after any new one.</sub></p>
+<p align="center"><sub>Replay of the checks that need no download: the seal, the research trail and the listed numbers. Scripted with <a href="https://github.com/charmbracelet/vhs">vhs</a> in <a href="assets/demo/">assets/demo/</a>; recorded after the final seal, and re-recorded after any new one.</sub></p>
 
 > [!IMPORTANT]
-> **Finding.** The theorem is correct and conditional. In synthetic worlds, a closed-form formula with predictions frozen before training matched the cross-modal disagreement of trained linear encoders in 94 of 96 informative cells (Study 2b).
+> **Finding.** In synthetic worlds, predictions computed from a closed-form optimum and frozen before training matched the disagreement between linear encoders of two modalities in 95 of 96 informative cells; 94 pass the registered rule, which also checks two encoders of the same modality (Study 2b).
 >
-> - On real captions, three frozen text encoders single out different subspaces of the same caption pairing: R .224 to .437 against .972 at chance, k = 32 (Study 7).
-> - Reading the next-token model at [SEP] instead of pooling raises R@1 from 13.9 to 22.0, against 25.2 for the good-view JEPA; D = 3.13 points, inconclusive under the registered rule (Study 4).
-> - 157 of the 172 recomputable numbers of the evaluated paper match when recomputed from its own quantities (Study 5).
+> - Study 2b was registered after Study 2, in which a control cell failed in all eight combinations.
+> - On one caption dataset, three frozen text encoders single out different subspaces of the same pairing (Study 7). The comparison of read-outs is inconclusive with three seeds (Study 4).
+> - The repository repeats numerical checks of the theorem (Study 1). It does not prove or refute it.
 
-## The article
-
-The article, *Codex Hash Research Report 2026-11*, has editions in Portuguese (Brazil), English, Spanish, Italian and Hebrew. The PDFs are published in the article's own record, with the article's DOI.
-
-| Edition | Title | PDF |
-| --- | --- | --- |
-| **English** | Who Holds the Lantern? What Balestriero and LeCun's Platonic Theorem Proves, and What the Shadows Do Not Show | with the article's DOI |
-| Portuguese (Brazil) | Quem segura a lanterna? O que o teorema platônico de Balestriero e LeCun prova, e o que as sombras não mostram | with the article's DOI |
-| Spanish | ¿Quién sostiene la linterna? Lo que demuestra el teorema platónico de Balestriero y LeCun, y lo que las sombras no muestran | with the article's DOI |
-| Italian | Chi regge la lanterna? Che cosa dimostra il teorema platonico di Balestriero e LeCun, e che cosa le ombre non mostrano | with the article's DOI |
-| Hebrew | מי מחזיק בפנס? מה שהמשפט האפלטוני של Balestriero ושל LeCun מוכיח, ומה שהצללים אינם מראים | with the article's DOI |
+The article that reports these studies is not published yet. This page describes only what the repository holds.
 
 ## What this contributes
 
-1. A closed-form account of how far two linear encoders of different modalities disagree, tested with predictions frozen before training (94 of 96 informative cells, Study 2b), and a test of an operator account for flexible encoders in synthetic worlds (Study 2c).
-2. A census of the caption-pair operator on three frozen text encoders (Study 7) and a read-out audit of next-token prediction against a joint-embedding text model (Study 4): two places where the convergence the theorem promises depends on choices outside the theorem.
-3. A record anyone can check: pre-registrations time-stamped with OpenTimestamps and RFC 3161, a public hash-chained research trail, one SHA-256 chain hash, 668 tests that lock the decision rules and every number the article cites, and a post hoc diagnostic kit.
+1. A prediction of how far two linear encoders of different modalities disagree, computed from a closed-form optimum with simulated evaluation noise, frozen before training and then tested (95 of 96 informative cells; 94 pass the joint rule, Study 2b), and a test of an operator account for flexible encoders in synthetic worlds (Study 2c).
+2. A census of the caption-pair operator on three frozen text encoders (Study 7) and a read-out audit of next-token prediction against a joint-embedding text model (Study 4). They look at two choices: the encoder and the read-out.
+3. A record anyone can check: pre-registrations time-stamped with OpenTimestamps and RFC 3161, a public hash-chained projection of the research trail, one SHA-256 chain hash, tests of the decision rules and of the 169 entries of `data/paper_numbers.json`, and a post hoc diagnostic kit.
 
 ## At a glance
 
 | | |
 | --- | --- |
-| What it is | Companion repository of an evaluation of arXiv:2610.39302, built on arXiv:2611.16182; version 1.0.0 |
+| What it is | Companion repository of an evaluation of arXiv:2610.39302, built on arXiv:2611.16182; release candidate 1.0.0-rc1, [10.5281/zenodo.25534303](https://doi.org/10.5281/zenodo.25534303) |
 | Studies | Eight, registered before they ran: 1, 2, 2b, 2c, 3, 4, 5 and 7; Study 6 was designed and not run ([`docs/findings.md`](docs/findings.md)) |
 | Time-stamps | 17 OpenTimestamps proofs (Bitcoin) and RFC 3161 receipts (FreeTSA) over the pre-registrations and the heads of the research trail ([`timestamps/README.md`](timestamps/README.md)) |
-| Decisions | 16 architecture decision records ([`docs/adr/`](docs/adr/README.md)) |
-| Tests | 668 tests lock the decision rules and every number the article cites |
-| Reproduce | Track 1: minutes on a CPU, no network. Track 2: hours, and a GPU for Study 4 ([`REPRODUCIBILITY.md`](REPRODUCIBILITY.md)) |
-| Environment | Python 3.11 or 3.12; the exact environment of the frozen runs is in [`requirements.lock`](requirements.lock) |
-| Not distributed | Flickr30k images and captions, encoder weights and the upstream code (fetched at pinned revisions, see [`NOTICE`](NOTICE)); the article PDFs, which are published with the article's DOI |
+| Decisions | 17 architecture decision records ([`docs/adr/`](docs/adr/README.md)) |
+| Tests | 668 cases on the decision rules and on the 169 entries of `data/paper_numbers.json`; 4 are skipped without `matplotlib` |
+| Reproduce | Track 1: minutes on a CPU, with no network once the dependencies are installed. Track 2: hours, and a GPU for Study 4 ([`REPRODUCIBILITY.md`](REPRODUCIBILITY.md)) |
+| Environment | Python 3.11 or 3.12; the local environment is pinned in [`requirements.lock`](requirements.lock); Study 4 ran on a hosted one, recorded in each `DONE.json` under `output/study4/registered/` |
+| Not distributed | Flickr30k images and captions, encoder weights and the upstream code (fetched at pinned revisions, see [`NOTICE`](NOTICE)) |
 
 ## Quick start
 
-Re-derive the decision files from the frozen outputs, run the tests, check the article's numbers and the research trail, and verify the seal (no model is trained and no network is used):
+Re-derive the decision files from the frozen outputs, run the tests, check the listed numbers and the research trail, and verify the seal. No registered training is repeated, but the tests train small models. The first run downloads the dependencies; the checks use no network:
 
 ```bash
 uv run --project . --python 3.12 --extra dev python run_all.py
@@ -105,7 +95,9 @@ provenance verified
 
 On another operating system or linear-algebra library some of these lines read `bytes differ, ...` instead of `identical bytes`, and the Study 2c line counts the values that differ in cells whose spectral gap is below the band minimum, which no verdict reads; [`REPRODUCIBILITY.md`](REPRODUCIBILITY.md) gives what was measured on Linux and why no decision changes (ADR 0014).
 
-The figures of the article are redrawn from the frozen files by [`scripts/make_figures.py`](scripts/make_figures.py), and the pictures of this page by [`assets/brand/make_brand.py`](assets/brand/make_brand.py); both need `matplotlib` 3.11 or newer, which is not part of the frozen environment.
+The figures are redrawn from the frozen files by [`scripts/make_figures.py`](scripts/make_figures.py), and the pictures of this page by [`assets/brand/make_brand.py`](assets/brand/make_brand.py); both need `matplotlib` 3.11 or newer, which is not part of the frozen environment.
+
+The [Colab notebook](colab/replication.ipynb) points at the tag `v1.0.0`, which does not exist yet; set `REF` to `v1.0.0-rc1` in its first code cell.
 
 ## Results
 
@@ -115,11 +107,11 @@ Each row is read from the frozen file named in the last column; [`docs/findings.
 | --- | --- | --- | --- |
 | 1 | Does the theory of the paper reproduce at the pinned upstream commit? | 37 of 37 upstream test cases pass; the largest difference from the independent re-derivations is 5.3e-8 | `output/study1/` |
 | 2 | Which minimizer does gradient training pick? | All eight combinations are `faulty` (a control cell fails) and the 80% rule is `undecidable` | `output/study2/decision.json` |
-| 2b | Does a closed-form optimum predict linear encoders under observation noise? | `formula_verified`: 94 of 96 informative cells and 36 of 36 negative controls confirm | `output/study2b/decision.json` |
-| 2c | What decides what a flexible encoder learns from same-state pairs? | Five hypotheses confirmed in synthetic worlds, one encoder family; nothing is said about real modalities | `output/study2c/decision.json` |
+| 2b | Does a closed-form optimum predict linear encoders under observation noise? | `formula_verified`: 94 of 96 informative cells and 36 of 36 negative controls pass the joint rule. Cross-modal part alone: 95 of 96. Descriptive cells, not counted in the verdict: 22 of 24 | `output/study2b/decision.json` |
+| 2c | What decides what a flexible encoder learns from same-state pairs? | Five hypotheses confirmed under their registered rules (H5 in 5 of 6 worlds), synthetic, one encoder family; nothing is said about real modalities | `output/study2c/decision.json` |
 | 3 | What is the spectrum of the caption-pair kernel? (descriptive) | 29,000 images and 145,000 captions of Flickr30k; no verdict | `output/study3/results.json` |
 | 4 | Does the read-out audit replicate? (GPU, three seeds) | D = 3.13 points, `inconclusive` under the registered bands; the mutual 10-NN audit replicates | `output/study4/decision.json` |
-| 5 | Do the numbers quoted in the paper follow from its own quantities? | 172 of 185 items are recomputable; 157 match and 15 diverge (13 by rounding, 2 not explained) | `output/study5/results.json` |
+| 5 | Do the numbers quoted in the paper follow from its own quantities? | 172 of 185 items are recomputable; 157 match and 15 diverge (13 that rounded inputs can explain, 2 that they cannot). Four of the matches use inputs the paper does not print | `output/study5/results.json` |
 | 7 | Do different encoders single out the same subspace of the caption pairing? | `the encoder decides` at k = 32: R .224 to .437 between encoders against .972 at chance | `output/study7/results.json` |
 
 <p align="center"><picture>
@@ -127,21 +119,21 @@ Each row is read from the frozen file named in the last column; [`docs/findings.
   <img src="output/figures/fig1-prediction-vs-measurement-en.svg" width="100%" alt="Figure 1: predicted against measured R, log-log, with the registered tolerance band; 94 of 96 informative cells and 36 of 36 controls confirm">
 </picture></p>
 
-The closed-form prediction of R holds in 94 of 96 informative cells and 36 of 36 negative controls; the two cells that do not confirm sit just outside the registered tolerance band (Study 2b).
+The frozen predictions of R pass the joint rule in 94 of 96 informative cells and 36 of 36 negative controls. Of the two cells outside the tolerance band, one fails on the cross-modal R and the other on the R between encoders of the same modality (Study 2b).
 
 <p align="center"><picture>
   <source media="(prefers-color-scheme: dark)" srcset="assets/figures/fig2-who-decides-en-dark.svg">
   <img src="output/figures/fig2-who-decides-en.svg" width="100%" alt="Figure 2: seed disagreement against observation noise in smooth and unstructured worlds, and cross-modal prediction against measurement">
 </picture></p>
 
-(a) In unstructured worlds the seed disagreement at the faithful end is .578 to .628 and lowest near the noise level of the largest operator gap; (b) the band cross-modal cells match the operator prediction in 30 of 30 (Study 2c, synthetic).
+(a) In unstructured worlds the seed disagreement at the faithful end is .578 to .628; at the noise level of the largest operator gap it is lower than at both ends of the grid; (b) the band cross-modal cells match the operator prediction in 30 of 30 (Study 2c, synthetic).
 
 <p align="center"><picture>
   <source media="(prefers-color-scheme: dark)" srcset="assets/figures/fig3-census-en-dark.svg">
   <img src="output/figures/fig3-census-en.svg" width="100%" alt="Figure 3: split-half R at k = 32 and 128 against a permuted pairing, and R between the subspaces of three encoders against chance">
 </picture></p>
 
-At k = 32 the caption pairing identifies a subspace in each of three frozen encoders (split-half R about .04 against about .71 under a permuted pairing), and the subspaces of different encoders differ: R .224 to .437 against .972 at chance (Study 7).
+At k = 32 the caption pairing identifies a subspace in each of three frozen encoders (split-half R about .04 against about .72 under a permuted pairing), and the subspaces of different encoders differ: R .224 to .437 against .972 at chance (Study 7).
 
 <p align="center"><picture>
   <source media="(prefers-color-scheme: dark)" srcset="assets/figures/fig4-readout-en-dark.svg">
@@ -150,23 +142,23 @@ At k = 32 the caption pairing identifies a subspace in each of three frozen enco
 
 Reading the next-token model at [SEP] leaves D = 3.13 points to the good-view JEPA, inconclusive under the registered 2.0-point band; G_s is above .25 in every seed; the mutual 10-NN audit replicates (Study 4).
 
-The figures are drawn from the frozen files by [`scripts/make_figures.py`](scripts/make_figures.py) in the five languages of this page, with the claim each one carries named in the script and locked by [`tests/test_figures.py`](tests/test_figures.py).
+The figures are drawn from the frozen files by [`scripts/make_figures.py`](scripts/make_figures.py) in the five languages of this page, with the claim each one carries named in the script; [`tests/test_figures.py`](tests/test_figures.py) checks the numbers behind them.
 
 ## What is and isn't claimed
 
 **Claimed**
 
-- The convergence promised by the theorem is conditional: for linear encoders in the registered synthetic worlds, a closed-form formula predicted the cross-modal disagreement in 94 of 96 informative cells.
+- For linear encoders in the registered synthetic worlds, predictions frozen before training matched the cross-modal disagreement in 95 of 96 informative cells, and 94 pass the joint rule.
 - On the caption pairing of one dataset, three frozen text encoders single out different subspaces at k = 32 (R .224 to .437, against .972 at chance).
 - Reading the next-token model at [SEP] narrows the gap to the good-view JEPA to 3.13 points; with three seeds the registered rule is inconclusive.
-- 157 of the 172 recomputable numbers of the evaluated paper match; two divergences are not explained by rounding.
+- 157 of the 172 recomputable items of the evaluated paper match, four of them with inputs it does not print; two divergences are not explained by rounding.
 
 **Not claimed**
 
-- **That the theorem is wrong.** It is reproduced (Study 1) and found correct and conditional.
+- **That the theorem is proved or refuted here.** Study 1 repeats numerical checks of its statements; they are not a proof.
 - **That the findings extend to real modalities or other encoder families.** Studies 2b and 2c are synthetic; Study 2c covers one encoder family.
 - **That captions identify their image.** The census of Study 7 does not test it and covers the text side of one dataset.
-- **That Study 4 replicates or refutes the paper's read-out audit.** Three seeds give a test of low power and the registered verdict is `inconclusive`.
+- **That Study 4 settles the paper's read-out audit.** On R@1, three seeds give a test of low power and the registered verdict is `inconclusive`; only the mutual 10-NN part replicates under its rule.
 - **Anything from the post hoc kit or the contrasts on the printed Table 7.** They are labelled post hoc and no claim rests on them.
 - **Study 6.** It was designed and not run.
 
@@ -178,7 +170,7 @@ The figures are drawn from the frozen files by [`scripts/make_figures.py`](scrip
 
 ## Integrity
 
-One SHA-256 `chain_hash` seals the code, the tests, the frozen evidence and the frozen results. The `chain_hash` below is the one of this version (read from [`output/provenance.json`](output/provenance.json)); it changes whenever a sealed file changes.
+One SHA-256 `chain_hash` seals the 872 files listed in `output/SHA256SUMS.txt`: code, tests, frozen evidence and frozen results. The public trail and the OpenTimestamps proofs are checked separately, and `verify_paper_numbers.py` is outside the seal. The `chain_hash` below is the one of this version (read from [`output/provenance.json`](output/provenance.json)); it changes whenever a sealed file changes.
 
 ```text
 f2d7ac9280a250da463a5e69d335131ea16b0fec76b15126a8a593e5f32c3b26
@@ -188,10 +180,10 @@ f2d7ac9280a250da463a5e69d335131ea16b0fec76b15126a8a593e5f32c3b26
 python make_provenance.py --verify          # recompute the seal
 shasum -a 256 -c output/SHA256SUMS.txt      # every sealed file, with standard tools
 python verify_trail.py                      # the public research trail
-python verify_paper_numbers.py              # every number of the article, from its frozen file
+python verify_paper_numbers.py              # the 169 entries of data/paper_numbers.json
 ```
 
-`verify_trail.py` also lists the repository files that changed since their latest registration; that list is informational, and the command ends with `research trail verified`. The README, the documents under `docs/` other than the trail, the pictures and the recordings are outside the seal. To check a time-stamp yourself (the `ots` client is `pip install opentimestamps-client`; `ots verify` needs a Bitcoin node or block explorer):
+`verify_trail.py` also lists the repository files that changed since their latest registration; that list is informational, and the command ends with `research trail verified`. The README, the documents under `docs/` other than the trail, the pictures and the recordings are outside the seal. To check a time-stamp yourself (the `ots` client is `pip install opentimestamps-client`; `ots verify` needs a local Bitcoin node; without one, compare the Merkle root shown by `ots -v info` with a public block explorer):
 
 ```bash
 cd timestamps
@@ -208,7 +200,7 @@ What each stamp seals is in [`timestamps/README.md`](timestamps/README.md); the 
 | Document | What it answers |
 | --- | --- |
 | [`docs/findings.md`](docs/findings.md) | What each study found, with the file of every number |
-| [`docs/adr/`](docs/adr/README.md) | Why the repository is built the way it is: sixteen decision records |
+| [`docs/adr/`](docs/adr/README.md) | Why the repository is built the way it is: seventeen decision records |
 | [`docs/kit.md`](docs/kit.md) | How to run the caption census on your own data (post hoc) |
 | [`docs/code-reference.md`](docs/code-reference.md) | File by file: purpose, inputs, outputs of the sealed code |
 | [`docs/research-trail/`](docs/research-trail/README.md) | The public projection of the hash-chained research trail |
@@ -218,18 +210,18 @@ What each stamp seals is in [`timestamps/README.md`](timestamps/README.md); the 
 | [`SECURITY.md`](SECURITY.md) | How to report a security problem |
 | [`CODE_OF_CONDUCT.md`](CODE_OF_CONDUCT.md) | The rules for taking part, in five languages |
 
-The documents under `docs/`, the pre-registrations and the frozen outputs are in English only: dated documents and frozen files are not translated.
+The research documents under `docs/`, the pre-registrations and the frozen outputs are in English only: dated documents and frozen files are not translated.
 
 ## Layout
 
 ```text
 code/lantern/ the package: theory, the studies, the post hoc kit
 scripts/      the scripts that ran each study; figures as code
-tests/        decision rules and every number of the article, as assertions
+tests/        decision rules and the listed numbers, as assertions
 data/         pre-registrations, amendments, frozen predictions, errata
-output/       frozen results, the seal, the figures of the article
+output/       frozen results, the seal, the figures
 timestamps/   OpenTimestamps and RFC 3161 proofs
-bundles/      the code that ran each registered run, hashed before the run
+bundles/      code snapshots of registered runs, hashed before the run (Study 4 has none)
 docs/         findings, the kit, the code reference, decision records, the research trail
 colab/        replication notebook (opens in Google Colab) and the notebooks of Studies 2 and 4
 assets/       banner, cards, figures for dark pages, the laboratory mark, terminal recordings
@@ -258,7 +250,8 @@ Cite the software as below. [`CITATION.cff`](CITATION.cff) holds the citation me
   author  = {Flores, Carlos Ulisses},
   title   = {Who Holds the Lantern? What Balestriero and LeCun's Platonic Theorem Proves, and What the Shadows Do Not Show},
   year    = {2026},
-  version = {1.0.0},
+  version = {1.0.0-rc1},
+  doi     = {10.5281/zenodo.25534303},
   url     = {https://github.com/ulissesflores/who-holds-the-lantern}
 }
 ```
