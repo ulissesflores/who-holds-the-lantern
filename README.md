@@ -2,10 +2,10 @@
 
 <picture>
   <source media="(prefers-color-scheme: dark)" srcset="assets/brand/banner-en-dark.svg">
-  <img src="assets/brand/banner-en-light.svg" width="100%" alt="Who Holds the Lantern? What Balestriero and LeCun's Platonic Theorem Proves, and What the Shadows Do Not Show. Eight registered studies ask what the convergence promised by the theorem depends on: how the pairs are made, which encoder reads the captions and where the representation is read.">
+  <img src="assets/brand/banner-en-light.svg" width="100%" alt="Who Holds the Lantern? What Balestriero and LeCun's Platonic Theorem Proves, and What the Shadows Do Not Show. Eight registered studies ask what the convergence promised by the theorem depends on: the pairs, their geometry and noise, the encoder that reads the captions and where the representation is read.">
 </picture>
 
-<h3>Eight registered studies ask what the convergence promised by the theorem depends on: how the pairs are made, which encoder reads the captions and where the representation is read.</h3>
+<h3>Eight registered studies ask what the convergence promised by the theorem depends on: the pairs, their geometry and noise, the encoder that reads the captions and where the representation is read.</h3>
 
 [![code license: Apache-2.0](https://img.shields.io/badge/code-Apache--2.0-blue.svg)](LICENSE)
 [![documents: CC BY 4.0](https://img.shields.io/badge/documents-CC%20BY%204.0-lightgrey.svg)](LICENSES/CC-BY-4.0.txt)
@@ -39,7 +39,7 @@ This repository is the companion of an evaluation of Balestriero and LeCun, "Pro
 > **Finding.** In synthetic worlds, predictions computed from a closed-form optimum and frozen before training matched the disagreement between linear encoders of two modalities in 95 of 96 informative cells; 94 pass the registered rule, which also checks two encoders of the same modality (Study 2b).
 >
 > - Study 2b was registered after Study 2, in which a control cell failed in all eight combinations.
-> - On one caption dataset, three frozen text encoders single out different subspaces of the same pairing (Study 7). The comparison of read-outs is inconclusive with three seeds (Study 4).
+> - On one caption dataset, three frozen text encoders single out different subspaces of the same pairing (Study 7). The registered R@1 difference between a next-token model and a JEPA is inconclusive with three seeds (Study 4).
 > - The repository repeats numerical checks of the theorem (Study 1). It does not prove or refute it.
 
 The article that reports these studies is not published yet. This page describes only what the repository holds.
@@ -61,7 +61,7 @@ The article that reports these studies is not published yet. This page describes
 | Tests | 668 cases on the decision rules and on the 169 entries of `data/paper_numbers.json`; 4 are skipped without `matplotlib` |
 | Reproduce | Track 1: minutes on a CPU, with no network once the dependencies are installed. Track 2: hours, and a GPU for Study 4 ([`REPRODUCIBILITY.md`](REPRODUCIBILITY.md)) |
 | Environment | Python 3.11 or 3.12; the local environment is pinned in [`requirements.lock`](requirements.lock); Study 4 ran on a hosted one, recorded in each `DONE.json` under `output/study4/registered/` |
-| Not distributed | Flickr30k images and captions, encoder weights and the upstream code (fetched at pinned revisions, see [`NOTICE`](NOTICE)) |
+| Not distributed | Flickr30k images and captions, encoder weights and the upstream code (see [`NOTICE`](NOTICE)) |
 
 ## Quick start
 
@@ -142,7 +142,7 @@ At k = 32 the caption pairing identifies a subspace in each of three frozen enco
 
 Reading the next-token model at [SEP] leaves D = 3.13 points to the good-view JEPA, inconclusive under the registered 2.0-point band; G_s is above .25 in every seed; the mutual 10-NN audit replicates (Study 4).
 
-The figures are drawn from the frozen files by [`scripts/make_figures.py`](scripts/make_figures.py) in the five languages of this page, with the claim each one carries named in the script; [`tests/test_figures.py`](tests/test_figures.py) checks the numbers behind them.
+The figures are drawn from the frozen files by [`scripts/make_figures.py`](scripts/make_figures.py) in the five languages of this page; [`tests/test_figures.py`](tests/test_figures.py) checks the numbers behind them.
 
 ## What is and isn't claimed
 
@@ -164,7 +164,7 @@ The figures are drawn from the frozen files by [`scripts/make_figures.py`](scrip
 
 **Frozen, not re-runnable bit for bit**
 
-- GPU training of Study 4 (hosted A100 runtime), the hosted runtimes themselves and the third-party downloads at pinned revisions.
+- GPU training of Study 4 (hosted A100 runtime), the hosted runtimes themselves and the third-party downloads.
 - Time-stamps: they attest to dates and cannot be regenerated.
 - The Study 7 embedding matrices are kept outside the repository; their hashes are in `output/study7/results.json`.
 

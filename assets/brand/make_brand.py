@@ -11,12 +11,12 @@ number in a picture is read from a frozen file of this repository and none is ty
 Claim map (no picture without a claim)
 --------------------------------------
 - ``banner-<lang>-{light,dark}.svg``: the question of the registered studies and no result. The
-  three rays name what each group of studies varies: how the pairs are made (Studies 2, 2b, 2c),
+  three rays name what each group of studies varies: pairs, geometry and noise (Studies 2, 2b, 2c),
   which encoder reads the captions (Study 7), where the representation is read (Study 4). The
   footer count of studies is the number of ``output/study<N>[b|c]`` folders.
 - ``findings-<lang>-{light,dark}.svg``: four results, each read from its frozen file. Study 2b:
-  94 of 96 informative cells pass the registered rule, which joins the cross-modal R and the R
-  between encoders of one modality; the cross-modal part alone holds in 95
+  94 of 96 informative cells pass the registered rule, which asks for at least 19 of 20
+  converged pairs and for both the cross-modal R and the R between encoders of one modality; the cross-modal part alone holds in 95
   (``output/study2b/decision.json``: ``informative_cells[*].{confirms, error_AB, R_pred_AB}``,
   ``verdict``). Study 7: three frozen text encoders single out different subspaces of the same
   caption pairing, R .224 to .437 against about .972 at chance, k = 32
@@ -132,11 +132,11 @@ LANGS = {
         ),
         "thesis": (
             "Eight registered studies ask what the convergence promised by",
-            "the theorem depends on: how the pairs are made, which encoder",
-            "reads the captions and where the representation is read.",
+            "the theorem depends on: the pairs, their geometry and noise, the",
+            "encoder that reads the captions and where the representation is read.",
         ),
         "rays": (
-            ("how the pairs are made", "Studies 2, 2b, 2c"),
+            ("pairs, geometry and noise", "Studies 2, 2b, 2c"),
             ("which encoder reads", "Study 7"),
             ("where the representation is read", "Study 4"),
         ),
@@ -171,7 +171,7 @@ LANGS = {
         "v_five": "{u} not explained by rounding",
     },
     "pt-BR": {
-        "bar_names": ("pela média", "[SEP]", "JEPA"),
+        "bar_names": ("pooling", "[SEP]", "JEPA"),
         "legend5": ("conferem", "diferem, cabe no arredondamento", "diferem, sem explicação"),
         "legend7": ("medido", "acaso"),
         "dec": ",",
@@ -187,11 +187,11 @@ LANGS = {
         ),
         "thesis": (
             "Oito estudos registrados perguntam de que depende a convergência",
-            "que o teorema promete: como os pares são feitos, qual codificador",
-            "lê as legendas e onde a representação é lida.",
+            "que o teorema promete: os pares, sua geometria e ruído, o codificador",
+            "que lê as legendas e onde a representação é lida.",
         ),
         "rays": (
-            ("como os pares são feitos", "Estudos 2, 2b, 2c"),
+            ("pares, geometria e ruído", "Estudos 2, 2b, 2c"),
             ("qual codificador lê", "Estudo 7"),
             ("onde a representação é lida", "Estudo 4"),
         ),
@@ -210,8 +210,8 @@ LANGS = {
                 "pareamento (k = 32). Acaso: {chance}.",
             ),
             (
-                "Próximo token lido em [SEP], não pela",
-                "média (três sementes). JEPA de",
+                "Próximo token lido em [SEP], não por",
+                "pooling (três sementes). JEPA de",
                 "boas vistas: {jepa}.",
             ),
             (
@@ -226,7 +226,7 @@ LANGS = {
         "v_five": "{u} sem explicação por arredondamento",
     },
     "es": {
-        "bar_names": ("por la media", "[SEP]", "JEPA"),
+        "bar_names": ("pooling", "[SEP]", "JEPA"),
         "legend5": ("coinciden", "difieren, cabe en el redondeo", "difieren, sin explicación"),
         "legend7": ("medido", "azar"),
         "dec": ",",
@@ -242,11 +242,11 @@ LANGS = {
         ),
         "thesis": (
             "Ocho estudios registrados preguntan de qué depende la convergencia",
-            "que promete el teorema: cómo se forman los pares, qué codificador",
-            "lee las descripciones y dónde se lee la representación.",
+            "que promete el teorema: los pares, su geometría y ruido, el codificador",
+            "que lee las descripciones y dónde se lee la representación.",
         ),
         "rays": (
-            ("cómo se forman los pares", "Estudios 2, 2b, 2c"),
+            ("pares, geometría y ruido", "Estudios 2, 2b, 2c"),
             ("qué codificador lee", "Estudio 7"),
             ("dónde se lee la representación", "Estudio 4"),
         ),
@@ -266,7 +266,7 @@ LANGS = {
             ),
             (
                 "Siguiente token leído en [SEP], no por",
-                "la media (tres semillas). JEPA de",
+                "pooling (tres semillas). JEPA de",
                 "buenas vistas: {jepa}.",
             ),
             (
@@ -281,7 +281,7 @@ LANGS = {
         "v_five": "{u} sin explicar por redondeo",
     },
     "it": {
-        "bar_names": ("per media", "[SEP]", "JEPA"),
+        "bar_names": ("pooling", "[SEP]", "JEPA"),
         "legend5": (
             "coincidono",
             "differiscono, entro l'arrotondamento",
@@ -301,11 +301,11 @@ LANGS = {
         ),
         "thesis": (
             "Otto studi registrati chiedono da che cosa dipende la convergenza",
-            "promessa dal teorema: come si formano le coppie, quale codificatore",
-            "legge le didascalie e dove si legge la rappresentazione.",
+            "promessa dal teorema: le coppie, la loro geometria e il rumore, il codificatore",
+            "che legge le didascalie e dove si legge la rappresentazione.",
         ),
         "rays": (
-            ("come si formano le coppie", "Studi 2, 2b, 2c"),
+            ("coppie, geometria e rumore", "Studi 2, 2b, 2c"),
             ("quale codificatore legge", "Studio 7"),
             ("dove si legge la rappresentazione", "Studio 4"),
         ),
@@ -325,7 +325,7 @@ LANGS = {
             ),
             (
                 "Modello del token successivo letto",
-                "in [SEP], non per media (media di",
+                "in [SEP], non per pooling (media di",
                 "tre semi). JEPA buone viste: {jepa}.",
             ),
             (
@@ -356,11 +356,11 @@ LANGS = {
         ),
         "thesis": (
             "שמונה מחקרים רשומים שואלים במה תלויה ההתכנסות שהמשפט",
-            "מבטיח: איך נוצרים הזוגות, איזה מקודד קורא את הכיתובים",
-            "והיכן נקרא הייצוג.",
+            "מבטיח: הזוגות, הגאומטריה והרעש שלהם, המקודד שקורא",
+            "את הכיתובים והיכן נקרא הייצוג.",
         ),
         "rays": (
-            ("איך נוצרים הזוגות", f"מחקרים {LRI}2, 2b, 2c{PDI}"),
+            ("זוגות, גאומטריה ורעש", f"מחקרים {LRI}2, 2b, 2c{PDI}"),
             ("איזה מקודד קורא", "מחקר 7"),
             ("היכן נקרא הייצוג", "מחקר 4"),
         ),
@@ -384,7 +384,7 @@ LANGS = {
                 "JEPA מבטים טובים: {jepa}.",
             ),
             (
-                "פריטים ברי-חישוב במאמר שנבחן",
+                "פריטים בני-חישוב במאמר שנבחן",
                 "המתאימים; {un} מהם משתמשים",
                 "בקלטים שהוא אינו מדפיס.",
             ),

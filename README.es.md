@@ -2,10 +2,10 @@
 
 <picture>
   <source media="(prefers-color-scheme: dark)" srcset="assets/brand/banner-es-dark.svg">
-  <img src="assets/brand/banner-es-light.svg" width="100%" alt="¿Quién sostiene la linterna? Lo que demuestra el teorema platónico de Balestriero y LeCun, y lo que las sombras no muestran. Ocho estudios registrados preguntan de qué depende la convergencia que promete el teorema: cómo se forman los pares, qué codificador lee las descripciones y dónde se lee la representación.">
+  <img src="assets/brand/banner-es-light.svg" width="100%" alt="¿Quién sostiene la linterna? Lo que demuestra el teorema platónico de Balestriero y LeCun, y lo que las sombras no muestran. Ocho estudios registrados preguntan de qué depende la convergencia que promete el teorema: los pares, su geometría y ruido, el codificador que lee las descripciones y dónde se lee la representación.">
 </picture>
 
-<h3>Ocho estudios registrados preguntan de qué depende la convergencia que promete el teorema: cómo se forman los pares, qué codificador lee las descripciones y dónde se lee la representación.</h3>
+<h3>Ocho estudios registrados preguntan de qué depende la convergencia que promete el teorema: los pares, su geometría y ruido, el codificador que lee las descripciones y dónde se lee la representación.</h3>
 
 [![code license: Apache-2.0](https://img.shields.io/badge/code-Apache--2.0-blue.svg)](LICENSE)
 [![documents: CC BY 4.0](https://img.shields.io/badge/documents-CC%20BY%204.0-lightgrey.svg)](LICENSES/CC-BY-4.0.txt)
@@ -23,7 +23,7 @@
 
 <picture>
   <source media="(prefers-color-scheme: dark)" srcset="assets/brand/findings-es-dark.svg">
-  <img src="assets/brand/findings-es-light.svg" width="100%" alt="Cuatro resultados. Estudio 2b: predicciones congeladas antes del entrenamiento cumplen la regla registrada en 94 de 96 celdas informativas; la parte entre modalidades, sola, vale en 95. Estudio 7: tres codificadores de texto congelados eligen subespacios distintos del mismo emparejamiento de descripciones, R ,224 a ,437 frente a ,972 al azar, k = 32. Estudio 4: leer el modelo de siguiente token en [SEP] en vez de por la media sube el R@1 de 13,9 a 22,0, frente a 25,2 de la JEPA de buenas vistas, D = 3,13 puntos, no concluyente. Estudio 5: 157 de 172 elementos recalculables del artículo evaluado coinciden, cuatro de ellos con entradas que no imprime.">
+  <img src="assets/brand/findings-es-light.svg" width="100%" alt="Cuatro resultados. Estudio 2b: predicciones congeladas antes del entrenamiento cumplen la regla registrada en 94 de 96 celdas informativas; la parte entre modalidades, sola, vale en 95. Estudio 7: tres codificadores de texto congelados eligen subespacios distintos del mismo emparejamiento de descripciones, R ,224 a ,437 frente a ,972 al azar, k = 32. Estudio 4: leer el modelo de siguiente token en [SEP] en vez de por el pooling predeterminado sube el R@1 de 13,9 a 22,0, frente a 25,2 de la JEPA de buenas vistas, D = 3,13 puntos, no concluyente. Estudio 5: 157 de 172 elementos recalculables del artículo evaluado coinciden, cuatro de ellos con entradas que no imprime.">
 </picture>
 
 Este repositorio acompaña una evaluación de Balestriero y LeCun, "Proving and Improving the Platonic Representation Hypothesis with JEPAs" ([arXiv:2610.39302](https://arxiv.org/abs/2610.39302)), construida sobre la corrección de Li ([arXiv:2611.16182](https://arxiv.org/abs/2611.16182)). Ocho estudios se registraron antes de ejecutarse (Estudios 1, 2, 2b, 2c, 3, 4, 5 y 7; el Estudio 6 se diseñó y no se ejecutó), con sello de tiempo de OpenTimestamps y de RFC 3161, y el rastro de investigación se publica como una proyección encadenada por hash, en la que algunas entradas muestran solo su hash. Un kit de diagnóstico post hoc ([`code/lantern/kit.py`](code/lantern/kit.py), [`docs/kit.md`](docs/kit.md)) ejecuta el mismo censo con tus propios datos emparejados.
@@ -39,7 +39,7 @@ Este repositorio acompaña una evaluación de Balestriero y LeCun, "Proving and 
 > **Hallazgo.** En mundos sintéticos, predicciones calculadas a partir de un óptimo en forma cerrada y congeladas antes del entrenamiento acertaron la discordancia entre codificadores lineales de dos modalidades en 95 de 96 celdas informativas; 94 cumplen la regla registrada, que también comprueba dos codificadores de la misma modalidad (Estudio 2b).
 >
 > - El Estudio 2b se registró después del Estudio 2, en el que una celda de control falló en las ocho combinaciones.
-> - En un conjunto de descripciones de imágenes, tres codificadores de texto congelados eligen subespacios distintos del mismo emparejamiento (Estudio 7). La comparación entre lecturas no es concluyente con tres semillas (Estudio 4).
+> - En un conjunto de descripciones de imágenes, tres codificadores de texto congelados eligen subespacios distintos del mismo emparejamiento (Estudio 7). La diferencia registrada de R@1 entre un modelo de siguiente token y una JEPA no es concluyente con tres semillas (Estudio 4).
 > - El repositorio repite comprobaciones numéricas del teorema (Estudio 1). No lo demuestra ni lo refuta.
 
 El artículo que presenta estos estudios aún no se ha publicado. Esta página describe solo lo que contiene el repositorio.
@@ -61,7 +61,7 @@ El artículo que presenta estos estudios aún no se ha publicado. Esta página d
 | Pruebas | 668 casos sobre las reglas de decisión y las 169 entradas de `data/paper_numbers.json`; 4 se omiten sin `matplotlib` |
 | Reproducir | Vía 1: minutos en CPU, sin red una vez instaladas las dependencias. Vía 2: horas, y una GPU para el Estudio 4 ([`REPRODUCIBILITY.md`](REPRODUCIBILITY.md)) |
 | Entorno | Python 3.11 o 3.12; el entorno local está fijado en [`requirements.lock`](requirements.lock); el Estudio 4 se ejecutó en un entorno alojado, registrado en cada `DONE.json` de `output/study4/registered/` |
-| No se distribuye | Imágenes y descripciones de Flickr30k, pesos de los codificadores y el código de origen (se descargan en revisiones fijadas, véase [`NOTICE`](NOTICE)) |
+| No se distribuye | Imágenes y descripciones de Flickr30k, pesos de los codificadores y el código de origen (véase [`NOTICE`](NOTICE)) |
 
 ## Inicio rápido
 
@@ -111,7 +111,7 @@ Cada fila se lee del archivo congelado de la última columna; [`docs/findings.md
 | 2c | ¿Qué decide lo que aprende un codificador flexible de pares del mismo estado? | Cinco hipótesis confirmadas según sus reglas registradas (H5 en 5 de 6 mundos), sintético, una familia de codificadores; no se dice nada de modalidades reales | `output/study2c/decision.json` |
 | 3 | ¿Cuál es el espectro del núcleo de pares de descripciones? (descriptivo) | 29.000 imágenes y 145.000 descripciones de Flickr30k; sin veredicto | `output/study3/results.json` |
 | 4 | ¿Se replica la auditoría de lectura? (GPU, tres semillas) | D = 3,13 puntos, `inconclusive` según las bandas registradas; la auditoría de 10-NN mutuo se replica | `output/study4/decision.json` |
-| 5 | ¿Los números citados en el artículo se siguen de sus propias cantidades? | 172 de 185 elementos son recalculables; 157 coinciden y 15 divergen (13 que las entradas redondeadas pueden explicar, 2 que no). Cuatro de las que coinciden usan entradas que el artículo no imprime | `output/study5/results.json` |
+| 5 | ¿Los números citados en el artículo se siguen de sus propias cantidades? | 172 de 185 elementos son recalculables; 157 coinciden y 15 divergen (13 que las entradas redondeadas pueden explicar, 2 que no). Cuatro de los que coinciden usan entradas que el artículo no imprime | `output/study5/results.json` |
 | 7 | ¿Codificadores distintos eligen el mismo subespacio del emparejamiento de descripciones? | `the encoder decides` en k = 32: R ,224 a ,437 entre codificadores frente a ,972 al azar | `output/study7/results.json` |
 
 <p align="center"><picture>
@@ -137,12 +137,12 @@ En k = 32 el emparejamiento de descripciones identifica un subespacio en cada un
 
 <p align="center"><picture>
   <source media="(prefers-color-scheme: dark)" srcset="assets/figures/fig4-readout-es-dark.svg">
-  <img src="output/figures/fig4-readout-es.svg" width="100%" alt="Figura 4: R@1 y 10-NN mutuo por semilla para la JEPA de buenas vistas y el modelo de siguiente token leído en [SEP] o por la media; D = 3,13 puntos">
+  <img src="output/figures/fig4-readout-es.svg" width="100%" alt="Figura 4: R@1 y 10-NN mutuo por semilla para la JEPA de buenas vistas y el modelo de siguiente token leído en [SEP] o por el pooling predeterminado; D = 3,13 puntos">
 </picture></p>
 
 Leer el modelo de siguiente token en [SEP] deja D = 3,13 puntos a la JEPA de buenas vistas, no concluyente según la banda registrada de 2,0 puntos; G_s supera ,25 en cada semilla; la auditoría de 10-NN mutuo se replica (Estudio 4).
 
-Las figuras se dibujan a partir de los archivos congelados con [`scripts/make_figures.py`](scripts/make_figures.py) en los cinco idiomas de esta página, con la afirmación de cada una nombrada en el script; [`tests/test_figures.py`](tests/test_figures.py) comprueba los números en que se apoyan.
+Las figuras se dibujan a partir de los archivos congelados con [`scripts/make_figures.py`](scripts/make_figures.py) en los cinco idiomas de esta página; [`tests/test_figures.py`](tests/test_figures.py) comprueba los números en que se apoyan.
 
 ## Qué se afirma y qué no
 
@@ -164,7 +164,7 @@ Las figuras se dibujan a partir de los archivos congelados con [`scripts/make_fi
 
 **Congelado, no re-ejecutable bit a bit**
 
-- El entrenamiento en GPU del Estudio 4 (entorno A100 alojado), los propios entornos alojados y las descargas de terceros en revisiones fijadas.
+- El entrenamiento en GPU del Estudio 4 (entorno A100 alojado), los propios entornos alojados y las descargas de terceros.
 - Los sellos de tiempo: atestiguan fechas y no pueden regenerarse.
 - Las matrices de incrustación del Estudio 7 quedan fuera del repositorio; sus hashes están en `output/study7/results.json`.
 

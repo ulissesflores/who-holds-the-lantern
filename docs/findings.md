@@ -49,7 +49,7 @@ decision file `output/study2b/decision.json`.
 - Informative cells: 94 of 96 confirm (`fraction_informative_confirming` 0.9792; threshold 0.90). Negative controls: 36 of
   36 (`fraction_controls_confirming` 1.0). The formula beats the null comparator in all informative cells
   (`fraction_formula_beats_null` 1.0; `null_comparator_holds` true).
-- The rule joins two parts. Taken alone, the cross-modal part (A-B) holds in 95 of 96 informative cells and the
+- A cell confirms when at least 19 of its 20 pairs converged and both R values are within the tolerance. Taken alone, the cross-modal part (A-B) holds in 95 of 96 informative cells and the
   same-modality part (A-A') in 95 of 96.
 - The two informative cells that do not confirm are `n90_k8_dirichlet_independent_linear_s0.5` (world 3102; error of
   the A-A' median 0.0054) and `n45_k8_same_shared_linear_s0.1` (world 3102; error of the A-B median 0.0055); the registered
