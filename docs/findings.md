@@ -101,8 +101,9 @@ Source: `per_tau` entries of `output/study3/results.json`. At tau = 1 every non-
 
 ## Study 4: read-out replication (GPU)
 
-"Pooled" is the default pooling of the next-token model: the mean over the non-padding tokens, as `prh/models.py` of the
-upstream code does at the pinned commit `5f660895d370083eeecb6a8da86407835cf50ceb`.
+"Pooled" is the default pooling of the next-token model: the mean over the non-padding tokens, as in
+[`prh/models.py`](https://github.com/galilai-group/prh-proof/blob/5f660895d370083eeecb6a8da86407835cf50ceb/prh/models.py)
+of the upstream code at the pinned commit.
 
 Six registered runs, none collapsed, none replaced; decision file `output/study4/decision.json` (`status` `decided`).
 R@1 is a fraction in the file; the registered decision uses points.

@@ -12,12 +12,12 @@ Claim map (no picture without a claim)
 --------------------------------------
 - ``banner-<lang>-{light,dark}.svg``: the question of the registered studies and no result. The
   three rays name what each group of studies varies: pairing, geometry and noise (Studies 2,
-  2b, 2c),  which encoder reads the captions (Study 7), where the representation is read (Study 4). The
-  footer count of studies is the number of ``output/study<N>[b|c]`` folders.
+  2b, 2c), which encoder reads the captions (Study 7), where the representation is read
+  (Study 4). The footer count of studies is the number of ``output/study<N>[b|c]`` folders.
 - ``findings-<lang>-{light,dark}.svg``: four results, each read from its frozen file. Study 2b:
   94 of 96 informative cells pass the registered rule, which asks for at least 19 of 20
-  converged pairs and for both the cross-modal R and the R between encoders of one
-  modality; the cross-modal part alone holds in 95
+  converged pairs and for two R errors within the tolerance, the cross-modal one and
+  the one between encoders of one modality; the cross-modal part alone holds in 95
   (``output/study2b/decision.json``: ``informative_cells[*].{confirms, error_AB, R_pred_AB}``,
   ``verdict``). Study 7: three frozen text encoders single out different subspaces of the same
   caption pairing, R .224 to .437 against about .972 at chance, k = 32

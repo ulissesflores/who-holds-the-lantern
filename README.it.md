@@ -140,7 +140,7 @@ A k = 32 l'abbinamento di didascalie identifica un sottospazio in ciascuno di tr
   <img src="output/figures/fig4-readout-it.svg" width="100%" alt="Figura 4: R@1 e 10-NN reciproco per seme per la JEPA con buone viste e il modello del token successivo letto in [SEP] o per media; D = 3,13 punti">
 </picture></p>
 
-Leggere il modello del token successivo in [SEP] lascia D = 3,13 punti alla JEPA con buone viste, non conclusivo secondo la fascia registrata di 2,0 punti; G_s supera ,25 in ogni seme; l'audit del 10-NN reciproco si replica (Studio 4).
+Leggere il modello del token successivo in [SEP] lascia la JEPA con buone viste in vantaggio di D = 3,13 punti, non conclusivo secondo la fascia registrata di 2,0 punti; G_s supera ,25 in ogni seme; l'audit del 10-NN reciproco si replica (Studio 4).
 
 Le figure sono disegnate dai file congelati con [`scripts/make_figures.py`](scripts/make_figures.py) nelle cinque lingue di questa pagina; [`tests/test_figures.py`](tests/test_figures.py) controlla i numeri su cui si basano.
 
