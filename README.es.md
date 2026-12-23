@@ -2,10 +2,10 @@
 
 <picture>
   <source media="(prefers-color-scheme: dark)" srcset="assets/brand/banner-es-dark.svg">
-  <img src="assets/brand/banner-es-light.svg" width="100%" alt="¿Quién sostiene la linterna? Lo que demuestra el teorema platónico de Balestriero y LeCun, y lo que las sombras no muestran. Ocho estudios registrados preguntan de qué depende la convergencia que promete el teorema: los pares, su geometría y ruido, el codificador que lee las descripciones y dónde se lee la representación.">
+  <img src="assets/brand/banner-es-light.svg" width="100%" alt="¿Quién sostiene la linterna? Lo que demuestra el teorema platónico de Balestriero y LeCun, y lo que las sombras no muestran. Ocho estudios registrados preguntan de qué depende la convergencia que promete el teorema: el emparejamiento, la geometría del renderizado, el ruido de observación, el codificador que lee las descripciones y dónde se lee la representación.">
 </picture>
 
-<h3>Ocho estudios registrados preguntan de qué depende la convergencia que promete el teorema: los pares, su geometría y ruido, el codificador que lee las descripciones y dónde se lee la representación.</h3>
+<h3>Ocho estudios registrados preguntan de qué depende la convergencia que promete el teorema: el emparejamiento, la geometría del renderizado, el ruido de observación, el codificador que lee las descripciones y dónde se lee la representación.</h3>
 
 [![code license: Apache-2.0](https://img.shields.io/badge/code-Apache--2.0-blue.svg)](LICENSE)
 [![documents: CC BY 4.0](https://img.shields.io/badge/documents-CC%20BY%204.0-lightgrey.svg)](LICENSES/CC-BY-4.0.txt)
@@ -23,7 +23,7 @@
 
 <picture>
   <source media="(prefers-color-scheme: dark)" srcset="assets/brand/findings-es-dark.svg">
-  <img src="assets/brand/findings-es-light.svg" width="100%" alt="Cuatro resultados. Estudio 2b: predicciones congeladas antes del entrenamiento cumplen la regla registrada en 94 de 96 celdas informativas; la parte entre modalidades, sola, vale en 95. Estudio 7: tres codificadores de texto congelados eligen subespacios distintos del mismo emparejamiento de descripciones, R ,224 a ,437 frente a ,972 al azar, k = 32. Estudio 4: leer el modelo de siguiente token en [SEP] en vez de por el pooling predeterminado sube el R@1 de 13,9 a 22,0, frente a 25,2 de la JEPA de buenas vistas, D = 3,13 puntos, no concluyente. Estudio 5: 157 de 172 elementos recalculables del artículo evaluado coinciden, cuatro de ellos con entradas que no imprime.">
+  <img src="assets/brand/findings-es-light.svg" width="100%" alt="Cuatro resultados. Estudio 2b: predicciones congeladas antes del entrenamiento cumplen la regla registrada en 94 de 96 celdas informativas; la parte entre modalidades, sola, vale en 95. Estudio 7: tres codificadores de texto congelados eligen subespacios distintos del mismo emparejamiento de descripciones, R ,224 a ,437 frente a ,972 al azar, k = 32. Estudio 4: leer el modelo de siguiente token en [SEP] en vez de por la media sube el R@1 de 13,9 a 22,0, frente a 25,2 de la JEPA de buenas vistas, D = 3,13 puntos, no concluyente. Estudio 5: 157 de 172 elementos recalculables del artículo evaluado coinciden, cuatro de ellos con entradas que no imprime.">
 </picture>
 
 Este repositorio acompaña una evaluación de Balestriero y LeCun, "Proving and Improving the Platonic Representation Hypothesis with JEPAs" ([arXiv:2610.39302](https://arxiv.org/abs/2610.39302)), construida sobre la corrección de Li ([arXiv:2611.16182](https://arxiv.org/abs/2611.16182)). Ocho estudios se registraron antes de ejecutarse (Estudios 1, 2, 2b, 2c, 3, 4, 5 y 7; el Estudio 6 se diseñó y no se ejecutó), con sello de tiempo de OpenTimestamps y de RFC 3161, y el rastro de investigación se publica como una proyección encadenada por hash, en la que algunas entradas muestran solo su hash. Un kit de diagnóstico post hoc ([`code/lantern/kit.py`](code/lantern/kit.py), [`docs/kit.md`](docs/kit.md)) ejecuta el mismo censo con tus propios datos emparejados.
@@ -137,7 +137,7 @@ En k = 32 el emparejamiento de descripciones identifica un subespacio en cada un
 
 <p align="center"><picture>
   <source media="(prefers-color-scheme: dark)" srcset="assets/figures/fig4-readout-es-dark.svg">
-  <img src="output/figures/fig4-readout-es.svg" width="100%" alt="Figura 4: R@1 y 10-NN mutuo por semilla para la JEPA de buenas vistas y el modelo de siguiente token leído en [SEP] o por el pooling predeterminado; D = 3,13 puntos">
+  <img src="output/figures/fig4-readout-es.svg" width="100%" alt="Figura 4: R@1 y 10-NN mutuo por semilla para la JEPA de buenas vistas y el modelo de siguiente token leído en [SEP] o por la media; D = 3,13 puntos">
 </picture></p>
 
 Leer el modelo de siguiente token en [SEP] deja D = 3,13 puntos a la JEPA de buenas vistas, no concluyente según la banda registrada de 2,0 puntos; G_s supera ,25 en cada semilla; la auditoría de 10-NN mutuo se replica (Estudio 4).

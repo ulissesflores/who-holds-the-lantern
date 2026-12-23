@@ -2,10 +2,10 @@
 
 <picture>
   <source media="(prefers-color-scheme: dark)" srcset="assets/brand/banner-he-dark.svg">
-  <img src="assets/brand/banner-he-light.svg" width="100%" alt="מי מחזיק בפנס? מה שהמשפט האפלטוני של Balestriero ושל LeCun מוכיח, ומה שהצללים אינם מראים. שמונה מחקרים רשומים שואלים במה תלויה ההתכנסות שהמשפט מבטיח: הזוגות, הגאומטריה והרעש שלהם, המקודד שקורא את הכיתובים והיכן נקרא הייצוג.">
+  <img src="assets/brand/banner-he-light.svg" width="100%" alt="מי מחזיק בפנס? מה שהמשפט האפלטוני של Balestriero ושל LeCun מוכיח, ומה שהצללים אינם מראים. שמונה מחקרים רשומים שואלים במה תלויה ההתכנסות שהמשפט מבטיח: הזיווג, גאומטריית הרינדור, רעש התצפית, המקודד שקורא את הכיתובים והיכן נקרא הייצוג.">
 </picture>
 
-<h3>שמונה מחקרים רשומים שואלים במה תלויה ההתכנסות שהמשפט מבטיח: הזוגות, הגאומטריה והרעש שלהם, המקודד שקורא את הכיתובים והיכן נקרא הייצוג.</h3>
+<h3>שמונה מחקרים רשומים שואלים במה תלויה ההתכנסות שהמשפט מבטיח: הזיווג, גאומטריית הרינדור, רעש התצפית, המקודד שקורא את הכיתובים והיכן נקרא הייצוג.</h3>
 
 [![code license: Apache-2.0](https://img.shields.io/badge/code-Apache--2.0-blue.svg)](LICENSE)
 [![documents: CC BY 4.0](https://img.shields.io/badge/documents-CC%20BY%204.0-lightgrey.svg)](LICENSES/CC-BY-4.0.txt)
@@ -67,7 +67,7 @@
 | בדיקות | 668 מקרי בדיקה על כללי ההחלטה ועל 169 הרשומות של `data/paper_numbers.json`; 4 מדולגים בלי `matplotlib` |
 | שחזור | מסלול 1: דקות על מעבד, בלי רשת אחרי התקנת התלויות. מסלול 2: שעות, ו־GPU למחקר 4 ([`REPRODUCIBILITY.md`](REPRODUCIBILITY.md)) |
 | סביבה | Python 3.11 או 3.12; הסביבה המקומית נעולה ב־[`requirements.lock`](requirements.lock); מחקר 4 רץ בסביבה מתארחת, הרשומה בכל `DONE.json` תחת <code dir="ltr">output/study4/registered/</code> |
-| לא מופץ | תמונות וכיתובים של Flickr30k, משקלי המקודדים וקוד המקור (ראו [`NOTICE`](NOTICE)) |
+| לא מופץ | תמונות וכיתובים של Flickr30k, משקלי המקודדים וקוד המקור של הפרויקטים החיצוניים (ראו [`NOTICE`](NOTICE)) |
 
 ## התחלה מהירה
 
@@ -184,7 +184,7 @@ provenance verified
 
 <div dir="rtl">
 
-האיורים משורטטים מהקבצים הקפואים על ידי [`scripts/make_figures.py`](scripts/make_figures.py) בחמש השפות של הדף הזה; [`tests/test_figures.py`](tests/test_figures.py) בודק את המספרים שמאחוריהן.
+האיורים משורטטים מהקבצים הקפואים על ידי [`scripts/make_figures.py`](scripts/make_figures.py) בחמש השפות של הדף הזה; [`tests/test_figures.py`](tests/test_figures.py) בודק את המספרים שמאחוריהם.
 
 ## מה נטען ומה לא
 

@@ -2,10 +2,10 @@
 
 <picture>
   <source media="(prefers-color-scheme: dark)" srcset="assets/brand/banner-en-dark.svg">
-  <img src="assets/brand/banner-en-light.svg" width="100%" alt="Who Holds the Lantern? What Balestriero and LeCun's Platonic Theorem Proves, and What the Shadows Do Not Show. Eight registered studies ask what the convergence promised by the theorem depends on: the pairs, their geometry and noise, the encoder that reads the captions and where the representation is read.">
+  <img src="assets/brand/banner-en-light.svg" width="100%" alt="Who Holds the Lantern? What Balestriero and LeCun's Platonic Theorem Proves, and What the Shadows Do Not Show. Eight registered studies ask what the convergence promised by the theorem depends on: the pairing, the rendering geometry, the observation noise, the encoder that reads the captions and where the representation is read.">
 </picture>
 
-<h3>Eight registered studies ask what the convergence promised by the theorem depends on: the pairs, their geometry and noise, the encoder that reads the captions and where the representation is read.</h3>
+<h3>Eight registered studies ask what the convergence promised by the theorem depends on: the pairing, the rendering geometry, the observation noise, the encoder that reads the captions and where the representation is read.</h3>
 
 [![code license: Apache-2.0](https://img.shields.io/badge/code-Apache--2.0-blue.svg)](LICENSE)
 [![documents: CC BY 4.0](https://img.shields.io/badge/documents-CC%20BY%204.0-lightgrey.svg)](LICENSES/CC-BY-4.0.txt)

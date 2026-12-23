@@ -2,10 +2,10 @@
 
 <picture>
   <source media="(prefers-color-scheme: dark)" srcset="assets/brand/banner-it-dark.svg">
-  <img src="assets/brand/banner-it-light.svg" width="100%" alt="Chi regge la lanterna? Che cosa dimostra il teorema platonico di Balestriero e LeCun, e che cosa le ombre non mostrano. Otto studi registrati chiedono da che cosa dipende la convergenza promessa dal teorema: le coppie, la loro geometria e il rumore, il codificatore che legge le didascalie e dove si legge la rappresentazione.">
+  <img src="assets/brand/banner-it-light.svg" width="100%" alt="Chi regge la lanterna? Che cosa dimostra il teorema platonico di Balestriero e LeCun, e che cosa le ombre non mostrano. Otto studi registrati chiedono da che cosa dipende la convergenza promessa dal teorema: l'abbinamento, la geometria del rendering, il rumore di osservazione, il codificatore che legge le didascalie e dove si legge la rappresentazione.">
 </picture>
 
-<h3>Otto studi registrati chiedono da che cosa dipende la convergenza promessa dal teorema: le coppie, la loro geometria e il rumore, il codificatore che legge le didascalie e dove si legge la rappresentazione.</h3>
+<h3>Otto studi registrati chiedono da che cosa dipende la convergenza promessa dal teorema: l'abbinamento, la geometria del rendering, il rumore di osservazione, il codificatore che legge le didascalie e dove si legge la rappresentazione.</h3>
 
 [![code license: Apache-2.0](https://img.shields.io/badge/code-Apache--2.0-blue.svg)](LICENSE)
 [![documents: CC BY 4.0](https://img.shields.io/badge/documents-CC%20BY%204.0-lightgrey.svg)](LICENSES/CC-BY-4.0.txt)
@@ -23,7 +23,7 @@
 
 <picture>
   <source media="(prefers-color-scheme: dark)" srcset="assets/brand/findings-it-dark.svg">
-  <img src="assets/brand/findings-it-light.svg" width="100%" alt="Quattro risultati. Studio 2b: previsioni congelate prima dell'addestramento superano la regola registrata in 94 su 96 celle informative; la parte tra modalità, da sola, vale in 95. Studio 7: tre codificatori di testo congelati individuano sottospazi diversi dello stesso abbinamento di didascalie, R da ,224 a ,437 contro ,972 per caso, k = 32. Studio 4: leggere il modello del token successivo in [SEP] invece che con il pooling predefinito porta l'R@1 da 13,9 a 22,0, contro 25,2 della JEPA con buone viste, D = 3,13 punti, inconcludente. Studio 5: 157 su 172 voci ricalcolabili dell'articolo valutato coincidono, quattro delle quali con dati che non stampa.">
+  <img src="assets/brand/findings-it-light.svg" width="100%" alt="Quattro risultati. Studio 2b: previsioni congelate prima dell'addestramento superano la regola registrata in 94 su 96 celle informative; la parte tra modalità, da sola, vale in 95. Studio 7: tre codificatori di testo congelati individuano sottospazi diversi dello stesso abbinamento di didascalie, R da ,224 a ,437 contro ,972 per caso, k = 32. Studio 4: leggere il modello del token successivo in [SEP] invece che per media porta l'R@1 da 13,9 a 22,0, contro 25,2 della JEPA con buone viste, D = 3,13 punti, non conclusivo. Studio 5: 157 su 172 voci ricalcolabili dell'articolo valutato coincidono, quattro delle quali con dati che non stampa.">
 </picture>
 
 Questo repository accompagna una valutazione di Balestriero e LeCun, "Proving and Improving the Platonic Representation Hypothesis with JEPAs" ([arXiv:2610.39302](https://arxiv.org/abs/2610.39302)), costruita sulla correzione di Li ([arXiv:2611.16182](https://arxiv.org/abs/2611.16182)). Otto studi sono stati registrati prima di essere eseguiti (Studi 1, 2, 2b, 2c, 3, 4, 5 e 7; lo Studio 6 è stato progettato e non eseguito), con marca temporale di OpenTimestamps e RFC 3161, e la traccia di ricerca è pubblicata come proiezione concatenata da hash, in cui alcune voci mostrano solo il loro hash. Un kit diagnostico post hoc ([`code/lantern/kit.py`](code/lantern/kit.py), [`docs/kit.md`](docs/kit.md)) esegue lo stesso censimento sui tuoi dati accoppiati.
@@ -39,7 +39,7 @@ Questo repository accompagna una valutazione di Balestriero e LeCun, "Proving an
 > **Risultato.** In mondi sintetici, previsioni calcolate da un ottimo in forma chiusa e congelate prima dell'addestramento hanno riprodotto entro la tolleranza il disaccordo tra codificatori lineari di due modalità in 95 su 96 celle informative; 94 superano la regola registrata, che controlla anche due codificatori della stessa modalità (Studio 2b).
 >
 > - Lo Studio 2b è stato registrato dopo lo Studio 2, in cui una cella di controllo è fallita in tutte e otto le combinazioni.
-> - Su un dataset di didascalie, tre codificatori di testo congelati individuano sottospazi diversi dello stesso abbinamento (Studio 7). La differenza registrata di R@1 tra un modello del token successivo e una JEPA è inconcludente con tre semi (Studio 4).
+> - Su un dataset di didascalie, tre codificatori di testo congelati individuano sottospazi diversi dello stesso abbinamento (Studio 7). La differenza registrata di R@1 tra un modello del token successivo e una JEPA non è conclusiva con tre semi (Studio 4).
 > - Il repository ripete verifiche numeriche del teorema (Studio 1). Non lo dimostra né lo confuta.
 
 L'articolo che presenta questi studi non è ancora pubblicato. Questa pagina descrive solo ciò che il repository contiene.
@@ -137,10 +137,10 @@ A k = 32 l'abbinamento di didascalie identifica un sottospazio in ciascuno di tr
 
 <p align="center"><picture>
   <source media="(prefers-color-scheme: dark)" srcset="assets/figures/fig4-readout-it-dark.svg">
-  <img src="output/figures/fig4-readout-it.svg" width="100%" alt="Figura 4: R@1 e 10-NN reciproco per seme per la JEPA con buone viste e il modello del token successivo letto in [SEP] o con il pooling predefinito; D = 3,13 punti">
+  <img src="output/figures/fig4-readout-it.svg" width="100%" alt="Figura 4: R@1 e 10-NN reciproco per seme per la JEPA con buone viste e il modello del token successivo letto in [SEP] o per media; D = 3,13 punti">
 </picture></p>
 
-Leggere il modello del token successivo in [SEP] lascia D = 3,13 punti alla JEPA con buone viste, inconcludente secondo la fascia registrata di 2,0 punti; G_s supera ,25 in ogni seme; l'audit del 10-NN reciproco si replica (Studio 4).
+Leggere il modello del token successivo in [SEP] lascia D = 3,13 punti alla JEPA con buone viste, non conclusivo secondo la fascia registrata di 2,0 punti; G_s supera ,25 in ogni seme; l'audit del 10-NN reciproco si replica (Studio 4).
 
 Le figure sono disegnate dai file congelati con [`scripts/make_figures.py`](scripts/make_figures.py) nelle cinque lingue di questa pagina; [`tests/test_figures.py`](tests/test_figures.py) controlla i numeri su cui si basano.
 
@@ -150,7 +150,7 @@ Le figure sono disegnate dai file congelati con [`scripts/make_figures.py`](scri
 
 - Per codificatori lineari nei mondi sintetici registrati, previsioni congelate prima dell'addestramento hanno riprodotto entro la tolleranza il disaccordo tra modalità in 95 su 96 celle informative, e 94 superano la regola congiunta.
 - Sull'abbinamento di didascalie di un dataset, tre codificatori di testo congelati individuano sottospazi diversi a k = 32 (R da ,224 a ,437, contro ,972 per caso).
-- Leggere il modello del token successivo in [SEP] riduce la distanza dalla JEPA con buone viste a 3,13 punti; con tre semi la regola registrata è inconcludente.
+- Leggere il modello del token successivo in [SEP] riduce la distanza dalla JEPA con buone viste a 3,13 punti; con tre semi la regola registrata non è conclusiva.
 - 157 delle 172 voci ricalcolabili dell'articolo valutato coincidono, quattro delle quali con dati che non stampa; due divergenze non sono spiegate dall'arrotondamento.
 
 **Non affermato**
